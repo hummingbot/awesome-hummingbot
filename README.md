@@ -79,6 +79,7 @@ Please bring to the community’s attention whenever you detect some fishy resou
 - [Hummingbot Postprocess](https://github.com/hummingbot/community-tools/tree/main/Hummingbot-Postprocess) - Script to visualise and analyse performance of high-frequency crypto trading bots using Hummingbot
 - [RogerThat](https://github.com/TheHolyRoger/RogerThat) - RogerThat is a standalone webserver designed for use with tradingview webhooks and forwarding them to hummingbot
 - [RogerThat Example - Volume Weighted Moving Average](https://www.tradingview.com/script/t2I0Yz5z-RogerThat-VWMA/)
+- [Hummingbot x402 Data Feed](https://github.com/GTCC777/hummingbot-x402) - A drop-in sibling of CustomAPIDataFeed that automatically pays x402 (HTTP 402) micropayment challenges in USDC on Base, so pay-per-call APIs can be used as price/signal sources with a per-call budget cap
 
 ### Useful Guides
 
