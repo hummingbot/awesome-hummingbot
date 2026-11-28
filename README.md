@@ -79,6 +79,7 @@ Please bring to the community’s attention whenever you detect some fishy resou
 - [Hummingbot Postprocess](https://github.com/hummingbot/community-tools/tree/main/Hummingbot-Postprocess) - Script to visualise and analyse performance of high-frequency crypto trading bots using Hummingbot
 - [RogerThat](https://github.com/TheHolyRoger/RogerThat) - RogerThat is a standalone webserver designed for use with tradingview webhooks and forwarding them to hummingbot
 - [RogerThat Example - Volume Weighted Moving Average](https://www.tradingview.com/script/t2I0Yz5z-RogerThat-VWMA/)
+- [Flint Connector](https://github.com/Bharath-K-Shetty/flint-hummingbot-connector) - Community spot connector for Flint, the Solana DEX. Run an existing Hummingbot strategy on Flint by changing `exchange` and `market` in its config; includes a terminal demo of stock market making and cross-exchange hedging on Flint's live order book (live trading requires a Flint maker account)
 
 ### Useful Guides
 
