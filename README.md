@@ -7,11 +7,7 @@
 
 # Awesome Hummingbot
 
-Awesome Hummingbot is a community-driven project, provided as a resource for users to familiarize themselves with Hummingbot, the open source framework for building high-frequency crypto trading bots. This repository is maintained by Hummingbot Foundation, and everyone is invited to contribute.
-
-### Get Started
-
-Users are invited to explore the resources below including official documentation, blogs, podcasts, YouTube, partnership announcements, and more.
+Awesome Hummingbot is a list of community contributions to [Hummingbot](https://hummingbot.org/), the open source framework for building crypto trading bots and agents: connectors, strategies, tools, videos and articles made by people outside the core team. This repository is maintained by Hummingbot Foundation, and everyone is invited to contribute.
 
 ### A Word of Caution
 
@@ -23,57 +19,92 @@ Please bring to the community’s attention whenever you detect some fishy resou
 
 ### Official
 
-- [Website](https://hummingbot.org/)
+- [Website and documentation](https://hummingbot.org/)
+- [GitHub](https://github.com/hummingbot)
+- [Discord](https://discord.gg/hummingbot)
+- [YouTube](https://www.youtube.com/@Hummingbot)
+- [X](https://x.com/_hummingbot)
 - [Newsletter](https://hummingbot.substack.com/)
-- [YouTube](https://www.youtube.com/c/Hummingbot)
-- [Twitter](https://twitter.com/hummingbot_io)
-- [Reddit](https://www.reddit.com/r/Hummingbot/)
-- [Miner](https://hummingbot.io/en/)
-- [Blog](https://hummingbot.io/en/blog/)
-- [Academy](https://hummingbot.io/en/academy)
-- [Discourse Forum](https://hummingbot.discourse.group/)
-- [Snapshot - for Hummingbot Governance Proposals (HGP)](https://snapshot.org/#/hbot.eth)
-- [Snapshot - for Hummingbot Pull Request Proposals (PRP)](https://snapshot.org/#/hbot.eth)
+- [Botcamp](https://www.botcamp.xyz/) - Cohorts, courses and strategies from the community
+- [Reporting](https://reporting.hummingbot.org/) - Aggregated trade volume reported by Hummingbot instances
+- [Bounties](https://hummingbot.org/bounties/)
+- [Snapshot - Hummingbot governance proposals](https://snapshot.org/#/hbot.eth)
 
-### HBOT Token
-
-- [HBOT Token](https://deploy-preview-94--hummingbot-foundation-site.netlify.app/hbot/)
-- [Official USDC/HBOT Pool at Uniswap](https://info.uniswap.org/#/pools/0x47541d068e1289297e1ef66277507116a26de860)
-- [Official HBOT/AVAX Pool on TraderJoe](https://traderjoexyz.com/pool/0x38Dcf0532699b880E6a125F7d918380524CD60a6/AVAX#/)
-- [Nomad Bridge](https://www.nomad.xyz/)- to Bridge your tokens between both ETH & AVAX
-- [HBOT Approved Allocation](https://hummingbot-foundation.notion.site/HBOT-Approved-Allocation-470632f5a0f6428a873cec00314f73de)
-
-### Governance
-
-- [Whitepaper](https://deploy-preview-94--hummingbot-foundation-site.netlify.app/governance/whitepaper/)
-- [Proposals](https://deploy-preview-94--hummingbot-foundation-site.netlify.app/governance/proposals/)
-- [Active Governance Proposals](https://deploy-preview-94--hummingbot-foundation-site.netlify.app/governance/active/)
-- [Epochs](https://deploy-preview-94--hummingbot-foundation-site.netlify.app/governance/epochs/)
-
-### General Documentation
+### Documentation
 
 - [Installation](https://hummingbot.org/installation/)
 - [Strategies](https://hummingbot.org/strategies/)
 - [Exchange Connectors](https://hummingbot.org/exchanges/)
-- [Gateway Connectors](https://hummingbot.org/gateway/)
+- [Gateway](https://hummingbot.org/gateway/)
+- [Hummingbot API](https://hummingbot.org/hummingbot-api/)
+- [Condor](https://hummingbot.org/condor/)
 
-### Developers Documentation
+### Community Connectors (Hummingbot)
 
-- [Architecture](https://hummingbot.org/developers/architecture/)
-- [Exchange Connectors](https://hummingbot.org/developers/connectors/)
-- [Gateway Connectors](https://hummingbot.org/developers/gateway/)
-- [Strategies](https://hummingbot.org/developers/strategies/)
-- [Scripts](https://hummingbot.org/developers/scripts/)
+Connectors that contributors built and proposed to the [Hummingbot](https://github.com/hummingbot/hummingbot) repository but that are not part of the official codebase. Each one lives in its author's fork. They have not been reviewed or tested by Hummingbot Foundation and may need updating to run on the latest release.
 
-### Data Apps and Dashboards
+**Centralized exchanges**
 
-- [Streamlit Apps - Github Repo](https://github.com/hummingbot/streamlit-apps)
-  - [TVL vs MCAP Analysis](https://share.streamlit.io/hummingbot/streamlit-apps/main/🚀_Home.py/TVL_vs_MCAP_Analysis)
-  - [Cross Exchange Token Analyzer](https://share.streamlit.io/hummingbot/streamlit-apps/main/🚀_Home.py/XE_Token_Analyzer)
-  - [Hummingbot Database Analyzer](https://share.streamlit.io/hummingbot/streamlit-apps/main/🚀_Home.py/Hummingbot_DB)
+- [BingX Perpetual](https://github.com/Generic-Issuse/hummingbot/tree/feat/bing-x-perpetual-connector) - Perpetual connector for BingX ([PR #8044](https://github.com/hummingbot/hummingbot/pull/8044))
+- [Bithumb](https://github.com/NolanKiwi/hummingbot/tree/feat/add-bithumb-exchange-connector) - Spot connector for the Korean exchange Bithumb ([PR #8134](https://github.com/hummingbot/hummingbot/pull/8134))
+- [Coinmate](https://github.com/bidlako/hummingbot/tree/feat/add-coinmate-support) - Spot connector for the Czech exchange Coinmate ([PR #7800](https://github.com/hummingbot/hummingbot/pull/7800))
+- [Coins.xyz](https://github.com/sfalsin/hummingbot/tree/feat/coinsxyz) - Spot connector for Coins.xyz ([PR #7811](https://github.com/hummingbot/hummingbot/pull/7811))
+- [Crypto.com](https://github.com/quantatrading/hummingbot/tree/codex/add-cryptocom-connector) - Spot connector for the Crypto.com Exchange ([PR #8015](https://github.com/hummingbot/hummingbot/pull/8015))
+- [Deepcoin](https://github.com/deepcoinapi/hummingbot/tree/feat/deepcoin_connector) - Spot and perpetual connectors, from the Deepcoin team ([PR #7868](https://github.com/hummingbot/hummingbot/pull/7868))
+- [LMEX](https://github.com/LMEXofficial/hummingbot/tree/feat/lmex-connector) - Spot and perpetual connectors, from the LMEX team ([PR #8257](https://github.com/hummingbot/hummingbot/pull/8257))
+- [Nobitex](https://github.com/thevahidal/hummingbot/tree/add-nobitex-connector) - Draft spot connector for the Iranian exchange Nobitex ([PR #7201](https://github.com/hummingbot/hummingbot/pull/7201))
+- [Rubin Perpetual](https://github.com/rprudnikov-itrf/hummingbot/tree/add-rubin-perpetual-connector) - Perpetual connector for Rubin ([PR #8320](https://github.com/hummingbot/hummingbot/pull/8320))
+- [2Finance](https://github.com/2Finance-Labs/hummingbot/tree/development) - Spot connector, from the 2Finance team ([PR #8333](https://github.com/hummingbot/hummingbot/pull/8333))
+- [WEEX](https://github.com/jkovacs6001/hummingbot/tree/feature/weex-connector) - Spot connector for WEEX ([PR #8000](https://github.com/hummingbot/hummingbot/pull/8000))
+- [ZTDX Perpetual](https://github.com/jetlee12/hummingbot/tree/feature/ztdx-perpetual-connector) - Perpetual connector for ZTDX ([PR #8456](https://github.com/hummingbot/hummingbot/pull/8456))
+- [Coinbase paper trading](https://github.com/pkamanuru/hummingbot/tree/coinbase-paper-trading-connector) - A paper trading connector that follows Coinbase Advanced Trade market data ([PR #8295](https://github.com/hummingbot/hummingbot/pull/8295))
+
+**Decentralized exchanges and other venues**
+
+- [bloXroute Solana Trader API](https://github.com/bloXroute-Labs/hummingbot/tree/atsrivastava/update-bloxroute-fork) - Connector for the bloXroute Solana Trader API, from bloXroute Labs ([PR #6152](https://github.com/hummingbot/hummingbot/pull/6152))
+- [DeltaDeFi](https://github.com/deltadefi-protocol/hummingbot/tree/master) - Connector for the Cardano order book DEX DeltaDeFi, from the DeltaDeFi team ([PR #8001](https://github.com/hummingbot/hummingbot/pull/8001))
+- [Deluthium](https://github.com/de1-intern/hummingbot/tree/feat/deluthium-dex-connector) - Connector for the Deluthium DEX ([PR #7992](https://github.com/hummingbot/hummingbot/pull/7992))
+- [Graphene (BitShares and Peerplays)](https://github.com/litepresence/hummingbot/tree/feat/graphene-connector) - Connector for Graphene chains ([PR #7079](https://github.com/hummingbot/hummingbot/pull/7079))
+- [KalqiX](https://github.com/kalqix/hummingbot/tree/feat/kalqix_connector) - Spot connector, from the KalqiX team ([PR #8263](https://github.com/hummingbot/hummingbot/pull/8263))
+- [OraiDEX](https://github.com/oraidex/hummingbot/tree/feat/add_oraidex_to_hummingbot) - Client side of the OraiDEX order book connector, from the Oraichain team ([PR #7054](https://github.com/hummingbot/hummingbot/pull/7054))
+
+### Community Connectors (Gateway)
+
+Chains and DEX connectors proposed to [Gateway](https://github.com/hummingbot/gateway) that live in their authors' forks. The same caution applies: unreviewed, and possibly behind the current Gateway version.
+
+- [Cardano (Minswap, SundaeSwap)](https://github.com/AIQUANT-Tech/gateway/tree/feat/cardano) - Cardano chain and DEX connectors for Gateway, with a matching [client branch](https://github.com/AIQUANT-Tech/hummingbot/tree/dev) ([PR #484](https://github.com/hummingbot/gateway/pull/484))
+- [ChewySwap](https://github.com/enfluxtech/hummingbot-gateway/tree/feat/chewyswap-integration) - ChewySwap on Shibarium ([PR #359](https://github.com/hummingbot/gateway/pull/359))
+- [Shibarium and ShibaSwap](https://github.com/enfluxtech/hummingbot-gateway/tree/feat/shibarium-shibaswap-integration) - Shibarium chain and ShibaSwap connector ([PR #357](https://github.com/hummingbot/gateway/pull/357))
+- [GooseFX Gamma](https://github.com/GooseFX1/gateway/tree/development) - Oracle-based swaps on GooseFX Gamma (Solana) ([PR #453](https://github.com/hummingbot/gateway/pull/453))
+- [Hydration and Polkadot](https://github.com/robotter-ai/gateway/tree/fix/pr/feat/hydration-2.6) - Hydration AMM connector and Polkadot chain, with a matching [client branch](https://github.com/robotter-ai/hummingbot/tree/feat/hydration) ([PR #445](https://github.com/hummingbot/gateway/pull/445))
+- [Kodiak on Berachain](https://github.com/bhanusanghi/gateway/tree/feature/kodiak-amm) - Berachain config and the Kodiak smart order router ([PR #464](https://github.com/hummingbot/gateway/pull/464))
+- [NFTPerp](https://github.com/cuddle-dev/gateway/tree/nftperp) - Perpetual connector for NFTPerp ([PR #263](https://github.com/hummingbot/gateway/pull/263))
+- [OraiDEX and Oraichain](https://github.com/oraidex/hummingbot-gateway/tree/feat/add_oraidex_to_gateway) - Oraichain mainnet and the OraiDEX order book ([PR #324](https://github.com/hummingbot/gateway/pull/324))
+- [Osmosis and Cosmos](https://github.com/pecuniafinance/gateway/tree/development) - Osmosis connector refactor with Cosmos chain support, from Pecunia Finance ([PR #559](https://github.com/hummingbot/gateway/pull/559))
+- [PancakeSwap V3 CLMM on BSC](https://github.com/High-Falootin/hummingbot-gateway/tree/feat-pancakeswap-lp-bsc) - LP management, MasterChef staking and CLMM fixes ([PR #646](https://github.com/hummingbot/gateway/pull/646))
+- [PumpSwap AMM](https://github.com/kyoshoku/gateway/tree/feat/pumpamm) - Connector for the Pump.fun AMM on Solana ([PR #575](https://github.com/hummingbot/gateway/pull/575))
+- [Rubicon](https://github.com/RubiconDeFi/gateway/tree/feat/rubicon) - Connector for the Rubicon order book, from the Rubicon team ([PR #356](https://github.com/hummingbot/gateway/pull/356))
+- [Spectrum and Ergo](https://github.com/pattern-tech/gateway/tree/feat/add-spectrum-and-ergo) - Ergo chain and Spectrum DEX ([PR #454](https://github.com/hummingbot/gateway/pull/454))
+- [STON.fi and TON](https://github.com/robotter-ai/gateway/tree/feat/pr/stonfi) - STON.fi connector and TON chain ([PR #395](https://github.com/hummingbot/gateway/pull/395))
+- [SynFutures](https://github.com/SynFutures/gateway/tree/main) - Perpetual connector, from the SynFutures team ([PR #321](https://github.com/hummingbot/gateway/pull/321))
+- [Uniswap on Celo](https://github.com/elijahsnoz/gateway/tree/feat/celo_chain/network) - Adds the Celo network to the Uniswap connector ([PR #313](https://github.com/hummingbot/gateway/pull/313))
+
+### Community Strategies
+
+- [Delta-neutral Raydium LP hedging](https://github.com/papapana/hummingbot/tree/feat/lp_cex_hedging) - Hedges a Raydium LP position with a short on a centralized exchange ([PR #7575](https://github.com/hummingbot/hummingbot/pull/7575))
+- [PALM bootstrap](https://github.com/Coiling-Dragon/hummingbot/tree/feat/palm-lp) - Strategy for bootstrapping liquidity on CLMM pools ([PR #7582](https://github.com/hummingbot/hummingbot/pull/7582))
+- [Spread Capture](https://github.com/Haveli-Makers/hummingbot/tree/spread_capture) - Spread capture strategy ([PR #7848](https://github.com/hummingbot/hummingbot/pull/7848))
+- [Funding rate monitor](https://github.com/GunnlaugurCalvi/hummingbot/tree/zoid-ACNC) - Draft script that watches funding rates and acts on the best premium ([PR #6921](https://github.com/hummingbot/hummingbot/pull/6921))
+- [WuXing dynamic spread](https://github.com/sjhddh/hummingbot/tree/feat/wuxing-market-making-strategy) - Market making script with a five-phase dynamic spread ([PR #7976](https://github.com/hummingbot/hummingbot/pull/7976))
+- [Grid Strike backtesting](https://github.com/phyer/hummingbot/tree/fix/grid-strike-backtest) - A GridExecutor simulator for backtesting the Grid Strike strategy ([PR #8158](https://github.com/hummingbot/hummingbot/pull/8158))
+- [Botcamp strategies](https://www.botcamp.xyz/strategies) - Strategies and trading agents certified in Botcamp cohorts, each with a video walkthrough
 
 ### Community Tools
 
+- [Record and Play test framework](https://github.com/WuonParticle/gateway/tree/feat/record_and_play) - Snapshot-based "record and play" testing for Gateway: record real API responses once, then replay them as deterministic unit tests ([PR #490](https://github.com/hummingbot/gateway/pull/490))
+- [Telegram integration](https://github.com/evseevnn/hummingbot/tree/feat/telegram-integration) - Control and monitor a bot from Telegram ([PR #7550](https://github.com/hummingbot/hummingbot/pull/7550))
+- [New order types](https://github.com/MementoRC/hummingbot/tree/feat/add-new-order-types) - Adds stop, take-profit and other order types to the connector framework ([PR #7254](https://github.com/hummingbot/hummingbot/pull/7254))
+- [Docker s6-overlay](https://github.com/lgrawet/hummingbot/tree/s6-overlay) - Runs the Hummingbot container under s6-overlay ([PR #7805](https://github.com/hummingbot/hummingbot/pull/7805))
 - [Manage Bot Cycles](https://github.com/mlguys/manage-bot-cycles) - This repository contains the sample folder structure to organize bot configurations and scripts to run all your bots at once
 - [Hummingbot Kubernetes](https://github.com/stalkopat/hummingbot-kubernetes) - Running hummingbot on kubernetes
 - [Hummingbot Postprocess](https://github.com/hummingbot/community-tools/tree/main/Hummingbot-Postprocess) - Script to visualise and analyse performance of high-frequency crypto trading bots using Hummingbot
@@ -86,77 +117,32 @@ Please bring to the community’s attention whenever you detect some fishy resou
 - [RogerThat - LightSail Installation Guide](https://www.notion.so/9f84be1db8e24150918577bf5f4b8870)
 - [How To Create SSH Alias In Linux](https://ostechnix.com/how-to-create-ssh-alias-in-linux/)
 
-### Featured Hummingbot Blogs
-
-- [Trader tips - How To Get Good At Market Making On Hummingbot Miner Platform by Trader Wojak](https://hummingbot.io/en/blog/2022-03-29-how-to-get-good-at-market-making-on-hummingbot-miner)
-- [Trader tips - Systematic approach to Liquidity Mining -  ROI based analytics and simple experiments by Trader Diego](https://hummingbot.io/en/blog/2022-03-29-systematic-approach-to-liquidity-mining)
-- [Coding in Practice - Strategy coding for dummies by Trader Ben](https://hummingbot.io/en/blog/2022-03-26-strategy-coding-for-dummies)
-- [Trader Tips - Capital Deployment for Hummingbot by Trader Dalskie](https://hummingbot.io/en/blog/2022-03-26-capital-deployment-for-hummingbot)
-- [Trader tips - Favorite Hummingbot Parameters from Trader Jazzy](https://hummingbot.io/en/blog/2022-03-25-favorite-hummingbot-parameters)
-- [Trader tips - The orders must flow from Trader Mobiwan](https://hummingbot.io/en/blog/2022-03-25-orders-must-flow)
-- [How to trade crypto: an introduction by trader Tsalkapone](https://hummingbot.io/en/blog/2022-03-12-how-to-trade-crypto)
-- [Common Hallmarks of Successful Miners](https://hummingbot.io/en/blog/2022-03-04-common-hallmarks-of-successful-miners)
-- [Market Conditions - Tips for Handling Different Market Conditions](https://hummingbot.io/en/blog/2022-03-02-market-conditions)
-- [Beginner’s Top Misconceptions about market making on Hummingbot](https://hummingbot.io/en/blog/2022-03-02-beginners-top-misconceptions)
-- [A comprehensive guide to Avellaneda & Stoikov’s market-making strategy](https://hummingbot.io/en/blog/2021-04-avellaneda-stoikov-market-making-strategy)
-- [Avellaneda strategy: A technical deep dive](https://hummingbot.io/en/blog/2021-04-avellaneda-tech-deepdown)
-- [Hummingbot Architecture Part 2](https://hummingbot.io/en/blog/2021-05-hummingbot-architecture-part2)
-- [Hummingbot Architecture Part 1](https://hummingbot.io/en/blog/2021-03-hummingbot-architecture)
-- [How to Use the New Spot-perpetual Arbitrage Strategy](https://hummingbot.io/en/blog/2021-03-spot-perpetual-protocol-guide)
-
-### Podcasts
-
-- [OCT 2022 | Dexalot - In The CLOB Ep. 27 (w/ Michael Feng)](https://www.twitch.tv/videos/1609276258)
-- [JUL 2022 | Open Sourcing the Maker and the Taker. Michael Feng, Founder of Hummingbot - E86](https://podcasts.apple.com/us/podcast/open-sourcing-the-maker-and-the-taker-michael/id1541074732?i=1000570417722)
-- [JUN 2022 | Crypto Breakfast - EVE & Guest Jason Tomlinson from Hummingbot](https://anchor.fm/eveexchange/episodes/Crypto-Breakfast---EVE--Guest-Jason-Tomlinson-from-Hummingbot-June--21--2022-e1k838k)
-- [MAY 2022 | Deep Dive: Hummingbot | How To Democratize Market Making for the Long Tail of Crypto Traders](https://www.cryptounstacked.com/deep-dive-hummingbot-how-to-democratize-market-making-for-the-long-tail-of-crypto-traders/)
-- [JUN 2019 | Ep 40, Hummingbot - Community Driven Market Making with Michael Feng, Co-Founder, and CEO](https://wyre-talks.simplecast.com/episodes/ep-40-hummingbot-community-driven-market-making-RFB_JJ_H)
-
-### Loom Videos
-- [JULY 2022 | Draft Epoch 2 governance process, Online Whiteboard for Visual Collaboration - 26 July 2022](https://www.loom.com/share/b6d7fe6bf8e74d93bb396e7be3f11d39)
-
-
-
-### Hummingbot Featured YouTube Videos (Top Traders, Hedge Funds, Market Making)
-
-- [JULY 2022 | Episode 2: Nicolas Fett, Tellor](https://www.youtube.com/watch?v=6OIhjQ3ODMI)
-- [MAY 2022 | How you can make billions with DAOs, DeFi, market making like Citadel or RenTech](https://www.youtube.com/watch?v=S2sSf2EBeOM)
-- [MAR 2022 | Episode 1: Evgeny Gokhberg, Re7 Capital](https://www.youtube.com/watch?v=8Qc5y014SCY)
-- [DEC 2021 | RE7 Capital Interview with Evgeny Gokhberg | Trader Insights](https://www.youtube.com/watch?v=m0ayMNKzgqk)
-- [NOV 2021 | Key Concepts in Professional Market Making | Trade like a Pro with Hummingbot](https://www.youtube.com/watch?v=T336SGe-mwk)
-- [OCT 2021 | What is Market Making? Interview with Hummingbot CEO Michael Feng](https://www.youtube.com/watch?v=HfHaQS-nWHw)
-- [AUG 2021 | Interview with 3JANE Capital Founder Eugene Tartakovsky | Community Spotlight](https://www.youtube.com/watch?v=E2p4T2R9cGo)
-- [OCT 2020 | How does System 9 trade using Hummingbot?](https://www.youtube.com/watch?v=dvyettJIBHY)
-- [JUN 2020 | Top trader interview featuring Harry Yeh of Binary Fintech Group](https://www.youtube.com/watch?v=PqKkfe9ZV6g)
-
-### Hummingbot Featured YouTube Videos (Strategies, Demos, Trader Sharing)
-
-- [JUL 2022 | Launching Multiple Bot Instances with single Postgres DB](https://www.youtube.com/watch?v=LU-4Ui-KCtY&t=273s)
-- [JUN 2022 | Getting started with Hummingbot StreamLit Apps](https://www.youtube.com/watch?v=l6PWbN2pDK8)
-- [JUN 2022 | Managing Bot Cycles with Wojak | Trader Sharing & AMA](https://www.youtube.com/watch?v=eB_66K0JxgM&t=33s)
-- [JUN 2022 | Scripts demo | How to build custom trading scripts with Hummingbot](https://www.youtube.com/watch?v=R4i6MhLvXHY)
-- [JUN 2022 | Gateway v2 Demo | Using Hummingbot for DEX arbitrage](https://www.youtube.com/watch?v=YSJGRYJtPnQ)
-- [MAY 2022 | Cross Exchange Market Making with Jelle](https://www.youtube.com/watch?v=fEoEAbPoBGA)
-- [APR 2022 | TradingView Integration with RogerThat Webserver by Owen | Trader Sharing & AMA](https://www.youtube.com/watch?v=IZeCQNJmLy8)
-- [APR 2022 | Pure Market Making with cgambit | Trader Sharing & AMA](https://www.youtube.com/watch?v=3RKMlCWzRhw)
-- [DEC 2021 | Build a Market Making bot with no code | Hummingbot Test Drive](https://www.youtube.com/watch?v=8j4T3HEAML8)
-- [OCT 2021 | Hedge in Market Making using dYdX Perpetuals | Trader Strategies | Part 03](https://www.youtube.com/watch?v=E_M_SUAP3Zo&t=934s)
-- [OCT 2021 | Hedge & Risk Management | Trader Strategies | Part 02](https://www.youtube.com/watch?v=YQ6vwJOD1Go)
-- [OCT 2021 | Hedge in Market Making | Trader Strategies | Part 01](https://www.youtube.com/watch?v=vO79P7ROwtA)
-- [AUG 2021 | Aroon Indicator Strategy Hummingbot Live Followup](https://www.youtube.com/watch?v=5iOorb46aVw)
-- [JUN 2021 | Cross Exchange Market Making Strategy in FTX | Hummingbot Live](https://www.youtube.com/watch?v=gwLjSe0t8K8)
-- [MAY 2021 | Code your own strategy in Hummingbot | Hummingbot Live](https://www.youtube.com/watch?v=mmevT04BHPE)
-- [MAR 2021 | New Avellaneda Market Making Strategy Demo + AMA | Hummingbot Live](https://www.youtube.com/watch?v=ZbkkGvB-fis)
-- [MAR 2021 | Spot-Perpetual Arbitrage Strategy Demo | Hummingbot Live](https://www.youtube.com/watch?v=hJPmAy-Ellk&t=1299s)
-
 ### Community YouTube Videos
 
-- [SEP 2022 | Hummingbot Demystified Part 1](https://studio.youtube.com/video/Xau4MeN6foM/edit)
+- [AUG 2026 | Agent Builders Cup: How Condor, Bitget, & Hermes Agent Run My Trades on Autopilot](https://www.youtube.com/watch?v=z4_glUxQlWg)
+- [NOV 2026 | Hummingbot: What It Offers, What It Lacks, and What Its AI Agents Can Do (RCB Team)](https://www.youtube.com/watch?v=4tHNp0b0NIw)
+- [NOV 2026 | Claude Code audits the Hummingbot codebase (Coding CLAUDE Code)](https://www.youtube.com/watch?v=Ye-ePTOhb7M)
+- [SEP 2026 | The Hummingbot Strategy V2 Deployment Guide (Alex Hitt)](https://www.youtube.com/watch?v=l4q3YE_OXOk)
+- [SEP 2026 | Condor: a free AI trading workspace on your own computer (Hummingbot_ru)](https://www.youtube.com/watch?v=mQrGTjRe6lA) (Russian)
+- [MAY 2026 | Botcamp Cohort 13: Hat Strategy (Jacob Shiohira)](https://www.youtube.com/watch?v=YOUdTMoI1nA)
+- [MAY 2026 | Botcamp Cohort 13: Hyperliquid Pullback Strategy (Sol Bergren)](https://www.youtube.com/watch?v=dbbGo2_3FE4)
+- [MAY 2026 | Botcamp Cohort 13: Flow Edge Strategy (Isreal Lee)](https://www.youtube.com/watch?v=uwwq0hz-vD4)
+- [MAY 2026 | Botcamp Cohort 13: Perp XEMM (Ho Wei Hong)](https://www.youtube.com/watch?v=z72SQjwZpaE)
+- [MAR 2026 | Hummingbot: adding Dashboard to the latest version with Docker Compose (shousake)](https://www.youtube.com/watch?v=xOuIMm7QU7w) (Chinese)
+- [MAR 2026 | Stellar Hummingbot guide (Rahim Klaber)](https://www.youtube.com/watch?v=bkYXOJ8H6YU)
+- [MAR 2026 | Grid Strike: an "artillery" strategy for Hummingbot (Hummingbot_ru)](https://www.youtube.com/watch?v=BRA5XmNhZWM) (Russian)
+- [MAR 2026 | Hummingbot Condor: setup and automation manual (Hummingbot_ru)](https://www.youtube.com/watch?v=xn1CVkv-C6Q) (Russian)
+- [FEB 2026 | DeFi on autopilot: Hummingbot Skills for Meteora, Orca and Solana (Hummingbot_ru)](https://www.youtube.com/watch?v=a7gadVke3qY) (Russian)
+- [FEB 2026 | How to Automate Crypto Trading with Hummingbot Open Source Framework (Eddy Says Hi)](https://www.youtube.com/watch?v=nOHv8B0ruyI)
+- [JAN 2026 | Hummingbot API in practice: controlling your bot with Python and Codex (shousake)](https://www.youtube.com/watch?v=yS57Zgdddlg) (Chinese)
+- [JAN 2026 | How to earn with Hummingbot: calculation, strategy, result (Hummingbot_ru)](https://www.youtube.com/watch?v=i7Xxux6Ju9E) (Russian)
+- [DEC 2025 | Installing Hummingbot from scratch and running an arbitrage strategy (frank liu)](https://www.youtube.com/watch?v=zW1zU0a8eRs) (Chinese)
+- [NOV 2025 | Hummingbot API full setup: Docker, web panel and exchange API keys (shousake)](https://www.youtube.com/watch?v=eXzVGubZw8Q) (Chinese)
+- [JUL 2025 | Hummingbot arbitrage strategy (随机漫步的傻瓜)](https://www.youtube.com/watch?v=bAkpBzmRJws) (Chinese)
+- [SEP 2022 | Hummingbot Demystified Part 1](https://www.youtube.com/watch?v=Xau4MeN6foM)
 - [AUG 2022 | Community Videos Advanced Hummingbot Docker Image by Peter](https://www.youtube.com/watch?v=f9hXgi_2P0c&t=2s)
 - [AUG 2022 | Liquidity - The Lifeblood of Digital Assets at Paris Blockchain Summit III](https://www.youtube.com/watch?v=EqUInFqZUgA)
 - [JUL 2022 | Open Sourcing the Maker and the Taker - Michael Feng, Founder of Hummingbot](https://www.youtube.com/watch?v=bxEKDloCMi0)
-- [JUL 2022 | Bot Trade to create a lot of orders in only one minute! - HummingBot Strategy](https://www.youtube.com/watch?v=dCUJortjYV8)
-- [JUL 2022 | Liquidity Mining strategy on HummingBot - Blocktane trading contest!](https://www.youtube.com/watch?v=gLVe8RcPYMY&t=24s)
 - [JUL 2022 | Michael Feng : Bots + Exchanges: A Perfect Storm](https://www.youtube.com/watch?v=FgJ1D43yZkg)
 - [JUL 2022 | Algotrading Frameworks: Overview](https://www.youtube.com/watch?v=Jb8l989IzTE)
 - [JUN 2022 | How to setup a bot on HummingBot](https://www.youtube.com/watch?v=RnM4QBimvsA)
@@ -177,9 +163,7 @@ Please bring to the community’s attention whenever you detect some fishy resou
 - [SEP 2021 | Hummingbot: Workshop: How To Measure And Incentivize Liquidity](https://www.youtube.com/watch?v=2sP5UpfcXUU)
 - [SEP 2021 | What is Market Making - Hummingbot Crypto Trading Basics](https://www.youtube.com/watch?v=WDmTd8iqyg8)
 - [SEP 2021 | HOW TO BECOME A CRYPTO MARKET MAKER IN LESS THAN 30 MINUTES - on dYdX using hummingbot](https://www.youtube.com/watch?v=T1rsNcFD5Cw)
-- [AUG 2021 | DIGITEX - New Update On Hummingbots, and Liquidity MiningDIGITEX - New Update On Hummingbots, and Liquidity Mining](https://www.youtube.com/watch?v=_gtjb62312A)
 - [MAY 2021 | Hummingbot Co-Founder Discusses How Blockchain Speed Defines Success In High Frequency Trading](https://www.youtube.com/watch?v=L4To2WL-Lgg)
-- [MAY 2021 | Hummingbot Intro and Strategy Creation Demo Open Defi Hackathon](https://www.youtube.com/watch?v=3fs1bXUXsIA)
 - [APR 2021 | 3-Hummingbot: Bots + Exchanges: A Perfect Storm](https://www.youtube.com/watch?v=KSaudj_6PlQ)
 - [MAR 2021 | Crypto Exchange Deployment Tutorial #8 - Hummingbot Trading Bot Set-up | Peatio | OpenDAX | MobiDAX](https://www.youtube.com/watch?v=RYfgOYII3vI)
 - [FEB 2021 | HUMMINGBOT Liquidity Mining P&L Update for FEB 21](https://www.youtube.com/watch?v=Wq8RfSCWauo)
@@ -199,6 +183,13 @@ Please bring to the community’s attention whenever you detect some fishy resou
 - [NOV 2019 | Hummingbot Sprint - Session 1 - Research](https://www.youtube.com/watch?v=N46nOYcdKEw)
 - [FEB 2019 | Daxia Podcast Episode 4 with guest Michael Feng](https://www.youtube.com/watch?v=3a4w5H1IZVA)
 
+### Podcasts
+
+- [OCT 2022 | Dexalot - In The CLOB Ep. 27 (w/ Michael Feng)](https://www.twitch.tv/videos/1609276258)
+- [JUL 2022 | Open Sourcing the Maker and the Taker. Michael Feng, Founder of Hummingbot - E86](https://podcasts.apple.com/us/podcast/open-sourcing-the-maker-and-the-taker-michael/id1541074732?i=1000570417722)
+- [JUN 2022 | Crypto Breakfast - EVE & Guest Jason Tomlinson from Hummingbot](https://anchor.fm/eveexchange/episodes/Crypto-Breakfast---EVE--Guest-Jason-Tomlinson-from-Hummingbot-June--21--2022-e1k838k)
+- [JUN 2019 | Ep 40, Hummingbot - Community Driven Market Making with Michael Feng, Co-Founder, and CEO](https://wyre-talks.simplecast.com/episodes/ep-40-hummingbot-community-driven-market-making-RFB_JJ_H)
+
 ### News
 
 - [JUN 2022 | Humming Human - a collaboration with Hummingbot](https://www.humanprotocol.org/blog/humming-human-a-collaboration-with-hummingbot)
@@ -206,10 +197,6 @@ Please bring to the community’s attention whenever you detect some fishy resou
 - [APR 2022 | Harmony April Connectors Bounty](https://www.notion.so/Harmony-April-Connectors-Bounty-ca5ac6bc34d848c9a9b20fd5b67d392c)
 - [APR 2022 | Hummingbot Trading Bots now on LATOKEN Exchange](https://latoken.com/blog/hummingbot-trading-bots-now-on-latoken-exchange/)
 - [MAR 2022 | Pecunia.Finance Funded By SifDAO To Build A Connector Between Sifchain DEX & Hummingbot!](https://medium.com/@pecuniafinancedao/pecunia-finance-funded-by-sifdao-to-build-a-connector-between-sifchain-dex-hummingbot-b2845f843682)
-- [MAR 2022 | Hummingbot Market Making Bots Now Available for ProBit Exchange](https://support.probit.com/hc/en-us/articles/900004851046-Hummingbot-Market-Making-Bots-Now-Available-for-ProBit-Exchange)
-- [MAR 2022 | Mainframe Liquidity Mining Workshop with Hummingbot](https://cyberbump.net/mainframe-liquidity-mining-workshop-with-hummingbot/)
-- [FEB 2022 | Vite Liquidity Mining Campaign with Hummingbot](https://solananewstoday.com/tag/hummingbot/)
-- [DEC 2021 | Introducing the Hummingbot Governance Token: HBOT](https://cointelegraph.com/press-releases/introducing-the-hummingbot-governance-token-hbot)
 - [DEC 2021 | MEXC Global Brings Automated Trading Tools to the Platform](https://www.einnews.com/pr_news/557500394/mexc-global-brings-automated-trading-tools-to-the-platform)
 - [NOV 2021 | Hummingbot and Zcoin Announce Liquidity Mining Partnership](https://www.asiablockchainreview.com/hummingbot-and-zcoin-announce-liquidity-mining-partnership/)
 - [OCT 2021 | Team Behind Hummingbot Gives Away Its Code Via Foundation](https://finance.yahoo.com/news/team-behind-amm-hummingbot-gives-144127878.html)
@@ -218,68 +205,20 @@ Please bring to the community’s attention whenever you detect some fishy resou
 - [AUG 2021 | Firefly to Partner with Hummingbot to Enable Automated Trading Strategies on DEX](https://firefly.exchange/blog/firefly-to-partner-with-hummingbot-to-enable-automated-trading-strategies-on-dex)
 - [JUL 2021 | Hummingbot Bounty Hunt (Dydx)](https://dydx.exchange/blog/hummingbird-bounty-hunt)
 - [JUL 2021 | AscendEX Launches Hummingbot Rebate Campaign](https://bitcoinist.com/ascendex-launches-hummingbot-rebate-campaign/)
-- [JUL 2021 | Hummingbot Partners with Crypto.com to Bring New Features](https://www.cryptonewsz.com/hummingbot-partners-with-crypto-com-to-bring-new-features/)
 - [JUN 2021 | Hummingbot Is Building The Native Liquidity Platform For Crypto](https://blog.initialized.com/2021/06/hummingbot-is-building-the-native-liquidity-platform-for-crypto/)
 - [JUN 2021 | Former JP Morgan VP Gets $8m in Funding for Crypto Trading Firm](https://www.thestreet.com/crypto/news/hummingbot-raises-)
 - [JUN 2021 | Cryptocurrency Trading Bot Platform Hummingbot Buzzes With $8M Series A](https://news.crunchbase.com/fintech-ecommerce/cryptocurrency-trading-bot-platform-hummingbot-buzzes-with-8m-series-a/)
 - [JUN 2021 | PIVX Hummingbot Liquidity Mining Campaign](https://pivx.org/news/pivx-hummingbot-liquidity-mining-campaign)
-- [MAY 2021 | ShareToken Liquidity Mining Campaign on Hummingbot](https://sharering.network/sharetoken-liquidity-mining-campaign-on-hummingbot/)
-- [APRIL 2021 | IDEX 2.0 Gets More Liquid: Hummingbot Integration](https://blog.idex.io/all-posts/idex-20-gets-more-liquid-hummingbot-integration)
 - [MAR 2021 | Beaxy Accelerates Automated Trading Through Hummingbot Partnership](https://news.bitcoin.com/beaxy-accelerates-automated-trading-through-hummingbot-partnership/)
-- [JUL 2020 | Democratizing Liquidity Mining on Loopring](https://blogs.loopring.org/democratizing-liquidity-mining-on-loopring/)
 - [APR 2020 | Liquid Integrates Hummingbot’s Algo Trading Solution](https://www.financemagnates.com/cryptocurrency/news/liquid-integrates-hummingbots-algo-trading-solution/)
 - [MAR 2020 | Binance strengthens partnership with algo trading app Hummingbot to grow liquidity mining](https://www.cryptoninjas.net/2020/03/25/binance-strengthens-partnership-with-algo-trading-app-hummingbot-to-grow-liquidity-mining/)
-- [MAR 2020 | Hummingbot will bring more liquidity to Virtuse Exchange](https://www.virtuse.com/hummingbot-integration/)
-- [FEB 2020 | Japanese Exchange Liquid collaborates with HummingBot to Implement Algo Trading Solution](https://www.thecoinrepublic.com/2020/02/05/japanese-exchange-liquid-collaborates-with-hummingbot-to-implement-algo-trading-solution/)
 - [JAN 2020 | Hummingbot X Liquid.com Tokyo Trader Meetup](https://blockcast.cc/events/hummingbot-x-liquid-com-tokyo-trader-meetup/)
 - [JAN 2020 | Hummingbot: Decentralized Market Making, Automating Trading Strategies, Liquidity Mining and High-Frequency Trading (Open source with support for a wide range of centralized and decentralized exchanges)](https://www.publish0x.com/rhyzom/hummingbot-decentralized-market-making-automating-trading-st-xqdrdl)
 
-### Monthly Newsletter
-
-- [AUG 2022 | v1.7.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-aug-2022)
-- [JUL 2022 | v1.6.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-july-2022)
-- [JUN 2022 | v1.5.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-june-2022)
-- [MAY 2022 | v1.4.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-may-2022)
-- [APR 2022 | v1.3.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-april-2022)
-- [MAR 2022 | v1.2.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-march-2022)
-- [FEB 2022 | v1.1.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-february-2022)
-- [JAN 2022 | v1.0.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-january-2022)
-- [DEC 2021 | v0.46.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-december-2021)
-- [NOV 2021 | v0.45.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-november-2021)
-- [OCT 2021 | v0.44.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-october-2021)
-- [SEP 2021 | v0.43.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-september-2021)
-- [AUG 2021 | v0.42.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-august-2021)
-- [JUL 2021 | v0.41.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-july-2021)
-- [JUN 2021 | v0.40.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-june-2021)
-- [MAY 2021 | v0.39.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-may-2021)
-- [APR 2021 | v0.38.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-april-2021)
-- [MAR 2021 | v0.37.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-march-2021)
-- [FEB 2021 | v0.36.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-february-2021)
-- [JAN 2021 | v0.35.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-january-2021)
-- [DEC 2020 | v0.34.0 Release](https://hummingbot.substack.com/p/hummingbot-newsletter-december-2020)
-
-### Hummingbot Community Calls
-
-- [Weekly Developer Call 008 - September 14, 2022](https://youtu.be/WFnBWR-9HGQ)
-- [Monthly Community Call 008 - September 7, 2022](https://www.youtube.com/watch?v=vxY5fPRztnM)
-- [Weekly Developer Call 007 - August 31, 2022](https://www.youtube.com/watch?v=Z4mRfouABPY&t=5s)
-- [Weekly Developer Call 006 - August 24, 2022](https://www.youtube.com/watch?v=f9hXgi_2P0c)
-- [Weekly Developer Call 005 - August 17, 2022](https://www.youtube.com/watch?v=atDlrs8ZoO8)
-- [Weekly Developer Call 004 - August 10, 2022](https://www.youtube.com/watch?v=Z_H0NpA69bs)
-- [Monthly Community Call 007 - August 3, 2022](https://www.youtube.com/watch?v=tCG6QvDqvMM)
-- [Weekly Developer Call 003 - July 27, 2022](https://www.youtube.com/watch?v=HmvzS4ugfgU)
-- [Weekly Developer Call 002 - July 20, 2022](https://drive.google.com/file/d/1BijPhEh2jFfgWzWixoVFAZgycogX5Hfb/view)
-
 ### Reviews
 
-- [Hummingbot Review 2022](https://www.pionex.com/blog/hummingbot-review-2022/)
-- [Hummingbot Review: What You Need to Know](https://forexeatop.com/hummingbot-review/)
-- [Hummingbot Crypto Bot Review: A Free Open-Source Trading Tool](https://fxaudit.com/hummingbot-crypto-bot-review/)
-- [Hummingbot Review: Is It a Good Crypto Bot In 2022?](https://fxeareview.com/hummingbot-review/)
 - [Hummingbot Review: Is This Crypto Bot Safe and Legit?](https://fxtechlab.com/hummingbot-review/)
-- [Hummingbot Review: Is It a Legit Crypto Bot?](https://forexezy.com/hummingbot-review)
 - [What is HummingBot? A Comprehensive Review](https://medium.com/xord/what-is-hummingbot-a-comprehensive-review-9693d3139b28)
-- [Hummingbot Review: How good is this trading bot?](https://scamrobot.org/hummingbot-review/)
 - [Hummingbot Review – An Open Source Approach to Trading Bots](https://bitcourier.co.uk/blog/hummingbot)
 - [HummingBot Crypto Trading Bot Platform Review: Build your own automated](https://coinworldstory.com/hummingbot-crypto-trading-bot/)
 - [Hummingbot Review And Best Alternatives](https://cryptolisty.com/automated-trading/hummingbot-review-and-best-alternatives/)
@@ -291,4 +230,4 @@ Please bring to the community’s attention whenever you detect some fishy resou
 
 This list is initiated by Hummingbot Foundation team for easier references by community users. Please do not use this list as advertisement board or to shill projects or products. Do not hesitate to suggest cleaning PRs for outdated or broken links and articles along with new contributions. Your contributions and suggestions are highly appreciated and welcome.  
 
-[![CC0](http://i.creativecommons.org/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
+[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
