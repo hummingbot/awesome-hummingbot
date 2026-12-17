@@ -207,10 +207,11 @@ The Bot Pod is the Hummingbot podcast on trading bots, AI trading agents and mar
 - [APR 2026 | Episode 2: Building a Grid Scalping Agent](https://www.youtube.com/watch?v=IolYm0zomJM)
 - [APR 2026 | Episode 1: Trading Agents in Condor](https://www.youtube.com/watch?v=O93R_ddB-8o)
 
-### Podcasts
+### Podcasts and Talks
 
 - [SEP 2026 | Freeport Markets - Why Build a Trading Bot and Give Away the Code? (w/ Michael Feng)](https://www.youtube.com/watch?v=b2Flx6ZbXzQ)
 - [AUG 2026 | LiquidCast Podcast #2 (w/ Michael Feng, Hummingbot)](https://www.youtube.com/watch?v=4pobsv6S-vY)
+- [AUG 2026 | Flashbots Agentic MEV Day - The Trading Agent Loop: How to build Claude Code for trading (Michael Feng)](https://www.youtube.com/watch?v=N228EOYE6kQ)
 - [OCT 2022 | Dexalot - In The CLOB Ep. 27 (w/ Michael Feng)](https://www.twitch.tv/videos/1609276258)
 - [JUL 2022 | Open Sourcing the Maker and the Taker. Michael Feng, Founder of Hummingbot - E86](https://podcasts.apple.com/us/podcast/open-sourcing-the-maker-and-the-taker-michael/id1541074732?i=1000570417722)
 - [JUN 2022 | Crypto Breakfast - EVE & Guest Jason Tomlinson from Hummingbot](https://anchor.fm/eveexchange/episodes/Crypto-Breakfast---EVE--Guest-Jason-Tomlinson-from-Hummingbot-June--21--2022-e1k838k)
