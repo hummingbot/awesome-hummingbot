@@ -114,20 +114,14 @@ Strategies from unmerged pull requests, in their authors' forks. **Unreviewed an
 Tools from unmerged pull requests and community repositories. **Unreviewed by Hummingbot Foundation**; the older repositories are no longer maintained.
 
 - [Record and Play test framework](https://github.com/WuonParticle/gateway/tree/feat/record_and_play) - Snapshot-based "record and play" testing for Gateway: record real API responses once, then replay them as deterministic unit tests ([PR #490](https://github.com/hummingbot/gateway/pull/490))
-- [Telegram integration](https://github.com/evseevnn/hummingbot/tree/feat/telegram-integration) - Control and monitor a bot from Telegram ([PR #7550](https://github.com/hummingbot/hummingbot/pull/7550))
-- [New order types](https://github.com/MementoRC/hummingbot/tree/feat/add-new-order-types) - Adds stop, take-profit and other order types to the connector framework ([PR #7254](https://github.com/hummingbot/hummingbot/pull/7254))
 - [Docker s6-overlay](https://github.com/lgrawet/hummingbot/tree/s6-overlay) - Runs the Hummingbot container under s6-overlay ([PR #7805](https://github.com/hummingbot/hummingbot/pull/7805))
 - [Manage Bot Cycles](https://github.com/mlguys/manage-bot-cycles) - This repository contains the sample folder structure to organize bot configurations and scripts to run all your bots at once
 - [Hummingbot Kubernetes](https://github.com/stalkopat/hummingbot-kubernetes) - Running hummingbot on kubernetes
 - [Hummingbot Postprocess](https://github.com/hummingbot/community-tools/tree/main/Hummingbot-Postprocess) - Script to visualise and analyse performance of high-frequency crypto trading bots using Hummingbot
 - [RogerThat](https://github.com/TheHolyRoger/RogerThat) - RogerThat is a standalone webserver designed for use with tradingview webhooks and forwarding them to hummingbot
 - [RogerThat Example - Volume Weighted Moving Average](https://www.tradingview.com/script/t2I0Yz5z-RogerThat-VWMA/)
-- [Flint Connector](https://github.com/Bharath-K-Shetty/flint-hummingbot-connector) - Community spot connector for Flint, the Solana DEX. Run an existing Hummingbot strategy on Flint by changing `exchange` and `market` in its config; includes a terminal demo of stock market making and cross-exchange hedging on Flint's live order book (live trading requires a Flint maker account)
-
-### Useful Guides
-
 - [RogerThat - LightSail Installation Guide](https://www.notion.so/9f84be1db8e24150918577bf5f4b8870)
-- [How To Create SSH Alias In Linux](https://ostechnix.com/how-to-create-ssh-alias-in-linux/)
+- [Flint Connector](https://github.com/Bharath-K-Shetty/flint-hummingbot-connector) - Community spot connector for Flint, the Solana DEX. Run an existing Hummingbot strategy on Flint by changing `exchange` and `market` in its config; includes a terminal demo of stock market making and cross-exchange hedging on Flint's live order book (live trading requires a Flint maker account)
 
 ### Community YouTube Videos
 
