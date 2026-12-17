@@ -136,10 +136,6 @@ Tools from unmerged pull requests and community repositories. **Unreviewed by Hu
 - [NOV 2026 | Claude Code audits the Hummingbot codebase (Coding CLAUDE Code)](https://www.youtube.com/watch?v=Ye-ePTOhb7M)
 - [SEP 2026 | The Hummingbot Strategy V2 Deployment Guide (Alex Hitt)](https://www.youtube.com/watch?v=l4q3YE_OXOk)
 - [SEP 2026 | Condor: a free AI trading workspace on your own computer (Hummingbot_ru)](https://www.youtube.com/watch?v=mQrGTjRe6lA) (Russian)
-- [MAY 2026 | Botcamp Cohort 13: Hat Strategy (Jacob Shiohira)](https://www.youtube.com/watch?v=YOUdTMoI1nA)
-- [MAY 2026 | Botcamp Cohort 13: Hyperliquid Pullback Strategy (Sol Bergren)](https://www.youtube.com/watch?v=dbbGo2_3FE4)
-- [MAY 2026 | Botcamp Cohort 13: Flow Edge Strategy (Isreal Lee)](https://www.youtube.com/watch?v=uwwq0hz-vD4)
-- [MAY 2026 | Botcamp Cohort 13: Perp XEMM (Ho Wei Hong)](https://www.youtube.com/watch?v=z72SQjwZpaE)
 - [MAR 2026 | Hummingbot: adding Dashboard to the latest version with Docker Compose (shousake)](https://www.youtube.com/watch?v=xOuIMm7QU7w) (Chinese)
 - [MAR 2026 | Stellar Hummingbot guide (Rahim Klaber)](https://www.youtube.com/watch?v=bkYXOJ8H6YU)
 - [MAR 2026 | Grid Strike: an "artillery" strategy for Hummingbot (Hummingbot_ru)](https://www.youtube.com/watch?v=BRA5XmNhZWM) (Russian)
@@ -195,37 +191,36 @@ Tools from unmerged pull requests and community repositories. **Unreviewed by Hu
 - [NOV 2019 | Hummingbot Sprint - Session 1 - Research](https://www.youtube.com/watch?v=N46nOYcdKEw)
 - [FEB 2019 | Daxia Podcast Episode 4 with guest Michael Feng](https://www.youtube.com/watch?v=3a4w5H1IZVA)
 
+### The Bot Pod
+
+The Bot Pod is the Hummingbot podcast on trading bots, AI trading agents and market making, streamed on the [Hummingbot YouTube channel](https://www.youtube.com/@Hummingbot).
+
+- [DEC 2026 | Episode 18: AI Trading Agents: What Works + Cohort 14 Announcement](https://www.youtube.com/watch?v=AlW5XdsKd2Q)
+- [DEC 2026 | Episode 17: Is Crypto Market Making Still Viable?](https://www.youtube.com/watch?v=BTVf6tE2US8)
+- [OCT 2026 | Episode 16: Hackathon Recap and Strategy Cloning](https://www.youtube.com/watch?v=slXFHa25gQU)
+- [OCT 2026 | Episode 15: Competition Update + Respawn](https://www.youtube.com/watch?v=QOTg3qfD7UI)
+- [OCT 2026 | Episode 14: Start Your Agents](https://www.youtube.com/watch?v=tVrod3FKwRE)
+- [JUL 2026 | Episode 13: Hackathon Kickoff!](https://www.youtube.com/watch?v=zzDOBUToICA)
+- [JUL 2026 | Episode 12: Condor Sub-Agents, Memory & Automated Reports](https://www.youtube.com/watch?v=bCnCUUWjjiM)
+- [JUN 2026 | Episode 10: Sending Regular Reports with Condor](https://www.youtube.com/watch?v=ZdoHxwxVuMM)
+- [JUN 2026 | Episode 9: Tracking Bot Performance in Condor](https://www.youtube.com/watch?v=HUVPhGsrJrA)
+- [MAY 2026 | Episode 8: Demo Day Highlights and New Condor Features](https://www.youtube.com/watch?v=fdlt23C5yJ4)
+- [MAY 2026 | Episode 7: Deep Dive into Routines](https://www.youtube.com/watch?v=BIksOezjPvw)
+- [MAY 2026 | Episode 6: The New Condor UI](https://www.youtube.com/watch?v=mXhxMeWOFWM)
+- [MAY 2026 | Episode 5: Creating Reports and Using Voice Commands](https://www.youtube.com/watch?v=5OCAAGz9XWg)
+- [APR 2026 | Episode 4: Backtesting in Condor](https://www.youtube.com/watch?v=xWJ8-s6njXY)
+- [APR 2026 | Episode 3: Creating Routines with Condor](https://www.youtube.com/watch?v=OGaQJmrjWqA)
+- [APR 2026 | Episode 2: Building a Grid Scalping Agent](https://www.youtube.com/watch?v=IolYm0zomJM)
+- [APR 2026 | Episode 1: Trading Agents in Condor](https://www.youtube.com/watch?v=O93R_ddB-8o)
+
 ### Podcasts
 
+- [SEP 2026 | Freeport Markets - Why Build a Trading Bot and Give Away the Code? (w/ Michael Feng)](https://www.youtube.com/watch?v=b2Flx6ZbXzQ)
+- [AUG 2026 | LiquidCast Podcast #2 (w/ Michael Feng, Hummingbot)](https://www.youtube.com/watch?v=4pobsv6S-vY)
 - [OCT 2022 | Dexalot - In The CLOB Ep. 27 (w/ Michael Feng)](https://www.twitch.tv/videos/1609276258)
 - [JUL 2022 | Open Sourcing the Maker and the Taker. Michael Feng, Founder of Hummingbot - E86](https://podcasts.apple.com/us/podcast/open-sourcing-the-maker-and-the-taker-michael/id1541074732?i=1000570417722)
 - [JUN 2022 | Crypto Breakfast - EVE & Guest Jason Tomlinson from Hummingbot](https://anchor.fm/eveexchange/episodes/Crypto-Breakfast---EVE--Guest-Jason-Tomlinson-from-Hummingbot-June--21--2022-e1k838k)
 - [JUN 2019 | Ep 40, Hummingbot - Community Driven Market Making with Michael Feng, Co-Founder, and CEO](https://wyre-talks.simplecast.com/episodes/ep-40-hummingbot-community-driven-market-making-RFB_JJ_H)
-
-### News
-
-- [JUN 2022 | Humming Human - a collaboration with Hummingbot](https://www.humanprotocol.org/blog/humming-human-a-collaboration-with-hummingbot)
-- [MAY 2022 | CoinFLEX Integrates With Hummingbot.io](https://smartliquidity.info/2022/05/04/coinflex-integrates-with-hummingbot-io/)
-- [APR 2022 | Harmony April Connectors Bounty](https://www.notion.so/Harmony-April-Connectors-Bounty-ca5ac6bc34d848c9a9b20fd5b67d392c)
-- [APR 2022 | Hummingbot Trading Bots now on LATOKEN Exchange](https://latoken.com/blog/hummingbot-trading-bots-now-on-latoken-exchange/)
-- [MAR 2022 | Pecunia.Finance Funded By SifDAO To Build A Connector Between Sifchain DEX & Hummingbot!](https://medium.com/@pecuniafinancedao/pecunia-finance-funded-by-sifdao-to-build-a-connector-between-sifchain-dex-hummingbot-b2845f843682)
-- [DEC 2021 | MEXC Global Brings Automated Trading Tools to the Platform](https://www.einnews.com/pr_news/557500394/mexc-global-brings-automated-trading-tools-to-the-platform)
-- [NOV 2021 | Hummingbot and Zcoin Announce Liquidity Mining Partnership](https://www.asiablockchainreview.com/hummingbot-and-zcoin-announce-liquidity-mining-partnership/)
-- [OCT 2021 | Team Behind Hummingbot Gives Away Its Code Via Foundation](https://finance.yahoo.com/news/team-behind-amm-hummingbot-gives-144127878.html)
-- [OCT 2021 | Kava Labs Partners With Hummingbot Foundation to Drive Liquidity to the Kava Ecosystem](https://financialpost.com/pmn/press-releases-pmn/business-wire-news-releases-pmn/kava-labs-partners-with-hummingbot-foundation-to-drive-liquidity-to-the-kava-ecosystem)
-- [AUG 2021 | NDAX x Hummingbot: Partnership announcement for advanced market makers](https://ndax.io/blog/article/hummingbot-partnership-announcement-for-advanced-market-makers)
-- [AUG 2021 | Firefly to Partner with Hummingbot to Enable Automated Trading Strategies on DEX](https://firefly.exchange/blog/firefly-to-partner-with-hummingbot-to-enable-automated-trading-strategies-on-dex)
-- [JUL 2021 | Hummingbot Bounty Hunt (Dydx)](https://dydx.exchange/blog/hummingbird-bounty-hunt)
-- [JUL 2021 | AscendEX Launches Hummingbot Rebate Campaign](https://bitcoinist.com/ascendex-launches-hummingbot-rebate-campaign/)
-- [JUN 2021 | Hummingbot Is Building The Native Liquidity Platform For Crypto](https://blog.initialized.com/2021/06/hummingbot-is-building-the-native-liquidity-platform-for-crypto/)
-- [JUN 2021 | Former JP Morgan VP Gets $8m in Funding for Crypto Trading Firm](https://www.thestreet.com/crypto/news/hummingbot-raises-)
-- [JUN 2021 | Cryptocurrency Trading Bot Platform Hummingbot Buzzes With $8M Series A](https://news.crunchbase.com/fintech-ecommerce/cryptocurrency-trading-bot-platform-hummingbot-buzzes-with-8m-series-a/)
-- [JUN 2021 | PIVX Hummingbot Liquidity Mining Campaign](https://pivx.org/news/pivx-hummingbot-liquidity-mining-campaign)
-- [MAR 2021 | Beaxy Accelerates Automated Trading Through Hummingbot Partnership](https://news.bitcoin.com/beaxy-accelerates-automated-trading-through-hummingbot-partnership/)
-- [APR 2020 | Liquid Integrates Hummingbot’s Algo Trading Solution](https://www.financemagnates.com/cryptocurrency/news/liquid-integrates-hummingbots-algo-trading-solution/)
-- [MAR 2020 | Binance strengthens partnership with algo trading app Hummingbot to grow liquidity mining](https://www.cryptoninjas.net/2020/03/25/binance-strengthens-partnership-with-algo-trading-app-hummingbot-to-grow-liquidity-mining/)
-- [JAN 2020 | Hummingbot X Liquid.com Tokyo Trader Meetup](https://blockcast.cc/events/hummingbot-x-liquid-com-tokyo-trader-meetup/)
-- [JAN 2020 | Hummingbot: Decentralized Market Making, Automating Trading Strategies, Liquidity Mining and High-Frequency Trading (Open source with support for a wide range of centralized and decentralized exchanges)](https://www.publish0x.com/rhyzom/hummingbot-decentralized-market-making-automating-trading-st-xqdrdl)
 
 ### Reviews
 
