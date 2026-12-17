@@ -39,9 +39,17 @@ Please bring to the community’s attention whenever you detect some fishy resou
 - [Hummingbot API](https://hummingbot.org/hummingbot-api/)
 - [Condor](https://hummingbot.org/condor/)
 
+> [!WARNING]
+> **Unreviewed code.** The connectors, strategies and tools listed below are community work that was proposed to Hummingbot but not merged. Hummingbot Foundation has not reviewed, audited or tested this code, does not maintain it, and does not endorse it. A listing here only means the fork existed when the list was last updated.
+>
+> - Read the code before you run it. A connector handles your API keys, wallet keys and orders.
+> - Expect it to be out of date. Most forks are behind the current Hummingbot and Gateway releases and may not run without changes.
+> - Test on a testnet, in paper trading, or with funds you can afford to lose.
+> - You use this code at your own risk.
+
 ### Community Connectors (Hummingbot)
 
-Connectors that contributors built and proposed to the [Hummingbot](https://github.com/hummingbot/hummingbot) repository but that are not part of the official codebase. Each one lives in its author's fork. They have not been reviewed or tested by Hummingbot Foundation and may need updating to run on the latest release.
+Connectors that contributors built and proposed to the [Hummingbot](https://github.com/hummingbot/hummingbot) repository but that are not part of the official codebase. Each one lives in its author's fork. **None of them has been reviewed, audited or tested by Hummingbot Foundation**, and they may need updating to run on the latest release.
 
 **Centralized exchanges**
 
@@ -70,7 +78,7 @@ Connectors that contributors built and proposed to the [Hummingbot](https://gith
 
 ### Community Connectors (Gateway)
 
-Chains and DEX connectors proposed to [Gateway](https://github.com/hummingbot/gateway) that live in their authors' forks. The same caution applies: unreviewed, and possibly behind the current Gateway version.
+Chains and DEX connectors proposed to [Gateway](https://github.com/hummingbot/gateway) that live in their authors' forks. **None of them has been reviewed, audited or tested by Hummingbot Foundation**, and they may be behind the current Gateway version.
 
 - [Cardano (Minswap, SundaeSwap)](https://github.com/AIQUANT-Tech/gateway/tree/feat/cardano) - Cardano chain and DEX connectors for Gateway, with a matching [client branch](https://github.com/AIQUANT-Tech/hummingbot/tree/dev) ([PR #484](https://github.com/hummingbot/gateway/pull/484))
 - [ChewySwap](https://github.com/enfluxtech/hummingbot-gateway/tree/feat/chewyswap-integration) - ChewySwap on Shibarium ([PR #359](https://github.com/hummingbot/gateway/pull/359))
@@ -91,6 +99,8 @@ Chains and DEX connectors proposed to [Gateway](https://github.com/hummingbot/ga
 
 ### Community Strategies
 
+Strategies from unmerged pull requests, in their authors' forks. **Unreviewed and untested by Hummingbot Foundation**; nothing here is trading advice, and past results in a pull request say nothing about future performance.
+
 - [Delta-neutral Raydium LP hedging](https://github.com/papapana/hummingbot/tree/feat/lp_cex_hedging) - Hedges a Raydium LP position with a short on a centralized exchange ([PR #7575](https://github.com/hummingbot/hummingbot/pull/7575))
 - [PALM bootstrap](https://github.com/Coiling-Dragon/hummingbot/tree/feat/palm-lp) - Strategy for bootstrapping liquidity on CLMM pools ([PR #7582](https://github.com/hummingbot/hummingbot/pull/7582))
 - [Spread Capture](https://github.com/Haveli-Makers/hummingbot/tree/spread_capture) - Spread capture strategy ([PR #7848](https://github.com/hummingbot/hummingbot/pull/7848))
@@ -100,6 +110,8 @@ Chains and DEX connectors proposed to [Gateway](https://github.com/hummingbot/ga
 - [Botcamp strategies](https://www.botcamp.xyz/strategies) - Strategies and trading agents certified in Botcamp cohorts, each with a video walkthrough
 
 ### Community Tools
+
+Tools from unmerged pull requests and community repositories. **Unreviewed by Hummingbot Foundation**; the older repositories are no longer maintained.
 
 - [Record and Play test framework](https://github.com/WuonParticle/gateway/tree/feat/record_and_play) - Snapshot-based "record and play" testing for Gateway: record real API responses once, then replay them as deterministic unit tests ([PR #490](https://github.com/hummingbot/gateway/pull/490))
 - [Telegram integration](https://github.com/evseevnn/hummingbot/tree/feat/telegram-integration) - Control and monitor a bot from Telegram ([PR #7550](https://github.com/hummingbot/hummingbot/pull/7550))
