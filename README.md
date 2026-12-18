@@ -122,6 +122,7 @@ Tools from unmerged pull requests and community repositories. **Unreviewed by Hu
 - [RogerThat Example - Volume Weighted Moving Average](https://www.tradingview.com/script/t2I0Yz5z-RogerThat-VWMA/)
 - [RogerThat - LightSail Installation Guide](https://www.notion.so/9f84be1db8e24150918577bf5f4b8870)
 - [Flint Connector](https://github.com/Bharath-K-Shetty/flint-hummingbot-connector) - Community spot connector for Flint, the Solana DEX. Run an existing Hummingbot strategy on Flint by changing `exchange` and `market` in its config; includes a terminal demo of stock market making and cross-exchange hedging on Flint's live order book (live trading requires a Flint maker account)
+- [blockmachine](https://blockmachine.io/) - RPC endpoints for seven Gateway networks: Ethereum `mainnet`, `arbitrum`, `base`, `bsc`, `optimism`, `polygon` and `robinhoodchain`. Set a network's `nodeURL` to `https://rpc-base.blockmachine.io` (or `rpc-eth`, `rpc-arbitrum`, `rpc-bsc`, `rpc-optimism`, `rpc-polygon`, `rpc-robinhood`); the public endpoints work without a key, and on paid plans archive and trace calls cost the same as any other call
 
 ### Community YouTube Videos
 
