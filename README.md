@@ -122,6 +122,7 @@ Tools from unmerged pull requests and community repositories. **Unreviewed by Hu
 - [RogerThat Example - Volume Weighted Moving Average](https://www.tradingview.com/script/t2I0Yz5z-RogerThat-VWMA/)
 - [RogerThat - LightSail Installation Guide](https://www.notion.so/9f84be1db8e24150918577bf5f4b8870)
 - [Flint Connector](https://github.com/Bharath-K-Shetty/flint-hummingbot-connector) - Community spot connector for Flint, the Solana DEX. Run an existing Hummingbot strategy on Flint by changing `exchange` and `market` in its config; includes a terminal demo of stock market making and cross-exchange hedging on Flint's live order book (live trading requires a Flint maker account)
+- [0xArchive](https://0xarchive.io/?utm_source=awesome-hummingbot&utm_medium=referral) - Crypto trading data for Hyperliquid and Lighter over REST and WebSocket: historical order books, trades, funding and liquidations. Includes a [backtesting data guide](https://docs.0xarchive.io/guides/point-in-time-backtesting)
 
 ### Community YouTube Videos
 
