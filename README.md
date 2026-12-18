@@ -122,6 +122,7 @@ Tools from unmerged pull requests and community repositories. **Unreviewed by Hu
 - [RogerThat Example - Volume Weighted Moving Average](https://www.tradingview.com/script/t2I0Yz5z-RogerThat-VWMA/)
 - [RogerThat - LightSail Installation Guide](https://www.notion.so/9f84be1db8e24150918577bf5f4b8870)
 - [Flint Connector](https://github.com/Bharath-K-Shetty/flint-hummingbot-connector) - Community spot connector for Flint, the Solana DEX. Run an existing Hummingbot strategy on Flint by changing `exchange` and `market` in its config; includes a terminal demo of stock market making and cross-exchange hedging on Flint's live order book (live trading requires a Flint maker account)
+- [Dinero en la Mesa: perp DEX cost data for agents](https://dineroenlamesa.com/agents/) - Free, read-only MCP server and API with the all-in cost (taker fee on both legs plus slippage read from each live order book) of opening and closing a position on 24 perp DEXs, plus funding per 8 hours. A Hummingbot or Condor agent can check it before choosing where to route a perp order. Some extra tools are paid per call in USDC.
 
 ### Community YouTube Videos
 
