@@ -1524,6 +1524,13 @@
       "verified": "2026-12-18"
     },
     {
+      "name": "SOL quote comparison",
+      "url": "https://github.com/bitpont/hummingbot-quote-comparison",
+      "section": "tools",
+      "description": "Compare Hummingbot order book depth for 1 and 10 SOL with Bitpont swap estimates, including an offline replay. No orders are placed.",
+      "repo": "bitpont/hummingbot-quote-comparison"
+    },
+    {
       "name": "Botcamp",
       "url": "https://www.botcamp.xyz/",
       "section": "courses",
