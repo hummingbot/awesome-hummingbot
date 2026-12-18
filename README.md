@@ -140,7 +140,7 @@ Tools from unmerged pull requests and community repositories. **Unreviewed by Hu
 - [JAN 2026 | Hummingbot API in practice: controlling your bot with Python and Codex (shousake)](https://www.youtube.com/watch?v=yS57Zgdddlg) (Chinese)
 - [JAN 2026 | How to earn with Hummingbot: calculation, strategy, result (Hummingbot_ru)](https://www.youtube.com/watch?v=i7Xxux6Ju9E) (Russian)
 - [DEC 2025 | Installing Hummingbot from scratch and running an arbitrage strategy (frank liu)](https://www.youtube.com/watch?v=zW1zU0a8eRs) (Chinese)
-- [DEC 2025 | Hummingbot API full setup: Docker, web panel and exchange API keys (shousake)](https://www.youtube.com/watch?v=eXzVGubZw8Q) (Chinese)
+- [NOV 2025 | Hummingbot API full setup: Docker, web panel and exchange API keys (shousake)](https://www.youtube.com/watch?v=eXzVGubZw8Q) (Chinese)
 - [JUL 2025 | Hummingbot arbitrage strategy (随机漫步的傻瓜)](https://www.youtube.com/watch?v=bAkpBzmRJws) (Chinese)
 - [SEP 2022 | Hummingbot Demystified Part 1](https://www.youtube.com/watch?v=Xau4MeN6foM)
 - [AUG 2022 | Community Videos Advanced Hummingbot Docker Image by Peter](https://www.youtube.com/watch?v=f9hXgi_2P0c&t=2s)
@@ -179,7 +179,7 @@ Tools from unmerged pull requests and community repositories. **Unreviewed by Hu
 - [OCT 2020 | NEM presents Hummingbot and Liquidity Mining Tutorial for the NEM Community](https://www.youtube.com/watch?v=dYH69sn3QGU)
 - [AUG 2020 | Hummingbot Website Hypersprint - Research Part 2](https://www.youtube.com/watch?v=TMBZR_JWxxM)
 - [AUG 2020 | Hummingbot Website Hypersprint - Research Part 1](https://www.youtube.com/watch?v=FwH_7fVPKNU)
-- [DEC 2019 | #KCN #Zilliqa and #Hummingbot a liquidity mining partnership](https://www.youtube.com/watch?v=gbPWx5zLWX8)
+- [DEC 2019 | #KCN #Zilliqa and #Hummingbot a liquidity mining partnership](https://www.youtube.com/watch?v=gbPWx5zLWX8)
 - [NOV 2019 | Decentralized Approach to Market Making](https://www.youtube.com/watch?v=YlXplLe72Qs)
 - [NOV 2019 | Hummingbot Sprint - Session 3 - User Testing](https://www.youtube.com/watch?v=OmS8BkKSQMo)
 - [NOV 2019 | Hummingbot Sprint - Session 2 - User Story Map](https://www.youtube.com/watch?v=d64aQHvmPYY)
@@ -216,7 +216,7 @@ The Bot Pod is the Hummingbot podcast on trading bots, AI trading agents and mar
 - [OCT 2022 | Dexalot - In The CLOB Ep. 27 (w/ Michael Feng)](https://www.twitch.tv/videos/1609276258)
 - [JUL 2022 | Open Sourcing the Maker and the Taker. Michael Feng, Founder of Hummingbot - E86](https://podcasts.apple.com/us/podcast/open-sourcing-the-maker-and-the-taker-michael/id1541074732?i=1000570417722)
 - [JUN 2022 | Crypto Breakfast - EVE & Guest Jason Tomlinson from Hummingbot](https://anchor.fm/eveexchange/episodes/Crypto-Breakfast---EVE--Guest-Jason-Tomlinson-from-Hummingbot-June--21--2022-e1k838k)
-- [JUN 2019 | Ep 40, Hummingbot - Community Driven Market Making with Michael Feng, Co-Founder, and CEO](https://wyre-talks.simplecast.com/episodes/ep-40-hummingbot-community-driven-market-making-RFB_JJ_H)
+- [JUN 2019 | Ep 40, Hummingbot - Community Driven Market Making with Michael Feng, Co-Founder, and CEO](https://wyre-talks.simplecast.com/episodes/ep-40-hummingbot-community-driven-market-making-RFB_JJ_H)
 
 ### Reviews
 
