@@ -1,0 +1,10 @@
+name = "DEC 2019 | #KCN #Zilliqa and #Hummingbot a liquidity mining partnership"
+url = "https://www.youtube.com/watch?v=gbPWx5zLWX8"
+section = "videos"
+description = "Community video from December 2019."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

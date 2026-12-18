@@ -1,0 +1,15 @@
+name = "Grid Strike backtesting"
+url = "https://github.com/phyer/hummingbot/tree/fix/grid-strike-backtest"
+section = "strategies"
+description = "A GridExecutor simulator for backtesting the Grid Strike strategy. The upstream proposal was closed without a merge."
+kind = "strategy"
+license = "Apache-2.0"
+status = "active"
+compatibility = ["fork", "v2-controllers"]
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+repo = "phyer/hummingbot"
+ref = "fix/grid-strike-backtest"
+proposal = "https://github.com/hummingbot/hummingbot/pull/8158"
+verified = 2026-12-18

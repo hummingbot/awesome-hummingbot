@@ -1,0 +1,15 @@
+name = "DeltaDeFi"
+url = "https://github.com/deltadefi-protocol/hummingbot/tree/master"
+section = "connectors-dex"
+description = "Connector for the Cardano order book DEX DeltaDeFi, from the DeltaDeFi team. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "active"
+compatibility = ["fork"]
+needs = "trade-only-wallet"
+funds = "you"
+pay = ["free"]
+repo = "deltadefi-protocol/hummingbot"
+ref = "master"
+proposal = "https://github.com/hummingbot/hummingbot/pull/8001"
+verified = 2026-12-18

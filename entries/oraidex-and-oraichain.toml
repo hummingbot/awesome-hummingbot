@@ -1,0 +1,15 @@
+name = "OraiDEX and Oraichain"
+url = "https://github.com/oraidex/hummingbot-gateway/tree/feat/add_oraidex_to_gateway"
+section = "connectors-gateway"
+description = "Oraichain mainnet and the OraiDEX order book. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "maintenance"
+compatibility = ["fork", "gateway"]
+needs = "trade-only-wallet"
+funds = "you"
+pay = ["free"]
+repo = "oraidex/hummingbot-gateway"
+ref = "feat/add_oraidex_to_gateway"
+proposal = "https://github.com/hummingbot/gateway/pull/324"
+verified = 2026-12-18

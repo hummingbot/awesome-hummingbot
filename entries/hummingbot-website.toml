@@ -1,0 +1,11 @@
+name = "Hummingbot website"
+url = "https://hummingbot.org/"
+section = "docs"
+description = "Official Hummingbot Foundation website and documentation home."
+kind = "docs"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+official = true
+verified = 2026-12-18

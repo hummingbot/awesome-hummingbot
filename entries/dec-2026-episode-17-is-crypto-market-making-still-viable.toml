@@ -1,0 +1,11 @@
+name = "DEC 2026 | Episode 17: Is Crypto Market Making Still Viable?"
+url = "https://www.youtube.com/watch?v=BTVf6tE2US8"
+section = "botpod"
+description = "The Bot Pod episode 17 from December 2026."
+kind = "podcast"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+official = true
+verified = 2026-12-18

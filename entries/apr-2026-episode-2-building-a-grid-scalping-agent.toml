@@ -1,0 +1,11 @@
+name = "APR 2026 | Episode 2: Building a Grid Scalping Agent"
+url = "https://www.youtube.com/watch?v=IolYm0zomJM"
+section = "botpod"
+description = "The Bot Pod episode 2 from April 2026."
+kind = "podcast"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+official = true
+verified = 2026-12-18

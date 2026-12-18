@@ -1,0 +1,10 @@
+name = "MAR 2026 | Stellar Hummingbot guide (Rahim Klaber)"
+url = "https://www.youtube.com/watch?v=bkYXOJ8H6YU"
+section = "videos"
+description = "Community video from March 2026."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

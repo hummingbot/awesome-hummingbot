@@ -1,0 +1,10 @@
+name = "NOV 2025 | Hummingbot API full setup: Docker, web panel and exchange API keys (shousake)"
+url = "https://www.youtube.com/watch?v=eXzVGubZw8Q"
+section = "videos"
+description = "Community video in Chinese from November 2025."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

@@ -1,0 +1,15 @@
+name = "WuXing dynamic spread"
+url = "https://github.com/sjhddh/hummingbot/tree/feat/wuxing-market-making-strategy"
+section = "strategies"
+description = "Market making script with a five-phase dynamic spread. The upstream proposal was closed without a merge."
+kind = "strategy"
+license = "Apache-2.0"
+status = "active"
+compatibility = ["fork", "scripts"]
+needs = "api-key"
+funds = "you"
+pay = ["free"]
+repo = "sjhddh/hummingbot"
+ref = "feat/wuxing-market-making-strategy"
+proposal = "https://github.com/hummingbot/hummingbot/pull/7976"
+verified = 2026-12-18

@@ -1,0 +1,10 @@
+name = "JUL 2025 | Hummingbot arbitrage strategy (随机漫步的傻瓜)"
+url = "https://www.youtube.com/watch?v=bAkpBzmRJws"
+section = "videos"
+description = "Community video in Chinese from July 2025."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

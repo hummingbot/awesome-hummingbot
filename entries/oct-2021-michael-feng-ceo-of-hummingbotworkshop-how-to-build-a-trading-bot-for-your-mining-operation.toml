@@ -1,0 +1,10 @@
+name = "OCT 2021 | Michael Feng, CEO of HummingBotWorkshop: How To Build A Trading Bot For Your Mining Operation"
+url = "https://www.youtube.com/watch?v=YNllUby8qb0"
+section = "videos"
+description = "Community video from October 2021."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

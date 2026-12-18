@@ -1,0 +1,15 @@
+name = "Shibarium and ShibaSwap"
+url = "https://github.com/enfluxtech/hummingbot-gateway/tree/feat/shibarium-shibaswap-integration"
+section = "connectors-gateway"
+description = "Shibarium chain and ShibaSwap connector. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "archived"
+compatibility = ["fork", "gateway"]
+needs = "trade-only-wallet"
+funds = "you"
+pay = ["free"]
+repo = "enfluxtech/hummingbot-gateway"
+ref = "feat/shibarium-shibaswap-integration"
+proposal = "https://github.com/hummingbot/gateway/pull/357"
+verified = 2026-12-18

@@ -1,0 +1,10 @@
+name = "FEB 2022 | Firefly to Partner with Hummingbot to Enable Automated Trading Strategies on DEX"
+url = "https://www.youtube.com/watch?v=8mO13y6YqEM"
+section = "videos"
+description = "Community video from February 2022."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

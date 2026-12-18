@@ -1,0 +1,10 @@
+name = "RogerThat Example - Volume Weighted Moving Average"
+url = "https://www.tradingview.com/script/t2I0Yz5z-RogerThat-VWMA/"
+section = "tools"
+description = "Example TradingView script that sends alerts through RogerThat."
+kind = "tool"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

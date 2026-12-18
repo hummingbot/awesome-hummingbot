@@ -1,0 +1,13 @@
+name = "Flint Connector"
+url = "https://github.com/Bharath-K-Shetty/flint-hummingbot-connector"
+section = "connectors-dex"
+description = "Community spot connector for the Flint exchange on Solana. An existing strategy points at it by changing the exchange and market settings. Live trading needs a maker account."
+kind = "connector"
+license = "Apache-2.0"
+status = "active"
+compatibility = ["standalone"]
+needs = "api-key"
+funds = "you"
+pay = ["free"]
+repo = "Bharath-K-Shetty/flint-hummingbot-connector"
+verified = 2026-12-18

@@ -1,0 +1,10 @@
+name = "Hummingbot Review – An Open Source Approach to Trading Bots"
+url = "https://bitcourier.co.uk/blog/hummingbot"
+section = "articles"
+description = "Third-party article about Hummingbot."
+kind = "article"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

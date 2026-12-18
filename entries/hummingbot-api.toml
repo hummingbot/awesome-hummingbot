@@ -1,0 +1,14 @@
+name = "Hummingbot API"
+url = "https://github.com/hummingbot/hummingbot-api"
+section = "interfaces"
+description = "REST API that runs Hummingbot bots and stores exchange credentials on the machine where it is installed."
+kind = "api"
+license = "MIT"
+status = "active"
+compatibility = ["hummingbot-api"]
+needs = "api-key"
+funds = "you"
+pay = ["free"]
+repo = "hummingbot/hummingbot-api"
+official = true
+verified = 2026-12-18

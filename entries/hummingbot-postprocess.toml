@@ -1,0 +1,15 @@
+name = "Hummingbot Postprocess"
+url = "https://github.com/hummingbot/community-tools/tree/main/Hummingbot-Postprocess"
+section = "tools"
+description = "Script to visualise and analyse performance of high-frequency crypto trading bots using Hummingbot."
+kind = "tool"
+license = "Apache-2.0"
+status = "maintenance"
+compatibility = ["standalone"]
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+repo = "hummingbot/community-tools"
+ref = "main"
+official = true
+verified = 2026-12-18

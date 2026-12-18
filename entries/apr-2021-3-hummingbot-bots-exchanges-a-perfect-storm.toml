@@ -1,0 +1,10 @@
+name = "APR 2021 | 3-Hummingbot: Bots + Exchanges: A Perfect Storm"
+url = "https://www.youtube.com/watch?v=KSaudj_6PlQ"
+section = "videos"
+description = "Community video from April 2021."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

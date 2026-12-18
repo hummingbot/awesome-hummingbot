@@ -1,0 +1,14 @@
+name = "Gateway"
+url = "https://github.com/hummingbot/gateway"
+section = "core"
+description = "Middleware that standardizes DEX endpoints and signs requests with a wallet configured on your machine."
+kind = "gateway"
+license = "Apache-2.0"
+status = "active"
+compatibility = ["gateway"]
+needs = "trade-only-wallet"
+funds = "you"
+pay = ["free"]
+repo = "hummingbot/gateway"
+official = true
+verified = 2026-12-18

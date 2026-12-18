@@ -1,0 +1,11 @@
+name = "Botcamp strategies"
+url = "https://www.botcamp.xyz/strategies"
+section = "strategies"
+description = "Strategies and trading agents published by Botcamp, with a video walkthrough for each."
+kind = "course"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+official = true
+verified = 2026-12-18

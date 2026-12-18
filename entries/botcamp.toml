@@ -1,0 +1,11 @@
+name = "Botcamp"
+url = "https://www.botcamp.xyz/"
+section = "courses"
+description = "Courses and cohorts for Hummingbot and trading agents."
+kind = "course"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["paid"]
+official = true
+verified = 2026-12-18

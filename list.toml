@@ -1,0 +1,111 @@
+# Settings and sections. Each entry is one file in entries/.
+# README.md, entries.json and entries.schema.json are rebuilt from these (python3 build.py).
+# See CONTRIBUTING.md for the fields. Only name, url, section and description are required.
+
+[list]
+name = "awesome-hummingbot"
+about = "A curated catalog of the Hummingbot ecosystem for people and AI agents."
+maintainer = "Hummingbot Foundation"
+license = "CC0-1.0"
+reviewed = 2026-12-18
+
+# Sections, in the order they appear. Entries are sorted alphabetically inside each one.
+
+[[section]]
+id = "core"
+title = "Core repositories"
+group = "Official core and interfaces"
+group_intro = "Software maintained by Hummingbot Foundation. Prefer these over a community fork."
+intro = "The trading client and Gateway, the DEX middleware."
+
+[[section]]
+id = "interfaces"
+title = "Interfaces"
+group = "Official core and interfaces"
+intro = "The Hummingbot API and the Python client that calls it."
+
+[[section]]
+id = "docs"
+title = "Documentation"
+group = "Official core and interfaces"
+intro = "Official documentation pages."
+
+[[section]]
+id = "agents"
+title = "AI agents and MCP"
+intro = "The official agent harness, and the MCP server, which is archived. The skills repository is being deprecated and is not listed."
+
+[[section]]
+id = "strategies"
+title = "Strategies and controllers"
+intro = "Community strategies from forks, plus the Botcamp strategy library. A fork listed here was not audited. Nothing here is trading advice."
+
+[[section]]
+id = "connectors-cex"
+title = "Centralized exchanges"
+group = "Community connectors and forks"
+group_intro = "Connectors and Gateway integrations that were proposed upstream and still live in the author's repository. Hummingbot Foundation has not audited them. A closed proposal was not merged. Read the code before you run it, and expect it to lag the current release."
+intro = "Spot and perpetual connectors for centralized exchanges."
+
+[[section]]
+id = "connectors-dex"
+title = "Decentralized venues"
+group = "Community connectors and forks"
+intro = "Connectors for decentralized venues."
+
+[[section]]
+id = "connectors-gateway"
+title = "Gateway chains and DEXes"
+group = "Community connectors and forks"
+intro = "Chain and DEX connectors for Gateway."
+
+[[section]]
+id = "dashboards"
+title = "Dashboards"
+group = "Dashboards and infrastructure"
+group_intro = "Dashboards, deployment examples and community tools. Older community repositories may no longer be maintained; their status tag says so."
+
+[[section]]
+id = "infra"
+title = "Deployment and infrastructure"
+group = "Dashboards and infrastructure"
+intro = "Installers, research projects and deployment notes."
+
+[[section]]
+id = "tools"
+title = "Community tools"
+group = "Dashboards and infrastructure"
+intro = "Utilities that sit beside the client."
+
+[[section]]
+id = "courses"
+title = "Courses"
+group = "Education and media"
+group_intro = "Courses, videos, the Bot Pod, talks and articles. A video listing is not a review of the strategy it shows."
+
+[[section]]
+id = "videos"
+title = "Videos"
+group = "Education and media"
+
+[[section]]
+id = "botpod"
+title = "The Bot Pod"
+group = "Education and media"
+intro = "The Hummingbot podcast on trading bots, AI trading agents and market making."
+
+[[section]]
+id = "talks"
+title = "Podcasts and talks"
+group = "Education and media"
+
+[[section]]
+id = "articles"
+title = "Articles and reviews"
+group = "Education and media"
+intro = "Third-party articles. They are not Foundation reviews."
+
+[[section]]
+id = "community"
+title = "Community"
+intro = "Channels and programs run with Hummingbot Foundation."

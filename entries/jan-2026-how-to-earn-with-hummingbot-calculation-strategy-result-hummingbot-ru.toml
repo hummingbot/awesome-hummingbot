@@ -1,0 +1,10 @@
+name = "JAN 2026 | How to earn with Hummingbot: calculation, strategy, result (Hummingbot_ru)"
+url = "https://www.youtube.com/watch?v=i7Xxux6Ju9E"
+section = "videos"
+description = "Community video in Russian from January 2026."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

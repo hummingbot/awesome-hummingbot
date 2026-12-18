@@ -1,0 +1,11 @@
+name = "Reporting"
+url = "https://reporting.hummingbot.org/"
+section = "dashboards"
+description = "Public dashboard of trade volume reported by Hummingbot instances."
+kind = "tool"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+official = true
+verified = 2026-12-18
