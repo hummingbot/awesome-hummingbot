@@ -1,0 +1,10 @@
+name = "SEP 2026 | Condor: a free AI trading workspace on your own computer (Hummingbot_ru)"
+url = "https://www.youtube.com/watch?v=mQrGTjRe6lA"
+section = "videos"
+description = "Community video in Russian from September 2026."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

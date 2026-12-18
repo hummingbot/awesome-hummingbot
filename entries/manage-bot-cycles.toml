@@ -1,0 +1,13 @@
+name = "Manage Bot Cycles"
+url = "https://github.com/mlguys/manage-bot-cycles"
+section = "tools"
+description = "This repository contains the sample folder structure to organize bot configurations and scripts to run all your bots at once."
+kind = "tool"
+license = "GPL-3.0"
+status = "maintenance"
+compatibility = ["standalone"]
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+repo = "mlguys/manage-bot-cycles"
+verified = 2026-12-18

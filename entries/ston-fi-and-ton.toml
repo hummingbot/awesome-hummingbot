@@ -1,0 +1,15 @@
+name = "STON.fi and TON"
+url = "https://github.com/robotter-ai/gateway/tree/feat/pr/stonfi"
+section = "connectors-gateway"
+description = "STON.fi connector and TON chain. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "maintenance"
+compatibility = ["fork", "gateway"]
+needs = "trade-only-wallet"
+funds = "you"
+pay = ["free"]
+repo = "robotter-ai/gateway"
+ref = "feat/pr/stonfi"
+proposal = "https://github.com/hummingbot/gateway/pull/395"
+verified = 2026-12-18

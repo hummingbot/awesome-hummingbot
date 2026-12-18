@@ -1,0 +1,15 @@
+name = "Docker s6-overlay"
+url = "https://github.com/lgrawet/hummingbot/tree/s6-overlay"
+section = "infra"
+description = "Runs the Hummingbot container under s6-overlay. The upstream proposal was closed without a merge."
+kind = "infra"
+license = "Apache-2.0"
+status = "maintenance"
+compatibility = ["fork"]
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+repo = "lgrawet/hummingbot"
+ref = "s6-overlay"
+proposal = "https://github.com/hummingbot/hummingbot/pull/7805"
+verified = 2026-12-18

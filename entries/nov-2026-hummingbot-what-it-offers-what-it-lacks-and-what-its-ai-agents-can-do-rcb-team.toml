@@ -1,0 +1,10 @@
+name = "NOV 2026 | Hummingbot: What It Offers, What It Lacks, and What Its AI Agents Can Do (RCB Team)"
+url = "https://www.youtube.com/watch?v=4tHNp0b0NIw"
+section = "videos"
+description = "Community video from November 2026."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

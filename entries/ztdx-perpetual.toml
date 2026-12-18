@@ -1,0 +1,15 @@
+name = "ZTDX Perpetual"
+url = "https://github.com/jetlee12/hummingbot/tree/feature/ztdx-perpetual-connector"
+section = "connectors-cex"
+description = "Perpetual connector for ZTDX. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "active"
+compatibility = ["fork"]
+needs = "api-key"
+funds = "you"
+pay = ["free"]
+repo = "jetlee12/hummingbot"
+ref = "feature/ztdx-perpetual-connector"
+proposal = "https://github.com/hummingbot/hummingbot/pull/8456"
+verified = 2026-12-18

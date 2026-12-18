@@ -1,0 +1,11 @@
+name = "Bounties"
+url = "https://hummingbot.org/bounties/"
+section = "community"
+description = "Official bounty board for Hummingbot contributors."
+kind = "community"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+official = true
+verified = 2026-12-18

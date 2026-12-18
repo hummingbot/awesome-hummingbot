@@ -1,0 +1,11 @@
+name = "X"
+url = "https://x.com/_hummingbot"
+section = "community"
+description = "Official Hummingbot account on X."
+kind = "community"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+official = true
+verified = 2026-12-18

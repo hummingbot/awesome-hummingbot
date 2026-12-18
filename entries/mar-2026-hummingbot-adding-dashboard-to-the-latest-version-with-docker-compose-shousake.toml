@@ -1,0 +1,10 @@
+name = "MAR 2026 | Hummingbot: adding Dashboard to the latest version with Docker Compose (shousake)"
+url = "https://www.youtube.com/watch?v=xOuIMm7QU7w"
+section = "videos"
+description = "Community video in Chinese from March 2026."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

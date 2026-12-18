@@ -1,0 +1,10 @@
+name = "AUG 2026 | Flashbots Agentic MEV Day - The Trading Agent Loop: How to build Claude Code for trading (Michael Feng)"
+url = "https://www.youtube.com/watch?v=N228EOYE6kQ"
+section = "talks"
+description = "Podcast or talk from August 2026."
+kind = "podcast"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

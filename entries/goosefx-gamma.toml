@@ -1,0 +1,15 @@
+name = "GooseFX Gamma"
+url = "https://github.com/GooseFX1/gateway/tree/development"
+section = "connectors-gateway"
+description = "Oracle-based swaps on GooseFX Gamma (Solana). The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "maintenance"
+compatibility = ["fork", "gateway"]
+needs = "trade-only-wallet"
+funds = "you"
+pay = ["free"]
+repo = "GooseFX1/gateway"
+ref = "development"
+proposal = "https://github.com/hummingbot/gateway/pull/453"
+verified = 2026-12-18

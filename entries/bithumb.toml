@@ -1,0 +1,15 @@
+name = "Bithumb"
+url = "https://github.com/NolanKiwi/hummingbot/tree/feat/add-bithumb-exchange-connector"
+section = "connectors-cex"
+description = "Spot connector for the Korean exchange Bithumb. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "active"
+compatibility = ["fork"]
+needs = "api-key"
+funds = "you"
+pay = ["free"]
+repo = "NolanKiwi/hummingbot"
+ref = "feat/add-bithumb-exchange-connector"
+proposal = "https://github.com/hummingbot/hummingbot/pull/8134"
+verified = 2026-12-18

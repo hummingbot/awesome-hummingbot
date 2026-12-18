@@ -1,0 +1,14 @@
+name = "Hummingbot MCP"
+url = "https://github.com/hummingbot/mcp"
+section = "agents"
+description = "Archived Model Context Protocol server that calls the Hummingbot API."
+kind = "mcp"
+license = "Apache-2.0"
+status = "archived"
+compatibility = ["hummingbot-api"]
+needs = "hummingbot-api"
+funds = "you"
+pay = ["free"]
+repo = "hummingbot/mcp"
+official = true
+verified = 2026-12-18

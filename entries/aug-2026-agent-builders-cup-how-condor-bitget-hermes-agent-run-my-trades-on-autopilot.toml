@@ -1,0 +1,10 @@
+name = "AUG 2026 | Agent Builders Cup: How Condor, Bitget, & Hermes Agent Run My Trades on Autopilot"
+url = "https://www.youtube.com/watch?v=z4_glUxQlWg"
+section = "videos"
+description = "Community video from August 2026."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

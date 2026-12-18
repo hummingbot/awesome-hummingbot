@@ -1,0 +1,11 @@
+name = "JUL 2026 | Episode 13: Hackathon Kickoff!"
+url = "https://www.youtube.com/watch?v=zzDOBUToICA"
+section = "botpod"
+description = "The Bot Pod episode 13 from July 2026."
+kind = "podcast"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+official = true
+verified = 2026-12-18

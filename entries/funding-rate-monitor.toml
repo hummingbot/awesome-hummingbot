@@ -1,0 +1,15 @@
+name = "Funding rate monitor"
+url = "https://github.com/GunnlaugurCalvi/hummingbot/tree/zoid-ACNC"
+section = "strategies"
+description = "Draft script that watches funding rates and acts on the best premium. The upstream proposal was closed without a merge."
+kind = "strategy"
+license = "Apache-2.0"
+status = "maintenance"
+compatibility = ["fork", "scripts"]
+needs = "api-key"
+funds = "you"
+pay = ["free"]
+repo = "GunnlaugurCalvi/hummingbot"
+ref = "zoid-ACNC"
+proposal = "https://github.com/hummingbot/hummingbot/pull/6921"
+verified = 2026-12-18

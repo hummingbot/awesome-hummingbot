@@ -1,0 +1,11 @@
+name = "MAY 2026 | Episode 5: Creating Reports and Using Voice Commands"
+url = "https://www.youtube.com/watch?v=5OCAAGz9XWg"
+section = "botpod"
+description = "The Bot Pod episode 5 from May 2026."
+kind = "podcast"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+official = true
+verified = 2026-12-18

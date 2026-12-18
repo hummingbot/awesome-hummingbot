@@ -1,0 +1,15 @@
+name = "SynFutures"
+url = "https://github.com/SynFutures/gateway/tree/main"
+section = "connectors-gateway"
+description = "Perpetual connector, from the SynFutures team. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "archived"
+compatibility = ["fork", "gateway"]
+needs = "trade-only-wallet"
+funds = "you"
+pay = ["free"]
+repo = "SynFutures/gateway"
+ref = "main"
+proposal = "https://github.com/hummingbot/gateway/pull/321"
+verified = 2026-12-18

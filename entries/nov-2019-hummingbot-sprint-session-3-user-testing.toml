@@ -1,0 +1,10 @@
+name = "NOV 2019 | Hummingbot Sprint - Session 3 - User Testing"
+url = "https://www.youtube.com/watch?v=OmS8BkKSQMo"
+section = "videos"
+description = "Community video from November 2019."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

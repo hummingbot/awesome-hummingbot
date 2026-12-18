@@ -1,0 +1,14 @@
+name = "Quants Lab"
+url = "https://github.com/hummingbot/quants-lab"
+section = "infra"
+description = "Python research project for historical data, metrics, backtests and trading configurations."
+kind = "tool"
+license = "Apache-2.0"
+status = "maintenance"
+compatibility = ["standalone"]
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+repo = "hummingbot/quants-lab"
+official = true
+verified = 2026-12-18

@@ -1,0 +1,11 @@
+name = "Hummingbot API documentation"
+url = "https://hummingbot.org/hummingbot-api/"
+section = "docs"
+description = "Official documentation for the Hummingbot API."
+kind = "docs"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+official = true
+verified = 2026-12-18

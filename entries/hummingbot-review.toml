@@ -1,0 +1,10 @@
+name = "Hummingbot Review"
+url = "https://tradingbot.info/hummingbot-review/"
+section = "articles"
+description = "Third-party article about Hummingbot."
+kind = "article"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18
