@@ -1,0 +1,10 @@
+name = "AUG 2026 | LiquidCast Podcast #2 (w/ Michael Feng, Hummingbot)"
+url = "https://www.youtube.com/watch?v=4pobsv6S-vY"
+section = "talks"
+description = "Podcast or talk from August 2026."
+kind = "podcast"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

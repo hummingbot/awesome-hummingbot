@@ -1,0 +1,14 @@
+name = "Condor"
+url = "https://github.com/hummingbot/condor"
+section = "agents"
+description = "Open source agent harness and Telegram bot that monitors and trades through the Hummingbot API."
+kind = "agent"
+license = "MIT"
+status = "active"
+compatibility = ["hummingbot-api", "standalone"]
+needs = "hummingbot-api"
+funds = "you"
+pay = ["free"]
+repo = "hummingbot/condor"
+official = true
+verified = 2026-12-18

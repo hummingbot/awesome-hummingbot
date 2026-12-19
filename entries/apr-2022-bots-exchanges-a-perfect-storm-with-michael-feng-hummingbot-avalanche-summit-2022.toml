@@ -1,0 +1,10 @@
+name = "APR 2022 | Bots + Exchanges: A Perfect Storm with Michael Feng (Hummingbot) | Avalanche Summit 2022"
+url = "https://www.youtube.com/watch?v=x0DaRvc3QlM"
+section = "videos"
+description = "Community video from April 2022."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

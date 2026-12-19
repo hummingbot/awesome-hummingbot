@@ -1,0 +1,16 @@
+name = "Cardano (Minswap, SundaeSwap)"
+url = "https://github.com/AIQUANT-Tech/gateway/tree/feat/cardano"
+section = "connectors-gateway"
+description = "Cardano chain and DEX connectors for Gateway, with a matching client branch. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "maintenance"
+compatibility = ["fork", "gateway"]
+needs = "trade-only-wallet"
+funds = "you"
+pay = ["free"]
+repo = "AIQUANT-Tech/gateway"
+ref = "feat/cardano"
+proposal = "https://github.com/hummingbot/gateway/pull/484"
+related = ["https://github.com/AIQUANT-Tech/hummingbot/tree/dev"]
+verified = 2026-12-18

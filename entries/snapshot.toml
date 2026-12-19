@@ -1,0 +1,11 @@
+name = "Snapshot"
+url = "https://snapshot.org/#/hbot.eth"
+section = "community"
+description = "Public proposals for Hummingbot governance."
+kind = "community"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+official = true
+verified = 2026-12-18

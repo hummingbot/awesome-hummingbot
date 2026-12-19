@@ -1,0 +1,265 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/hummingbot/awesome-hummingbot/main/entries.schema.json",
+  "title": "awesome-hummingbot",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "list",
+    "about",
+    "maintainer",
+    "license",
+    "reviewed",
+    "notice",
+    "fields",
+    "kinds",
+    "compatibility_values",
+    "sections",
+    "entries"
+  ],
+  "properties": {
+    "list": {
+      "type": "string"
+    },
+    "about": {
+      "type": "string"
+    },
+    "maintainer": {
+      "type": "string"
+    },
+    "license": {
+      "type": "string"
+    },
+    "reviewed": {
+      "type": "string",
+      "format": "date"
+    },
+    "notice": {
+      "type": "string"
+    },
+    "fields": {
+      "type": "object"
+    },
+    "kinds": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "compatibility_values": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "url",
+          "section",
+          "description"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "section": {
+            "type": "string",
+            "enum": [
+              "core",
+              "interfaces",
+              "docs",
+              "agents",
+              "strategies",
+              "connectors-cex",
+              "connectors-dex",
+              "connectors-gateway",
+              "dashboards",
+              "infra",
+              "tools",
+              "courses",
+              "videos",
+              "botpod",
+              "talks",
+              "articles",
+              "community"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "minLength": 12,
+            "maxLength": 400
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "client",
+              "api",
+              "library",
+              "gateway",
+              "agent",
+              "mcp",
+              "connector",
+              "strategy",
+              "tool",
+              "infra",
+              "docs",
+              "video",
+              "podcast",
+              "article",
+              "community",
+              "course"
+            ]
+          },
+          "license": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "active",
+              "maintenance",
+              "archived",
+              "unverified"
+            ]
+          },
+          "compatibility": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "enum": [
+                "v2-controllers",
+                "scripts",
+                "gateway",
+                "hummingbot-api",
+                "fork",
+                "standalone",
+                "client",
+                "n/a"
+              ]
+            }
+          },
+          "needs": {
+            "type": "string",
+            "enum": [
+              "none",
+              "api-key",
+              "trade-only-wallet",
+              "master-wallet",
+              "hummingbot-api"
+            ]
+          },
+          "funds": {
+            "type": "string",
+            "enum": [
+              "you",
+              "external",
+              "n/a"
+            ]
+          },
+          "pay": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "enum": [
+                "free",
+                "trade-fee",
+                "subscription",
+                "paid"
+              ]
+            }
+          },
+          "builder_fee_bps": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 10000
+          },
+          "builder_approval": {
+            "type": "boolean"
+          },
+          "repo": {
+            "type": "string",
+            "pattern": "^[\\w.-]+/[\\w.-]+$"
+          },
+          "ref": {
+            "type": "string"
+          },
+          "reviewed_commit": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "key_paths": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "verified": {
+            "type": "string",
+            "format": "date"
+          },
+          "official": {
+            "type": "boolean"
+          },
+          "proposal": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "related": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "pattern": "^https://"
+            }
+          },
+          "also_in": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "enum": [
+                "core",
+                "interfaces",
+                "docs",
+                "agents",
+                "strategies",
+                "connectors-cex",
+                "connectors-dex",
+                "connectors-gateway",
+                "dashboards",
+                "infra",
+                "tools",
+                "courses",
+                "videos",
+                "botpod",
+                "talks",
+                "articles",
+                "community"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

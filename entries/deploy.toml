@@ -1,0 +1,14 @@
+name = "Deploy"
+url = "https://github.com/hummingbot/deploy"
+section = "infra"
+description = "Install scripts and Docker Compose examples for Condor and the Hummingbot API."
+kind = "infra"
+license = "Apache-2.0"
+status = "active"
+compatibility = ["hummingbot-api", "standalone"]
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+repo = "hummingbot/deploy"
+official = true
+verified = 2026-12-18

@@ -1,0 +1,15 @@
+name = "PancakeSwap V3 CLMM on BSC"
+url = "https://github.com/High-Falootin/hummingbot-gateway/tree/feat-pancakeswap-lp-bsc"
+section = "connectors-gateway"
+description = "LP management, MasterChef staking and CLMM fixes. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "active"
+compatibility = ["fork", "gateway"]
+needs = "trade-only-wallet"
+funds = "you"
+pay = ["free"]
+repo = "High-Falootin/hummingbot-gateway"
+ref = "feat-pancakeswap-lp-bsc"
+proposal = "https://github.com/hummingbot/gateway/pull/646"
+verified = 2026-12-18

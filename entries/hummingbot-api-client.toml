@@ -1,0 +1,14 @@
+name = "Hummingbot API client"
+url = "https://github.com/hummingbot/hummingbot-api-client"
+section = "interfaces"
+description = "Async Python client for the Hummingbot API."
+kind = "library"
+license = "Apache-2.0"
+status = "active"
+compatibility = ["hummingbot-api"]
+needs = "hummingbot-api"
+funds = "you"
+pay = ["free"]
+repo = "hummingbot/hummingbot-api-client"
+official = true
+verified = 2026-12-18

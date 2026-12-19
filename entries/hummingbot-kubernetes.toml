@@ -1,0 +1,13 @@
+name = "Hummingbot Kubernetes"
+url = "https://github.com/stalkopat/hummingbot-kubernetes"
+section = "infra"
+description = "Notes on running Hummingbot on Kubernetes."
+kind = "infra"
+license = "none"
+status = "maintenance"
+compatibility = ["standalone"]
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+repo = "stalkopat/hummingbot-kubernetes"
+verified = 2026-12-18

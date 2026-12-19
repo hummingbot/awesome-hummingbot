@@ -1,0 +1,15 @@
+name = "PumpSwap AMM"
+url = "https://github.com/kyoshoku/gateway/tree/feat/pumpamm"
+section = "connectors-gateway"
+description = "Connector for the Pump.fun AMM on Solana. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "active"
+compatibility = ["fork", "gateway"]
+needs = "trade-only-wallet"
+funds = "you"
+pay = ["free"]
+repo = "kyoshoku/gateway"
+ref = "feat/pumpamm"
+proposal = "https://github.com/hummingbot/gateway/pull/575"
+verified = 2026-12-18

@@ -1,0 +1,10 @@
+name = "FEB 2026 | How to Automate Crypto Trading with Hummingbot Open Source Framework (Eddy Says Hi)"
+url = "https://www.youtube.com/watch?v=nOHv8B0ruyI"
+section = "videos"
+description = "Community video from February 2026."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

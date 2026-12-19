@@ -1,0 +1,10 @@
+name = "JUN 2022 | Review Hummingbot"
+url = "https://www.youtube.com/watch?v=c1hkp8Z7Bjw"
+section = "videos"
+description = "Community video in Indonesian from June 2022."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

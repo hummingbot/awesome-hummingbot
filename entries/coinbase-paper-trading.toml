@@ -1,0 +1,15 @@
+name = "Coinbase paper trading"
+url = "https://github.com/pkamanuru/hummingbot/tree/coinbase-paper-trading-connector"
+section = "connectors-cex"
+description = "A paper trading connector that follows Coinbase Advanced Trade market data. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "active"
+compatibility = ["fork"]
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+repo = "pkamanuru/hummingbot"
+ref = "coinbase-paper-trading-connector"
+proposal = "https://github.com/hummingbot/hummingbot/pull/8295"
+verified = 2026-12-18

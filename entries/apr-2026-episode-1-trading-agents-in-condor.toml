@@ -1,0 +1,11 @@
+name = "APR 2026 | Episode 1: Trading Agents in Condor"
+url = "https://www.youtube.com/watch?v=O93R_ddB-8o"
+section = "botpod"
+description = "The Bot Pod episode 1 from April 2026."
+kind = "podcast"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+official = true
+verified = 2026-12-18

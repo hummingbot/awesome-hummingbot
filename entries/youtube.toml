@@ -1,0 +1,11 @@
+name = "YouTube"
+url = "https://www.youtube.com/@Hummingbot"
+section = "community"
+description = "Official Hummingbot YouTube channel."
+kind = "community"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+official = true
+verified = 2026-12-18

@@ -1,0 +1,10 @@
+name = "OCT 2021 | Quants: Quant Panel"
+url = "https://www.youtube.com/watch?v=R3A6EpKZ08Y"
+section = "videos"
+description = "Community video from October 2021."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

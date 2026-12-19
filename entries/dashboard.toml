@@ -1,0 +1,14 @@
+name = "Dashboard"
+url = "https://github.com/hummingbot/dashboard"
+section = "dashboards"
+description = "Web application for creating, backtesting and deploying Hummingbot strategies."
+kind = "tool"
+license = "Apache-2.0"
+status = "maintenance"
+compatibility = ["hummingbot-api"]
+needs = "hummingbot-api"
+funds = "you"
+pay = ["free"]
+repo = "hummingbot/dashboard"
+official = true
+verified = 2026-12-18
