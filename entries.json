@@ -1528,7 +1528,10 @@
       "url": "https://github.com/bitpont/hummingbot-quote-comparison",
       "section": "tools",
       "description": "Compare Hummingbot order book depth for 1 and 10 SOL with Bitpont swap estimates, including an offline replay. No orders are placed.",
-      "repo": "bitpont/hummingbot-quote-comparison"
+      "repo": "bitpont/hummingbot-quote-comparison",
+      "related": [
+        "https://www.bitpont.com/swap/sol/usdc/"
+      ]
     },
     {
       "name": "Botcamp",
