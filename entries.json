@@ -1429,6 +1429,12 @@
       "official": true
     },
     {
+      "name": "Clometrix",
+      "url": "https://www.clometrix.com/developers",
+      "section": "tools",
+      "description": "Economic release calendar and historical BTC/crypto reaction data around US macro releases (CPI, PPI, FOMC, Jobs, PCE) since 2017, with a JSON API for market makers and trading bots."
+    },
+    {
       "name": "Hummingbot Postprocess",
       "url": "https://github.com/hummingbot/community-tools/tree/main/Hummingbot-Postprocess",
       "section": "tools",
