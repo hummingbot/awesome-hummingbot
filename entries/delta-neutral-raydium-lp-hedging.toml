@@ -1,0 +1,15 @@
+name = "Delta-neutral Raydium LP hedging"
+url = "https://github.com/papapana/hummingbot/tree/feat/lp_cex_hedging"
+section = "strategies"
+description = "Hedges a Raydium LP position with a short on a centralized exchange. The upstream proposal was closed without a merge."
+kind = "strategy"
+license = "Apache-2.0"
+status = "maintenance"
+compatibility = ["fork"]
+needs = "trade-only-wallet"
+funds = "you"
+pay = ["free"]
+repo = "papapana/hummingbot"
+ref = "feat/lp_cex_hedging"
+proposal = "https://github.com/hummingbot/hummingbot/pull/7575"
+verified = 2026-12-18

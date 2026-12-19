@@ -1,0 +1,15 @@
+name = "Graphene (BitShares and Peerplays)"
+url = "https://github.com/litepresence/hummingbot/tree/feat/graphene-connector"
+section = "connectors-dex"
+description = "Connector for Graphene chains. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "maintenance"
+compatibility = ["fork"]
+needs = "trade-only-wallet"
+funds = "you"
+pay = ["free"]
+repo = "litepresence/hummingbot"
+ref = "feat/graphene-connector"
+proposal = "https://github.com/hummingbot/hummingbot/pull/7079"
+verified = 2026-12-18

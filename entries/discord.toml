@@ -1,0 +1,11 @@
+name = "Discord"
+url = "https://discord.gg/hummingbot"
+section = "community"
+description = "Discord server for the Hummingbot community."
+kind = "community"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+official = true
+verified = 2026-12-18

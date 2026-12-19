@@ -1,0 +1,10 @@
+name = "SEP 2021 | Hummingbot: Workshop: How To Measure And Incentivize Liquidity"
+url = "https://www.youtube.com/watch?v=2sP5UpfcXUU"
+section = "videos"
+description = "Community video from September 2021."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

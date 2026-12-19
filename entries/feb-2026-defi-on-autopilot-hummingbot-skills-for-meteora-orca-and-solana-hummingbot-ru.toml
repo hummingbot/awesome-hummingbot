@@ -1,0 +1,10 @@
+name = "FEB 2026 | DeFi on autopilot: Hummingbot Skills for Meteora, Orca and Solana (Hummingbot_ru)"
+url = "https://www.youtube.com/watch?v=a7gadVke3qY"
+section = "videos"
+description = "Community video in Russian from February 2026."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

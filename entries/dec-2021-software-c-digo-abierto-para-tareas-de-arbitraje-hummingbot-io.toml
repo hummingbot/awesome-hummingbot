@@ -1,0 +1,10 @@
+name = "DEC 2021 | Software código abierto para tareas de arbitraje - hummingbot.io"
+url = "https://www.youtube.com/watch?v=gSndWte1Fnw"
+section = "videos"
+description = "Community video in Spanish from December 2021."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

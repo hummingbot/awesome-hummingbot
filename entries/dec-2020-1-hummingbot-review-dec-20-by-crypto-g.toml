@@ -1,0 +1,10 @@
+name = "DEC 2020 | #1 HummingBOT Review DEC 20 by 'Crypto G'"
+url = "https://www.youtube.com/watch?v=rZU5Pg_ea6I"
+section = "videos"
+description = "Community video from December 2020."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

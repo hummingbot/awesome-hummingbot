@@ -1,0 +1,2938 @@
+{
+  "list": "awesome-hummingbot",
+  "about": "A curated catalog of the Hummingbot ecosystem for people and AI agents.",
+  "maintainer": "Hummingbot Foundation",
+  "license": "CC0-1.0",
+  "reviewed": "2026-12-18",
+  "notice": "Only name, url, section and description are required. Other tags appear only when an entry states them. A missing tag was not stated; it is not a claim that the entry is safe, free or reviewed. Tags are not an audit. reviewed_commit is the version whose key handling a maintainer read; later versions were not read.",
+  "fields": {
+    "license": {
+      "question": "Is the code open source? An SPDX id such as Apache-2.0 or MIT is written as itself.",
+      "values": {
+        "closed": "A product or service without open source.",
+        "none": "Public code with no license file.",
+        "n/a": "Not a code project."
+      }
+    },
+    "status": {
+      "question": "Is it maintained?",
+      "values": {
+        "active": "Updated in the last 12 months, or a current official page.",
+        "maintenance": "Still reachable, with no update in the last 12 months.",
+        "archived": "The repository is archived, or the project says it is retired.",
+        "unverified": "A maintainer could not confirm the page or the claim."
+      }
+    },
+    "needs": {
+      "question": "What do you need before it can trade or sign?",
+      "values": {
+        "none": "No key and no wallet.",
+        "api-key": "An exchange or service API key.",
+        "trade-only-wallet": "A separate wallet used for trading, not a master wallet.",
+        "master-wallet": "A master wallet key. This is rare and needs a recorded code read.",
+        "hummingbot-api": "A running Hummingbot API, which stores exchange credentials."
+      }
+    },
+    "funds": {
+      "question": "Who can trade or move funds through it?",
+      "values": {
+        "you": "Keys stay on a machine you control.",
+        "external": "Another operator can hold or move funds.",
+        "n/a": "It does not touch a trading account."
+      }
+    },
+    "pay": {
+      "question": "How is it paid for?",
+      "values": {
+        "free": "No price to use it.",
+        "trade-fee": "A fee on trades, such as a builder fee, on top of exchange fees.",
+        "subscription": "A recurring plan.",
+        "paid": "A one-time or usage price."
+      }
+    }
+  },
+  "kinds": {
+    "client": "The Hummingbot trading client.",
+    "api": "An HTTP API.",
+    "library": "A library or SDK.",
+    "gateway": "Gateway, the DEX middleware.",
+    "agent": "An agent harness or trading agent.",
+    "mcp": "A Model Context Protocol server.",
+    "connector": "An exchange or chain connector.",
+    "strategy": "A strategy, controller or script.",
+    "tool": "A tool that is not itself a connector or strategy.",
+    "infra": "Deployment, research or infrastructure.",
+    "docs": "A documentation page.",
+    "video": "A video.",
+    "podcast": "A podcast episode or talk.",
+    "article": "An article or review.",
+    "community": "A community or foundation channel.",
+    "course": "A course or cohort."
+  },
+  "compatibility_values": {
+    "v2-controllers": "Strategy V2 controllers.",
+    "scripts": "Hummingbot scripts.",
+    "gateway": "Runs with Gateway.",
+    "hummingbot-api": "Talks to the Hummingbot API.",
+    "fork": "Lives in a fork rather than the official tree.",
+    "standalone": "A separate program or service.",
+    "client": "The Hummingbot client itself.",
+    "n/a": "Not a runtime component."
+  },
+  "sections": [
+    {
+      "id": "core",
+      "title": "Core repositories",
+      "group": "Official core and interfaces"
+    },
+    {
+      "id": "interfaces",
+      "title": "Interfaces",
+      "group": "Official core and interfaces"
+    },
+    {
+      "id": "docs",
+      "title": "Documentation",
+      "group": "Official core and interfaces"
+    },
+    {
+      "id": "agents",
+      "title": "AI agents and MCP"
+    },
+    {
+      "id": "strategies",
+      "title": "Strategies and controllers"
+    },
+    {
+      "id": "connectors-cex",
+      "title": "Centralized exchanges",
+      "group": "Community connectors and forks"
+    },
+    {
+      "id": "connectors-dex",
+      "title": "Decentralized venues",
+      "group": "Community connectors and forks"
+    },
+    {
+      "id": "connectors-gateway",
+      "title": "Gateway chains and DEXes",
+      "group": "Community connectors and forks"
+    },
+    {
+      "id": "dashboards",
+      "title": "Dashboards",
+      "group": "Dashboards and infrastructure"
+    },
+    {
+      "id": "infra",
+      "title": "Deployment and infrastructure",
+      "group": "Dashboards and infrastructure"
+    },
+    {
+      "id": "tools",
+      "title": "Community tools",
+      "group": "Dashboards and infrastructure"
+    },
+    {
+      "id": "courses",
+      "title": "Courses",
+      "group": "Education and media"
+    },
+    {
+      "id": "videos",
+      "title": "Videos",
+      "group": "Education and media"
+    },
+    {
+      "id": "botpod",
+      "title": "The Bot Pod",
+      "group": "Education and media"
+    },
+    {
+      "id": "talks",
+      "title": "Podcasts and talks",
+      "group": "Education and media"
+    },
+    {
+      "id": "articles",
+      "title": "Articles and reviews",
+      "group": "Education and media"
+    },
+    {
+      "id": "community",
+      "title": "Community"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Gateway",
+      "url": "https://github.com/hummingbot/gateway",
+      "section": "core",
+      "description": "Middleware that standardizes DEX endpoints and signs requests with a wallet configured on your machine.",
+      "kind": "gateway",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "hummingbot/gateway",
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Hummingbot",
+      "url": "https://github.com/hummingbot/hummingbot",
+      "section": "core",
+      "description": "Open source client for running crypto trading bots, including Strategy V2 controllers and scripts.",
+      "kind": "client",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "client",
+        "v2-controllers",
+        "scripts"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "hummingbot/hummingbot",
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Hummingbot API",
+      "url": "https://github.com/hummingbot/hummingbot-api",
+      "section": "interfaces",
+      "description": "REST API that runs Hummingbot bots and stores exchange credentials on the machine where it is installed.",
+      "kind": "api",
+      "license": "MIT",
+      "status": "active",
+      "compatibility": [
+        "hummingbot-api"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "hummingbot/hummingbot-api",
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Hummingbot API client",
+      "url": "https://github.com/hummingbot/hummingbot-api-client",
+      "section": "interfaces",
+      "description": "Async Python client for the Hummingbot API.",
+      "kind": "library",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "hummingbot-api"
+      ],
+      "needs": "hummingbot-api",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "hummingbot/hummingbot-api-client",
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Condor documentation",
+      "url": "https://hummingbot.org/condor/",
+      "section": "docs",
+      "description": "Official documentation for the Condor agent harness.",
+      "kind": "docs",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Exchange Connectors",
+      "url": "https://hummingbot.org/exchanges/",
+      "section": "docs",
+      "description": "Official documentation for exchange connectors shipped with the client.",
+      "kind": "docs",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Gateway documentation",
+      "url": "https://hummingbot.org/gateway/",
+      "section": "docs",
+      "description": "Official documentation for Gateway, the DEX middleware.",
+      "kind": "docs",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Hummingbot API documentation",
+      "url": "https://hummingbot.org/hummingbot-api/",
+      "section": "docs",
+      "description": "Official documentation for the Hummingbot API.",
+      "kind": "docs",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Hummingbot website",
+      "url": "https://hummingbot.org/",
+      "section": "docs",
+      "description": "Official Hummingbot Foundation website and documentation home.",
+      "kind": "docs",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Installation",
+      "url": "https://hummingbot.org/installation/",
+      "section": "docs",
+      "description": "Official installation guide for the Hummingbot client.",
+      "kind": "docs",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Strategy documentation",
+      "url": "https://hummingbot.org/strategies/",
+      "section": "docs",
+      "description": "Official guide to Hummingbot strategies and controllers.",
+      "kind": "docs",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Condor",
+      "url": "https://github.com/hummingbot/condor",
+      "section": "agents",
+      "description": "Open source agent harness and Telegram bot that monitors and trades through the Hummingbot API.",
+      "kind": "agent",
+      "license": "MIT",
+      "status": "active",
+      "compatibility": [
+        "hummingbot-api",
+        "standalone"
+      ],
+      "needs": "hummingbot-api",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "hummingbot/condor",
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Hummingbot MCP",
+      "url": "https://github.com/hummingbot/mcp",
+      "section": "agents",
+      "description": "Archived Model Context Protocol server that calls the Hummingbot API.",
+      "kind": "mcp",
+      "license": "Apache-2.0",
+      "status": "archived",
+      "compatibility": [
+        "hummingbot-api"
+      ],
+      "needs": "hummingbot-api",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "hummingbot/mcp",
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Botcamp strategies",
+      "url": "https://www.botcamp.xyz/strategies",
+      "section": "strategies",
+      "description": "Strategies and trading agents published by Botcamp, with a video walkthrough for each.",
+      "kind": "course",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Delta-neutral Raydium LP hedging",
+      "url": "https://github.com/papapana/hummingbot/tree/feat/lp_cex_hedging",
+      "section": "strategies",
+      "description": "Hedges a Raydium LP position with a short on a centralized exchange. The upstream proposal was closed without a merge.",
+      "kind": "strategy",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "papapana/hummingbot",
+      "ref": "feat/lp_cex_hedging",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/7575"
+    },
+    {
+      "name": "Funding rate monitor",
+      "url": "https://github.com/GunnlaugurCalvi/hummingbot/tree/zoid-ACNC",
+      "section": "strategies",
+      "description": "Draft script that watches funding rates and acts on the best premium. The upstream proposal was closed without a merge.",
+      "kind": "strategy",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork",
+        "scripts"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "GunnlaugurCalvi/hummingbot",
+      "ref": "zoid-ACNC",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/6921"
+    },
+    {
+      "name": "Grid Strike backtesting",
+      "url": "https://github.com/phyer/hummingbot/tree/fix/grid-strike-backtest",
+      "section": "strategies",
+      "description": "A GridExecutor simulator for backtesting the Grid Strike strategy. The upstream proposal was closed without a merge.",
+      "kind": "strategy",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork",
+        "v2-controllers"
+      ],
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "repo": "phyer/hummingbot",
+      "ref": "fix/grid-strike-backtest",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/8158"
+    },
+    {
+      "name": "PALM bootstrap",
+      "url": "https://github.com/Coiling-Dragon/hummingbot/tree/feat/palm-lp",
+      "section": "strategies",
+      "description": "Strategy for bootstrapping liquidity on CLMM pools. The upstream proposal was closed without a merge.",
+      "kind": "strategy",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "Coiling-Dragon/hummingbot",
+      "ref": "feat/palm-lp",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/7582"
+    },
+    {
+      "name": "Spread Capture",
+      "url": "https://github.com/Haveli-Makers/hummingbot/tree/spread_capture",
+      "section": "strategies",
+      "description": "Spread capture strategy. The upstream proposal was closed without a merge.",
+      "kind": "strategy",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "Haveli-Makers/hummingbot",
+      "ref": "spread_capture",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/7848"
+    },
+    {
+      "name": "WuXing dynamic spread",
+      "url": "https://github.com/sjhddh/hummingbot/tree/feat/wuxing-market-making-strategy",
+      "section": "strategies",
+      "description": "Market making script with a five-phase dynamic spread. The upstream proposal was closed without a merge.",
+      "kind": "strategy",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork",
+        "scripts"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "sjhddh/hummingbot",
+      "ref": "feat/wuxing-market-making-strategy",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/7976"
+    },
+    {
+      "name": "2Finance",
+      "url": "https://github.com/2Finance-Labs/hummingbot/tree/development",
+      "section": "connectors-cex",
+      "description": "Spot connector, from the 2Finance team. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "2Finance-Labs/hummingbot",
+      "ref": "development",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/8333"
+    },
+    {
+      "name": "BingX Perpetual",
+      "url": "https://github.com/Generic-Issuse/hummingbot/tree/feat/bing-x-perpetual-connector",
+      "section": "connectors-cex",
+      "description": "Perpetual connector for BingX. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "Generic-Issuse/hummingbot",
+      "ref": "feat/bing-x-perpetual-connector",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/8044"
+    },
+    {
+      "name": "Bithumb",
+      "url": "https://github.com/NolanKiwi/hummingbot/tree/feat/add-bithumb-exchange-connector",
+      "section": "connectors-cex",
+      "description": "Spot connector for the Korean exchange Bithumb. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "NolanKiwi/hummingbot",
+      "ref": "feat/add-bithumb-exchange-connector",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/8134"
+    },
+    {
+      "name": "Coinbase paper trading",
+      "url": "https://github.com/pkamanuru/hummingbot/tree/coinbase-paper-trading-connector",
+      "section": "connectors-cex",
+      "description": "A paper trading connector that follows Coinbase Advanced Trade market data. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "repo": "pkamanuru/hummingbot",
+      "ref": "coinbase-paper-trading-connector",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/8295"
+    },
+    {
+      "name": "Coinmate",
+      "url": "https://github.com/bidlako/hummingbot/tree/feat/add-coinmate-support",
+      "section": "connectors-cex",
+      "description": "Spot connector for the Czech exchange Coinmate. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "bidlako/hummingbot",
+      "ref": "feat/add-coinmate-support",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/7800"
+    },
+    {
+      "name": "Coins.xyz",
+      "url": "https://github.com/sfalsin/hummingbot/tree/feat/coinsxyz",
+      "section": "connectors-cex",
+      "description": "Spot connector for Coins.xyz. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "sfalsin/hummingbot",
+      "ref": "feat/coinsxyz",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/7811"
+    },
+    {
+      "name": "Crypto.com",
+      "url": "https://github.com/quantatrading/hummingbot/tree/codex/add-cryptocom-connector",
+      "section": "connectors-cex",
+      "description": "Spot connector for the Crypto.com Exchange. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "quantatrading/hummingbot",
+      "ref": "codex/add-cryptocom-connector",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/8015"
+    },
+    {
+      "name": "Deepcoin",
+      "url": "https://github.com/deepcoinapi/hummingbot/tree/feat/deepcoin_connector",
+      "section": "connectors-cex",
+      "description": "Spot and perpetual connectors, from the Deepcoin team. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "deepcoinapi/hummingbot",
+      "ref": "feat/deepcoin_connector",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/7868"
+    },
+    {
+      "name": "LMEX",
+      "url": "https://github.com/LMEXofficial/hummingbot/tree/feat/lmex-connector",
+      "section": "connectors-cex",
+      "description": "Spot and perpetual connectors, from the LMEX team. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "LMEXofficial/hummingbot",
+      "ref": "feat/lmex-connector",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/8257"
+    },
+    {
+      "name": "Nobitex",
+      "url": "https://github.com/thevahidal/hummingbot/tree/add-nobitex-connector",
+      "section": "connectors-cex",
+      "description": "Draft spot connector for the Iranian exchange Nobitex. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "thevahidal/hummingbot",
+      "ref": "add-nobitex-connector",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/7201"
+    },
+    {
+      "name": "Rubin Perpetual",
+      "url": "https://github.com/rprudnikov-itrf/hummingbot/tree/add-rubin-perpetual-connector",
+      "section": "connectors-cex",
+      "description": "Perpetual connector for Rubin. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "rprudnikov-itrf/hummingbot",
+      "ref": "add-rubin-perpetual-connector",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/8320"
+    },
+    {
+      "name": "WEEX",
+      "url": "https://github.com/jkovacs6001/hummingbot/tree/feature/weex-connector",
+      "section": "connectors-cex",
+      "description": "Spot connector for WEEX. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "jkovacs6001/hummingbot",
+      "ref": "feature/weex-connector",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/8000"
+    },
+    {
+      "name": "ZTDX Perpetual",
+      "url": "https://github.com/jetlee12/hummingbot/tree/feature/ztdx-perpetual-connector",
+      "section": "connectors-cex",
+      "description": "Perpetual connector for ZTDX. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "jetlee12/hummingbot",
+      "ref": "feature/ztdx-perpetual-connector",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/8456"
+    },
+    {
+      "name": "bloXroute Solana Trader API",
+      "url": "https://github.com/bloXroute-Labs/hummingbot/tree/atsrivastava/update-bloxroute-fork",
+      "section": "connectors-dex",
+      "description": "Connector for the bloXroute Solana Trader API, from bloXroute Labs. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "bloXroute-Labs/hummingbot",
+      "ref": "atsrivastava/update-bloxroute-fork",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/6152"
+    },
+    {
+      "name": "DeltaDeFi",
+      "url": "https://github.com/deltadefi-protocol/hummingbot/tree/master",
+      "section": "connectors-dex",
+      "description": "Connector for the Cardano order book DEX DeltaDeFi, from the DeltaDeFi team. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "deltadefi-protocol/hummingbot",
+      "ref": "master",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/8001"
+    },
+    {
+      "name": "Deluthium",
+      "url": "https://github.com/de1-intern/hummingbot/tree/feat/deluthium-dex-connector",
+      "section": "connectors-dex",
+      "description": "Connector for the Deluthium DEX. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "de1-intern/hummingbot",
+      "ref": "feat/deluthium-dex-connector",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/7992"
+    },
+    {
+      "name": "Flint Connector",
+      "url": "https://github.com/Bharath-K-Shetty/flint-hummingbot-connector",
+      "section": "connectors-dex",
+      "description": "Community spot connector for the Flint exchange on Solana. An existing strategy points at it by changing the exchange and market settings. Live trading needs a maker account.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "standalone"
+      ],
+      "needs": "api-key",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "Bharath-K-Shetty/flint-hummingbot-connector",
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "Graphene (BitShares and Peerplays)",
+      "url": "https://github.com/litepresence/hummingbot/tree/feat/graphene-connector",
+      "section": "connectors-dex",
+      "description": "Connector for Graphene chains. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "litepresence/hummingbot",
+      "ref": "feat/graphene-connector",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/7079"
+    },
+    {
+      "name": "KalqiX",
+      "url": "https://github.com/kalqix/hummingbot/tree/feat/kalqix_connector",
+      "section": "connectors-dex",
+      "description": "Spot connector, from the KalqiX team. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "kalqix/hummingbot",
+      "ref": "feat/kalqix_connector",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/8263"
+    },
+    {
+      "name": "OraiDEX",
+      "url": "https://github.com/oraidex/hummingbot/tree/feat/add_oraidex_to_hummingbot",
+      "section": "connectors-dex",
+      "description": "Client side of the OraiDEX order book connector, from the Oraichain team. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "oraidex/hummingbot",
+      "ref": "feat/add_oraidex_to_hummingbot",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/7054"
+    },
+    {
+      "name": "Cardano (Minswap, SundaeSwap)",
+      "url": "https://github.com/AIQUANT-Tech/gateway/tree/feat/cardano",
+      "section": "connectors-gateway",
+      "description": "Cardano chain and DEX connectors for Gateway, with a matching client branch. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "AIQUANT-Tech/gateway",
+      "ref": "feat/cardano",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/484",
+      "related": [
+        "https://github.com/AIQUANT-Tech/hummingbot/tree/dev"
+      ]
+    },
+    {
+      "name": "ChewySwap",
+      "url": "https://github.com/enfluxtech/hummingbot-gateway/tree/feat/chewyswap-integration",
+      "section": "connectors-gateway",
+      "description": "ChewySwap on Shibarium. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "archived",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "enfluxtech/hummingbot-gateway",
+      "ref": "feat/chewyswap-integration",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/359"
+    },
+    {
+      "name": "GooseFX Gamma",
+      "url": "https://github.com/GooseFX1/gateway/tree/development",
+      "section": "connectors-gateway",
+      "description": "Oracle-based swaps on GooseFX Gamma (Solana). The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "GooseFX1/gateway",
+      "ref": "development",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/453"
+    },
+    {
+      "name": "Hydration and Polkadot",
+      "url": "https://github.com/robotter-ai/gateway/tree/fix/pr/feat/hydration-2.6",
+      "section": "connectors-gateway",
+      "description": "Hydration AMM connector and Polkadot chain, with a matching client branch. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "robotter-ai/gateway",
+      "ref": "fix/pr/feat/hydration-2.6",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/445",
+      "related": [
+        "https://github.com/robotter-ai/hummingbot/tree/feat/hydration"
+      ]
+    },
+    {
+      "name": "Kodiak on Berachain",
+      "url": "https://github.com/bhanusanghi/gateway/tree/feature/kodiak-amm",
+      "section": "connectors-gateway",
+      "description": "Berachain config and the Kodiak smart order router. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "bhanusanghi/gateway",
+      "ref": "feature/kodiak-amm",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/464"
+    },
+    {
+      "name": "NFTPerp",
+      "url": "https://github.com/cuddle-dev/gateway/tree/nftperp",
+      "section": "connectors-gateway",
+      "description": "Perpetual connector for NFTPerp. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "cuddle-dev/gateway",
+      "ref": "nftperp",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/263"
+    },
+    {
+      "name": "OraiDEX and Oraichain",
+      "url": "https://github.com/oraidex/hummingbot-gateway/tree/feat/add_oraidex_to_gateway",
+      "section": "connectors-gateway",
+      "description": "Oraichain mainnet and the OraiDEX order book. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "oraidex/hummingbot-gateway",
+      "ref": "feat/add_oraidex_to_gateway",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/324"
+    },
+    {
+      "name": "Osmosis and Cosmos",
+      "url": "https://github.com/pecuniafinance/gateway/tree/development",
+      "section": "connectors-gateway",
+      "description": "Osmosis connector refactor with Cosmos chain support, from Pecunia Finance. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "pecuniafinance/gateway",
+      "ref": "development",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/559"
+    },
+    {
+      "name": "PancakeSwap V3 CLMM on BSC",
+      "url": "https://github.com/High-Falootin/hummingbot-gateway/tree/feat-pancakeswap-lp-bsc",
+      "section": "connectors-gateway",
+      "description": "LP management, MasterChef staking and CLMM fixes. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "High-Falootin/hummingbot-gateway",
+      "ref": "feat-pancakeswap-lp-bsc",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/646"
+    },
+    {
+      "name": "PumpSwap AMM",
+      "url": "https://github.com/kyoshoku/gateway/tree/feat/pumpamm",
+      "section": "connectors-gateway",
+      "description": "Connector for the Pump.fun AMM on Solana. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "kyoshoku/gateway",
+      "ref": "feat/pumpamm",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/575"
+    },
+    {
+      "name": "Rubicon",
+      "url": "https://github.com/RubiconDeFi/gateway/tree/feat/rubicon",
+      "section": "connectors-gateway",
+      "description": "Connector for the Rubicon order book, from the Rubicon team. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "RubiconDeFi/gateway",
+      "ref": "feat/rubicon",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/356"
+    },
+    {
+      "name": "Shibarium and ShibaSwap",
+      "url": "https://github.com/enfluxtech/hummingbot-gateway/tree/feat/shibarium-shibaswap-integration",
+      "section": "connectors-gateway",
+      "description": "Shibarium chain and ShibaSwap connector. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "archived",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "enfluxtech/hummingbot-gateway",
+      "ref": "feat/shibarium-shibaswap-integration",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/357"
+    },
+    {
+      "name": "Spectrum and Ergo",
+      "url": "https://github.com/pattern-tech/gateway/tree/feat/add-spectrum-and-ergo",
+      "section": "connectors-gateway",
+      "description": "Ergo chain and Spectrum DEX. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "pattern-tech/gateway",
+      "ref": "feat/add-spectrum-and-ergo",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/454"
+    },
+    {
+      "name": "STON.fi and TON",
+      "url": "https://github.com/robotter-ai/gateway/tree/feat/pr/stonfi",
+      "section": "connectors-gateway",
+      "description": "STON.fi connector and TON chain. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "robotter-ai/gateway",
+      "ref": "feat/pr/stonfi",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/395"
+    },
+    {
+      "name": "SynFutures",
+      "url": "https://github.com/SynFutures/gateway/tree/main",
+      "section": "connectors-gateway",
+      "description": "Perpetual connector, from the SynFutures team. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "archived",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "SynFutures/gateway",
+      "ref": "main",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/321"
+    },
+    {
+      "name": "Uniswap on Celo",
+      "url": "https://github.com/elijahsnoz/gateway/tree/feat/celo_chain/network",
+      "section": "connectors-gateway",
+      "description": "Adds the Celo network to the Uniswap connector. The upstream proposal was closed without a merge.",
+      "kind": "connector",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "trade-only-wallet",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "elijahsnoz/gateway",
+      "ref": "feat/celo_chain/network",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/313"
+    },
+    {
+      "name": "Dashboard",
+      "url": "https://github.com/hummingbot/dashboard",
+      "section": "dashboards",
+      "description": "Web application for creating, backtesting and deploying Hummingbot strategies.",
+      "kind": "tool",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "hummingbot-api"
+      ],
+      "needs": "hummingbot-api",
+      "funds": "you",
+      "pay": [
+        "free"
+      ],
+      "repo": "hummingbot/dashboard",
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Reporting",
+      "url": "https://reporting.hummingbot.org/",
+      "section": "dashboards",
+      "description": "Public dashboard of trade volume reported by Hummingbot instances.",
+      "kind": "tool",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Deploy",
+      "url": "https://github.com/hummingbot/deploy",
+      "section": "infra",
+      "description": "Install scripts and Docker Compose examples for Condor and the Hummingbot API.",
+      "kind": "infra",
+      "license": "Apache-2.0",
+      "status": "active",
+      "compatibility": [
+        "hummingbot-api",
+        "standalone"
+      ],
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "repo": "hummingbot/deploy",
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Docker s6-overlay",
+      "url": "https://github.com/lgrawet/hummingbot/tree/s6-overlay",
+      "section": "infra",
+      "description": "Runs the Hummingbot container under s6-overlay. The upstream proposal was closed without a merge.",
+      "kind": "infra",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork"
+      ],
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "repo": "lgrawet/hummingbot",
+      "ref": "s6-overlay",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/hummingbot/pull/7805"
+    },
+    {
+      "name": "Hummingbot Kubernetes",
+      "url": "https://github.com/stalkopat/hummingbot-kubernetes",
+      "section": "infra",
+      "description": "Notes on running Hummingbot on Kubernetes.",
+      "kind": "infra",
+      "license": "none",
+      "status": "maintenance",
+      "compatibility": [
+        "standalone"
+      ],
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "repo": "stalkopat/hummingbot-kubernetes",
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "Quants Lab",
+      "url": "https://github.com/hummingbot/quants-lab",
+      "section": "infra",
+      "description": "Python research project for historical data, metrics, backtests and trading configurations.",
+      "kind": "tool",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "standalone"
+      ],
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "repo": "hummingbot/quants-lab",
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Hummingbot Postprocess",
+      "url": "https://github.com/hummingbot/community-tools/tree/main/Hummingbot-Postprocess",
+      "section": "tools",
+      "description": "Script to visualise and analyse performance of high-frequency crypto trading bots using Hummingbot.",
+      "kind": "tool",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "standalone"
+      ],
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "repo": "hummingbot/community-tools",
+      "ref": "main",
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Manage Bot Cycles",
+      "url": "https://github.com/mlguys/manage-bot-cycles",
+      "section": "tools",
+      "description": "This repository contains the sample folder structure to organize bot configurations and scripts to run all your bots at once.",
+      "kind": "tool",
+      "license": "GPL-3.0",
+      "status": "maintenance",
+      "compatibility": [
+        "standalone"
+      ],
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "repo": "mlguys/manage-bot-cycles",
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "Record and Play test framework",
+      "url": "https://github.com/WuonParticle/gateway/tree/feat/record_and_play",
+      "section": "tools",
+      "description": "Snapshot-based \"record and play\" testing for Gateway: record real API responses once, then replay them as deterministic unit tests. The upstream proposal is open.",
+      "kind": "tool",
+      "license": "Apache-2.0",
+      "status": "maintenance",
+      "compatibility": [
+        "fork",
+        "gateway"
+      ],
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "repo": "WuonParticle/gateway",
+      "ref": "feat/record_and_play",
+      "verified": "2026-12-18",
+      "proposal": "https://github.com/hummingbot/gateway/pull/490"
+    },
+    {
+      "name": "RogerThat",
+      "url": "https://github.com/TheHolyRoger/RogerThat",
+      "section": "tools",
+      "description": "RogerThat is a standalone webserver designed for use with tradingview webhooks and forwarding them to hummingbot.",
+      "kind": "tool",
+      "license": "MIT",
+      "status": "maintenance",
+      "compatibility": [
+        "standalone"
+      ],
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "repo": "TheHolyRoger/RogerThat",
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "RogerThat Example - Volume Weighted Moving Average",
+      "url": "https://www.tradingview.com/script/t2I0Yz5z-RogerThat-VWMA/",
+      "section": "tools",
+      "description": "Example TradingView script that sends alerts through RogerThat.",
+      "kind": "tool",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "Botcamp",
+      "url": "https://www.botcamp.xyz/",
+      "section": "courses",
+      "description": "Courses and cohorts for Hummingbot and trading agents.",
+      "kind": "course",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "paid"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "APR 2021 | 3-Hummingbot: Bots + Exchanges: A Perfect Storm",
+      "url": "https://www.youtube.com/watch?v=KSaudj_6PlQ",
+      "section": "videos",
+      "description": "Community video from April 2021.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "APR 2022 | Bots + Exchanges: A Perfect Storm with Michael Feng (Hummingbot) | Avalanche Summit 2022",
+      "url": "https://www.youtube.com/watch?v=x0DaRvc3QlM",
+      "section": "videos",
+      "description": "Community video from April 2022.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "APR 2022 | Create a profitable cryptocurrency trading bot - market making part 1",
+      "url": "https://www.youtube.com/watch?v=U9uXBXZXkJY",
+      "section": "videos",
+      "description": "Community video from April 2022.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "APR 2022 | Create a profitable cryptocurrency trading bot - market making part 2",
+      "url": "https://www.youtube.com/watch?v=_CGq4yJXipw",
+      "section": "videos",
+      "description": "Community video from April 2022.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "AUG 2020 | Hummingbot Website Hypersprint - Research Part 1",
+      "url": "https://www.youtube.com/watch?v=FwH_7fVPKNU",
+      "section": "videos",
+      "description": "Community video from August 2020.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "AUG 2020 | Hummingbot Website Hypersprint - Research Part 2",
+      "url": "https://www.youtube.com/watch?v=TMBZR_JWxxM",
+      "section": "videos",
+      "description": "Community video from August 2020.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "AUG 2022 | Community Videos Advanced Hummingbot Docker Image by Peter",
+      "url": "https://www.youtube.com/watch?v=f9hXgi_2P0c&t=2s",
+      "section": "videos",
+      "description": "Community video from August 2022.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "AUG 2022 | Liquidity - The Lifeblood of Digital Assets at Paris Blockchain Summit III",
+      "url": "https://www.youtube.com/watch?v=EqUInFqZUgA",
+      "section": "videos",
+      "description": "Community video from August 2022.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "AUG 2026 | Agent Builders Cup: How Condor, Bitget, & Hermes Agent Run My Trades on Autopilot",
+      "url": "https://www.youtube.com/watch?v=z4_glUxQlWg",
+      "section": "videos",
+      "description": "Community video from August 2026.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "DEC 2019 | #KCN #Zilliqa and #Hummingbot a liquidity mining partnership",
+      "url": "https://www.youtube.com/watch?v=gbPWx5zLWX8",
+      "section": "videos",
+      "description": "Community video from December 2019.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "DEC 2020 | #1 HummingBOT Review DEC 20 by 'Crypto G'",
+      "url": "https://www.youtube.com/watch?v=rZU5Pg_ea6I",
+      "section": "videos",
+      "description": "Community video from December 2020.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "DEC 2021 | Software código abierto para tareas de arbitraje - hummingbot.io",
+      "url": "https://www.youtube.com/watch?v=gSndWte1Fnw",
+      "section": "videos",
+      "description": "Community video in Spanish from December 2021.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "DEC 2025 | Installing Hummingbot from scratch and running an arbitrage strategy (frank liu)",
+      "url": "https://www.youtube.com/watch?v=zW1zU0a8eRs",
+      "section": "videos",
+      "description": "Community video in Chinese from December 2025.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "FEB 2019 | Daxia Podcast Episode 4 with guest Michael Feng",
+      "url": "https://www.youtube.com/watch?v=3a4w5H1IZVA",
+      "section": "videos",
+      "description": "Community video from February 2019.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "FEB 2021 | Blocktane's connector launch on Hummingbot",
+      "url": "https://www.youtube.com/watch?v=8Q9PaSM51wo",
+      "section": "videos",
+      "description": "Community video from February 2021.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "FEB 2021 | HUMMINGBOT Liquidity Mining P&L Update for FEB 21",
+      "url": "https://www.youtube.com/watch?v=Wq8RfSCWauo",
+      "section": "videos",
+      "description": "Community video from February 2021.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "FEB 2022 | Firefly to Partner with Hummingbot to Enable Automated Trading Strategies on DEX",
+      "url": "https://www.youtube.com/watch?v=8mO13y6YqEM",
+      "section": "videos",
+      "description": "Community video from February 2022.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "FEB 2022 | Hummingbot (Blockchain Service) - By Promote & Advertise Videos",
+      "url": "https://www.youtube.com/watch?v=VLbLWZut1xY",
+      "section": "videos",
+      "description": "Community video from February 2022.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "FEB 2022 | HUMMINGBOT TE OBLIGA A PAGAR IMPUESTOS EN E.U AUN SI NO VIVES ALLA. EL COLMO, NO SIGO!!!",
+      "url": "https://www.youtube.com/watch?v=DbQY-UsaXjU",
+      "section": "videos",
+      "description": "Community video in Spanish from February 2022.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "FEB 2022 | HUMMINGBOT UPDATE LIQUIDITY MINING, ERRORES, TIPS, CONCLUSIONES DE 3 MESES DE FUNCIONAMIENTO",
+      "url": "https://www.youtube.com/watch?v=LUxvZ1gKymI",
+      "section": "videos",
+      "description": "Community video in Spanish from February 2022.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "FEB 2026 | DeFi on autopilot: Hummingbot Skills for Meteora, Orca and Solana (Hummingbot_ru)",
+      "url": "https://www.youtube.com/watch?v=a7gadVke3qY",
+      "section": "videos",
+      "description": "Community video in Russian from February 2026.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "FEB 2026 | How to Automate Crypto Trading with Hummingbot Open Source Framework (Eddy Says Hi)",
+      "url": "https://www.youtube.com/watch?v=nOHv8B0ruyI",
+      "section": "videos",
+      "description": "Community video from February 2026.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "JAN 2021 | Harmony & Hummingbot AMA",
+      "url": "https://www.youtube.com/watch?v=2KCwji4h8JU",
+      "section": "videos",
+      "description": "Community video from January 2021.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "JAN 2026 | How to earn with Hummingbot: calculation, strategy, result (Hummingbot_ru)",
+      "url": "https://www.youtube.com/watch?v=i7Xxux6Ju9E",
+      "section": "videos",
+      "description": "Community video in Russian from January 2026.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "JAN 2026 | Hummingbot API in practice: controlling your bot with Python and Codex (shousake)",
+      "url": "https://www.youtube.com/watch?v=yS57Zgdddlg",
+      "section": "videos",
+      "description": "Community video in Chinese from January 2026.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "JUL 2022 | Algotrading Frameworks: Overview",
+      "url": "https://www.youtube.com/watch?v=Jb8l989IzTE",
+      "section": "videos",
+      "description": "Community video from July 2022.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "JUL 2022 | Michael Feng : Bots + Exchanges: A Perfect Storm",
+      "url": "https://www.youtube.com/watch?v=FgJ1D43yZkg",
+      "section": "videos",
+      "description": "Community video from July 2022.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "JUL 2022 | Open Sourcing the Maker and the Taker - Michael Feng, Founder of Hummingbot",
+      "url": "https://www.youtube.com/watch?v=bxEKDloCMi0",
+      "section": "videos",
+      "description": "Community video from July 2022.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "JUL 2025 | Hummingbot arbitrage strategy (随机漫步的傻瓜)",
+      "url": "https://www.youtube.com/watch?v=bAkpBzmRJws",
+      "section": "videos",
+      "description": "Community video in Chinese from July 2025.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "JUN 2022 | How to setup a bot on HummingBot",
+      "url": "https://www.youtube.com/watch?v=RnM4QBimvsA",
+      "section": "videos",
+      "description": "Community video from June 2022.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "JUN 2022 | Hummingbot AWS Graviton2 from Source",
+      "url": "https://www.youtube.com/watch?v=Lakh8jRAys4",
+      "section": "videos",
+      "description": "Community video from June 2022.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "JUN 2022 | Review Hummingbot",
+      "url": "https://www.youtube.com/watch?v=c1hkp8Z7Bjw",
+      "section": "videos",
+      "description": "Community video in Indonesian from June 2022.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "MAR 2021 | Crypto Exchange Deployment Tutorial #8 - Hummingbot Trading Bot Set-up | Peatio | OpenDAX | MobiDAX",
+      "url": "https://www.youtube.com/watch?v=RYfgOYII3vI",
+      "section": "videos",
+      "description": "Community video from March 2021.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "MAR 2026 | Grid Strike: an \"artillery\" strategy for Hummingbot (Hummingbot_ru)",
+      "url": "https://www.youtube.com/watch?v=BRA5XmNhZWM",
+      "section": "videos",
+      "description": "Community video in Russian from March 2026.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "MAR 2026 | Hummingbot Condor: setup and automation manual (Hummingbot_ru)",
+      "url": "https://www.youtube.com/watch?v=xn1CVkv-C6Q",
+      "section": "videos",
+      "description": "Community video in Russian from March 2026.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "MAR 2026 | Hummingbot: adding Dashboard to the latest version with Docker Compose (shousake)",
+      "url": "https://www.youtube.com/watch?v=xOuIMm7QU7w",
+      "section": "videos",
+      "description": "Community video in Chinese from March 2026.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "MAR 2026 | Stellar Hummingbot guide (Rahim Klaber)",
+      "url": "https://www.youtube.com/watch?v=bkYXOJ8H6YU",
+      "section": "videos",
+      "description": "Community video from March 2026.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "MAY 2021 | Hummingbot Co-Founder Discusses How Blockchain Speed Defines Success In High Frequency Trading",
+      "url": "https://www.youtube.com/watch?v=L4To2WL-Lgg",
+      "section": "videos",
+      "description": "Community video from May 2021.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "NOV 2019 | Decentralized Approach to Market Making",
+      "url": "https://www.youtube.com/watch?v=YlXplLe72Qs",
+      "section": "videos",
+      "description": "Community video from November 2019.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "NOV 2019 | Hummingbot Sprint - Session 1 - Research",
+      "url": "https://www.youtube.com/watch?v=N46nOYcdKEw",
+      "section": "videos",
+      "description": "Community video from November 2019.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "NOV 2019 | Hummingbot Sprint - Session 2 - User Story Map",
+      "url": "https://www.youtube.com/watch?v=d64aQHvmPYY",
+      "section": "videos",
+      "description": "Community video from November 2019.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "NOV 2019 | Hummingbot Sprint - Session 3 - User Testing",
+      "url": "https://www.youtube.com/watch?v=OmS8BkKSQMo",
+      "section": "videos",
+      "description": "Community video from November 2019.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "NOV 2020 | Become a successful liquidity miner with Hummingbot",
+      "url": "https://www.youtube.com/watch?v=7Hc1IciDM7w",
+      "section": "videos",
+      "description": "Community video from November 2020.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "NOV 2020 | The NEM Show | Hummingbot and NEM make it possible for anyone participate in algorithmic trading",
+      "url": "https://www.youtube.com/watch?v=CVKy0KPLHUI",
+      "section": "videos",
+      "description": "Community video from November 2020.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "NOV 2025 | Hummingbot API full setup: Docker, web panel and exchange API keys (shousake)",
+      "url": "https://www.youtube.com/watch?v=eXzVGubZw8Q",
+      "section": "videos",
+      "description": "Community video in Chinese from November 2025.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "NOV 2026 | Claude Code audits the Hummingbot codebase (Coding CLAUDE Code)",
+      "url": "https://www.youtube.com/watch?v=Ye-ePTOhb7M",
+      "section": "videos",
+      "description": "Community video from November 2026.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "NOV 2026 | Hummingbot: What It Offers, What It Lacks, and What Its AI Agents Can Do (RCB Team)",
+      "url": "https://www.youtube.com/watch?v=4tHNp0b0NIw",
+      "section": "videos",
+      "description": "Community video from November 2026.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "OCT 2020 | Create Dash Trading and Liquidity Mining Bots with Hummingbot to Earn Rewards",
+      "url": "https://www.youtube.com/watch?v=DXVU58eobds",
+      "section": "videos",
+      "description": "Community video from October 2020.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "OCT 2020 | NEM presents Hummingbot and Liquidity Mining Tutorial for the NEM Community",
+      "url": "https://www.youtube.com/watch?v=dYH69sn3QGU",
+      "section": "videos",
+      "description": "Community video from October 2020.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "OCT 2021 | Hummingbot Workshop: How A Quant Trading Firm Uses Hummingbot",
+      "url": "https://www.youtube.com/watch?v=owaZnrf8HMg",
+      "section": "videos",
+      "description": "Community video from October 2021.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "OCT 2021 | Hummingbot: [Workshop] How To Earn Liquidity Mining Rewards With Hummingbot",
+      "url": "https://www.youtube.com/watch?v=wGaZARFKCik",
+      "section": "videos",
+      "description": "Community video from October 2021.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "OCT 2021 | Michael Feng, CEO of HummingBotWorkshop: How To Build A Trading Bot For Your Mining Operation",
+      "url": "https://www.youtube.com/watch?v=YNllUby8qb0",
+      "section": "videos",
+      "description": "Community video from October 2021.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "OCT 2021 | Quants: Quant Panel",
+      "url": "https://www.youtube.com/watch?v=R3A6EpKZ08Y",
+      "section": "videos",
+      "description": "Community video from October 2021.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "SEP 2021 | HOW TO BECOME A CRYPTO MARKET MAKER IN LESS THAN 30 MINUTES - on dYdX using hummingbot",
+      "url": "https://www.youtube.com/watch?v=T1rsNcFD5Cw",
+      "section": "videos",
+      "description": "Community video from September 2021.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "SEP 2021 | Hummingbot: Workshop: How To Measure And Incentivize Liquidity",
+      "url": "https://www.youtube.com/watch?v=2sP5UpfcXUU",
+      "section": "videos",
+      "description": "Community video from September 2021.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "SEP 2021 | What is Market Making - Hummingbot Crypto Trading Basics",
+      "url": "https://www.youtube.com/watch?v=WDmTd8iqyg8",
+      "section": "videos",
+      "description": "Community video from September 2021.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "SEP 2022 | Hummingbot Demystified Part 1",
+      "url": "https://www.youtube.com/watch?v=Xau4MeN6foM",
+      "section": "videos",
+      "description": "Community video from September 2022.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "SEP 2026 | Condor: a free AI trading workspace on your own computer (Hummingbot_ru)",
+      "url": "https://www.youtube.com/watch?v=mQrGTjRe6lA",
+      "section": "videos",
+      "description": "Community video in Russian from September 2026.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "SEP 2026 | The Hummingbot Strategy V2 Deployment Guide (Alex Hitt)",
+      "url": "https://www.youtube.com/watch?v=l4q3YE_OXOk",
+      "section": "videos",
+      "description": "Community video from September 2026.",
+      "kind": "video",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "APR 2026 | Episode 1: Trading Agents in Condor",
+      "url": "https://www.youtube.com/watch?v=O93R_ddB-8o",
+      "section": "botpod",
+      "description": "The Bot Pod episode 1 from April 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "APR 2026 | Episode 2: Building a Grid Scalping Agent",
+      "url": "https://www.youtube.com/watch?v=IolYm0zomJM",
+      "section": "botpod",
+      "description": "The Bot Pod episode 2 from April 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "APR 2026 | Episode 3: Creating Routines with Condor",
+      "url": "https://www.youtube.com/watch?v=OGaQJmrjWqA",
+      "section": "botpod",
+      "description": "The Bot Pod episode 3 from April 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "APR 2026 | Episode 4: Backtesting in Condor",
+      "url": "https://www.youtube.com/watch?v=xWJ8-s6njXY",
+      "section": "botpod",
+      "description": "The Bot Pod episode 4 from April 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "DEC 2026 | Episode 17: Is Crypto Market Making Still Viable?",
+      "url": "https://www.youtube.com/watch?v=BTVf6tE2US8",
+      "section": "botpod",
+      "description": "The Bot Pod episode 17 from December 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "DEC 2026 | Episode 18: AI Trading Agents: What Works + Cohort 14 Announcement",
+      "url": "https://www.youtube.com/watch?v=AlW5XdsKd2Q",
+      "section": "botpod",
+      "description": "The Bot Pod episode 18 from December 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "JUL 2026 | Episode 12: Condor Sub-Agents, Memory & Automated Reports",
+      "url": "https://www.youtube.com/watch?v=bCnCUUWjjiM",
+      "section": "botpod",
+      "description": "The Bot Pod episode 12 from July 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "JUL 2026 | Episode 13: Hackathon Kickoff!",
+      "url": "https://www.youtube.com/watch?v=zzDOBUToICA",
+      "section": "botpod",
+      "description": "The Bot Pod episode 13 from July 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "JUN 2026 | Episode 10: Sending Regular Reports with Condor",
+      "url": "https://www.youtube.com/watch?v=ZdoHxwxVuMM",
+      "section": "botpod",
+      "description": "The Bot Pod episode 10 from June 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "JUN 2026 | Episode 9: Tracking Bot Performance in Condor",
+      "url": "https://www.youtube.com/watch?v=HUVPhGsrJrA",
+      "section": "botpod",
+      "description": "The Bot Pod episode 9 from June 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "MAY 2026 | Episode 5: Creating Reports and Using Voice Commands",
+      "url": "https://www.youtube.com/watch?v=5OCAAGz9XWg",
+      "section": "botpod",
+      "description": "The Bot Pod episode 5 from May 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "MAY 2026 | Episode 6: The New Condor UI",
+      "url": "https://www.youtube.com/watch?v=mXhxMeWOFWM",
+      "section": "botpod",
+      "description": "The Bot Pod episode 6 from May 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "MAY 2026 | Episode 7: Deep Dive into Routines",
+      "url": "https://www.youtube.com/watch?v=BIksOezjPvw",
+      "section": "botpod",
+      "description": "The Bot Pod episode 7 from May 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "MAY 2026 | Episode 8: Demo Day Highlights and New Condor Features",
+      "url": "https://www.youtube.com/watch?v=fdlt23C5yJ4",
+      "section": "botpod",
+      "description": "The Bot Pod episode 8 from May 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "OCT 2026 | Episode 14: Start Your Agents",
+      "url": "https://www.youtube.com/watch?v=tVrod3FKwRE",
+      "section": "botpod",
+      "description": "The Bot Pod episode 14 from October 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "OCT 2026 | Episode 15: Competition Update + Respawn",
+      "url": "https://www.youtube.com/watch?v=QOTg3qfD7UI",
+      "section": "botpod",
+      "description": "The Bot Pod episode 15 from October 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "OCT 2026 | Episode 16: Hackathon Recap and Strategy Cloning",
+      "url": "https://www.youtube.com/watch?v=slXFHa25gQU",
+      "section": "botpod",
+      "description": "The Bot Pod episode 16 from October 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "AUG 2026 | Flashbots Agentic MEV Day - The Trading Agent Loop: How to build Claude Code for trading (Michael Feng)",
+      "url": "https://www.youtube.com/watch?v=N228EOYE6kQ",
+      "section": "talks",
+      "description": "Podcast or talk from August 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "AUG 2026 | LiquidCast Podcast #2 (w/ Michael Feng, Hummingbot)",
+      "url": "https://www.youtube.com/watch?v=4pobsv6S-vY",
+      "section": "talks",
+      "description": "Podcast or talk from August 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "JUL 2022 | Open Sourcing the Maker and the Taker. Michael Feng, Founder of Hummingbot - E86",
+      "url": "https://podcasts.apple.com/us/podcast/open-sourcing-the-maker-and-the-taker-michael/id1541074732?i=1000570417722",
+      "section": "talks",
+      "description": "Podcast or talk from July 2022.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "JUN 2019 | Ep 40, Hummingbot - Community Driven Market Making with Michael Feng, Co-Founder, and CEO",
+      "url": "https://wyre-talks.simplecast.com/episodes/ep-40-hummingbot-community-driven-market-making-RFB_JJ_H",
+      "section": "talks",
+      "description": "Podcast or talk from June 2019.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "JUN 2022 | Crypto Breakfast - EVE & Guest Jason Tomlinson from Hummingbot",
+      "url": "https://anchor.fm/eveexchange/episodes/Crypto-Breakfast---EVE--Guest-Jason-Tomlinson-from-Hummingbot-June--21--2022-e1k838k",
+      "section": "talks",
+      "description": "Podcast or talk from June 2022.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "OCT 2022 | Dexalot - In The CLOB Ep. 27 (w/ Michael Feng)",
+      "url": "https://www.twitch.tv/videos/1609276258",
+      "section": "talks",
+      "description": "Podcast or talk from October 2022.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "SEP 2026 | Freeport Markets - Why Build a Trading Bot and Give Away the Code? (w/ Michael Feng)",
+      "url": "https://www.youtube.com/watch?v=b2Flx6ZbXzQ",
+      "section": "talks",
+      "description": "Podcast or talk from September 2026.",
+      "kind": "podcast",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "HummingBot Crypto Trading Bot Platform Review: Build your own automated",
+      "url": "https://coinworldstory.com/hummingbot-crypto-trading-bot/",
+      "section": "articles",
+      "description": "Third-party article about Hummingbot.",
+      "kind": "article",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "Hummingbot Review",
+      "url": "https://tradingbot.info/hummingbot-review/",
+      "section": "articles",
+      "description": "Third-party article about Hummingbot.",
+      "kind": "article",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "Hummingbot Review And Best Alternatives",
+      "url": "https://cryptolisty.com/automated-trading/hummingbot-review-and-best-alternatives/",
+      "section": "articles",
+      "description": "Third-party article about Hummingbot.",
+      "kind": "article",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "Hummingbot Review – An Open Source Approach to Trading Bots",
+      "url": "https://bitcourier.co.uk/blog/hummingbot",
+      "section": "articles",
+      "description": "Third-party article about Hummingbot.",
+      "kind": "article",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "Hummingbot Review – Is Hummingbot legit & safe to use?",
+      "url": "https://captainaltcoin.com/hummingbot-review/",
+      "section": "articles",
+      "description": "Third-party article about Hummingbot.",
+      "kind": "article",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "Hummingbot Review: Is This Crypto Bot Safe and Legit?",
+      "url": "https://fxtechlab.com/hummingbot-review/",
+      "section": "articles",
+      "description": "Third-party article about Hummingbot.",
+      "kind": "article",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "Research Sprint: Hummingbot",
+      "url": "https://gdafund.medium.com/research-sprint-hummingbot-a155df82cf75",
+      "section": "articles",
+      "description": "Third-party article about Hummingbot.",
+      "kind": "article",
+      "status": "unverified",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "What is HummingBot? A Comprehensive Review",
+      "url": "https://medium.com/xord/what-is-hummingbot-a-comprehensive-review-9693d3139b28",
+      "section": "articles",
+      "description": "Third-party article about Hummingbot.",
+      "kind": "article",
+      "status": "unverified",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18"
+    },
+    {
+      "name": "Bounties",
+      "url": "https://hummingbot.org/bounties/",
+      "section": "community",
+      "description": "Official bounty board for Hummingbot contributors.",
+      "kind": "community",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Discord",
+      "url": "https://discord.gg/hummingbot",
+      "section": "community",
+      "description": "Discord server for the Hummingbot community.",
+      "kind": "community",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/hummingbot",
+      "section": "community",
+      "description": "GitHub organization for Hummingbot Foundation source repositories.",
+      "kind": "community",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Newsletter",
+      "url": "https://hummingbot.substack.com/",
+      "section": "community",
+      "description": "Official Hummingbot newsletter.",
+      "kind": "community",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "Snapshot",
+      "url": "https://snapshot.org/#/hbot.eth",
+      "section": "community",
+      "description": "Public proposals for Hummingbot governance.",
+      "kind": "community",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/_hummingbot",
+      "section": "community",
+      "description": "Official Hummingbot account on X.",
+      "kind": "community",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@Hummingbot",
+      "section": "community",
+      "description": "Official Hummingbot YouTube channel.",
+      "kind": "community",
+      "status": "active",
+      "needs": "none",
+      "funds": "n/a",
+      "pay": [
+        "free"
+      ],
+      "verified": "2026-12-18",
+      "official": true
+    }
+  ]
+}

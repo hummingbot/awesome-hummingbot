@@ -1,0 +1,15 @@
+name = "KalqiX"
+url = "https://github.com/kalqix/hummingbot/tree/feat/kalqix_connector"
+section = "connectors-dex"
+description = "Spot connector, from the KalqiX team. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "active"
+compatibility = ["fork"]
+needs = "trade-only-wallet"
+funds = "you"
+pay = ["free"]
+repo = "kalqix/hummingbot"
+ref = "feat/kalqix_connector"
+proposal = "https://github.com/hummingbot/hummingbot/pull/8263"
+verified = 2026-12-18

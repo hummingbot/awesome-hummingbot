@@ -1,0 +1,10 @@
+name = "OCT 2020 | NEM presents Hummingbot and Liquidity Mining Tutorial for the NEM Community"
+url = "https://www.youtube.com/watch?v=dYH69sn3QGU"
+section = "videos"
+description = "Community video from October 2020."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

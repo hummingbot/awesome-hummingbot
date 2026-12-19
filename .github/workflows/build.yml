@@ -1,0 +1,37 @@
+name: Build
+
+# Contributors edit entries/*.toml. README.md, entries.json and entries.schema.json are
+# rebuilt here after each merge as well, in case a pull request did not regenerate them.
+# A push of only those three files does not start this workflow again.
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - README.md
+      - entries.json
+      - entries.schema.json
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Rebuild the catalog
+        run: python3 build.py
+      - name: Commit the generated files if they changed
+        run: |
+          git diff --quiet -- README.md entries.json entries.schema.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Rebuild README.md, entries.json and entries.schema.json" -- README.md entries.json entries.schema.json
+          git push origin HEAD:main

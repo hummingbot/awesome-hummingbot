@@ -1,0 +1,15 @@
+name = "Record and Play test framework"
+url = "https://github.com/WuonParticle/gateway/tree/feat/record_and_play"
+section = "tools"
+description = "Snapshot-based \"record and play\" testing for Gateway: record real API responses once, then replay them as deterministic unit tests. The upstream proposal is open."
+kind = "tool"
+license = "Apache-2.0"
+status = "maintenance"
+compatibility = ["fork", "gateway"]
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+repo = "WuonParticle/gateway"
+ref = "feat/record_and_play"
+proposal = "https://github.com/hummingbot/gateway/pull/490"
+verified = 2026-12-18

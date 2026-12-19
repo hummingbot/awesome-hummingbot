@@ -1,0 +1,10 @@
+name = "DEC 2025 | Installing Hummingbot from scratch and running an arbitrage strategy (frank liu)"
+url = "https://www.youtube.com/watch?v=zW1zU0a8eRs"
+section = "videos"
+description = "Community video in Chinese from December 2025."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

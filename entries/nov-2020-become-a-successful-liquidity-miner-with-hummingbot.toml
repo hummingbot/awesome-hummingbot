@@ -1,0 +1,10 @@
+name = "NOV 2020 | Become a successful liquidity miner with Hummingbot"
+url = "https://www.youtube.com/watch?v=7Hc1IciDM7w"
+section = "videos"
+description = "Community video from November 2020."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

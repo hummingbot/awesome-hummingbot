@@ -1,0 +1,10 @@
+name = "NOV 2020 | The NEM Show | Hummingbot and NEM make it possible for anyone participate in algorithmic trading"
+url = "https://www.youtube.com/watch?v=CVKy0KPLHUI"
+section = "videos"
+description = "Community video from November 2020."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

@@ -1,0 +1,10 @@
+name = "Research Sprint: Hummingbot"
+url = "https://gdafund.medium.com/research-sprint-hummingbot-a155df82cf75"
+section = "articles"
+description = "Third-party article about Hummingbot."
+kind = "article"
+status = "unverified"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

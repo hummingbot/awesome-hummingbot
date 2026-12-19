@@ -1,0 +1,11 @@
+name = "OCT 2026 | Episode 14: Start Your Agents"
+url = "https://www.youtube.com/watch?v=tVrod3FKwRE"
+section = "botpod"
+description = "The Bot Pod episode 14 from October 2026."
+kind = "podcast"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+official = true
+verified = 2026-12-18

@@ -1,0 +1,10 @@
+name = "MAR 2026 | Grid Strike: an \"artillery\" strategy for Hummingbot (Hummingbot_ru)"
+url = "https://www.youtube.com/watch?v=BRA5XmNhZWM"
+section = "videos"
+description = "Community video in Russian from March 2026."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

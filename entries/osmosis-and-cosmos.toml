@@ -1,0 +1,15 @@
+name = "Osmosis and Cosmos"
+url = "https://github.com/pecuniafinance/gateway/tree/development"
+section = "connectors-gateway"
+description = "Osmosis connector refactor with Cosmos chain support, from Pecunia Finance. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "maintenance"
+compatibility = ["fork", "gateway"]
+needs = "trade-only-wallet"
+funds = "you"
+pay = ["free"]
+repo = "pecuniafinance/gateway"
+ref = "development"
+proposal = "https://github.com/hummingbot/gateway/pull/559"
+verified = 2026-12-18

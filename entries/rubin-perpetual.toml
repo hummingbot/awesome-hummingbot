@@ -1,0 +1,15 @@
+name = "Rubin Perpetual"
+url = "https://github.com/rprudnikov-itrf/hummingbot/tree/add-rubin-perpetual-connector"
+section = "connectors-cex"
+description = "Perpetual connector for Rubin. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "active"
+compatibility = ["fork"]
+needs = "api-key"
+funds = "you"
+pay = ["free"]
+repo = "rprudnikov-itrf/hummingbot"
+ref = "add-rubin-perpetual-connector"
+proposal = "https://github.com/hummingbot/hummingbot/pull/8320"
+verified = 2026-12-18

@@ -1,0 +1,10 @@
+name = "SEP 2021 | What is Market Making - Hummingbot Crypto Trading Basics"
+url = "https://www.youtube.com/watch?v=WDmTd8iqyg8"
+section = "videos"
+description = "Community video from September 2021."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

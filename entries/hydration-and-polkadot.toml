@@ -1,0 +1,16 @@
+name = "Hydration and Polkadot"
+url = "https://github.com/robotter-ai/gateway/tree/fix/pr/feat/hydration-2.6"
+section = "connectors-gateway"
+description = "Hydration AMM connector and Polkadot chain, with a matching client branch. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "maintenance"
+compatibility = ["fork", "gateway"]
+needs = "trade-only-wallet"
+funds = "you"
+pay = ["free"]
+repo = "robotter-ai/gateway"
+ref = "fix/pr/feat/hydration-2.6"
+proposal = "https://github.com/hummingbot/gateway/pull/445"
+related = ["https://github.com/robotter-ai/hummingbot/tree/feat/hydration"]
+verified = 2026-12-18
