@@ -1429,6 +1429,12 @@
       "official": true
     },
     {
+      "name": "blockmachine",
+      "url": "https://blockmachine.io/",
+      "section": "tools",
+      "description": "RPC endpoints for seven Gateway networks: Ethereum mainnet, Arbitrum, Base, BSC, Optimism, Polygon and Robinhood Chain. The public endpoints work without a key, and a network's nodeURL can point at the matching blockmachine endpoint."
+    },
+    {
       "name": "Hummingbot Postprocess",
       "url": "https://github.com/hummingbot/community-tools/tree/main/Hummingbot-Postprocess",
       "section": "tools",
