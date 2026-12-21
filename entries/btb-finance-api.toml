@@ -1,0 +1,10 @@
+name = "BTB Finance API"
+url = "https://mcp.btb.finance/developers"
+section = "tools"
+description = "DEX data API and MCP server for EVM chains and Solana: pools with TVL, volume and a risk grade, on-chain pool prices, CLMM range simulation and the top LPs per pool. Free tier without a key; it never holds keys or signs."
+kind = "api"
+status = "active"
+compatibility = "standalone"
+needs = "none"
+funds = "n/a"
+verified = 2026-12-21
