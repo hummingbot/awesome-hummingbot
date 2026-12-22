@@ -513,32 +513,34 @@ def ordered(data: dict) -> list[dict]:
 
 
 def tags(entry: dict) -> str:
+    """One small line under the description: the key and funds tags first, then the rest.
+
+    Values that read on their own (license, status, pay) are shown bare. `kind` is left out
+    because the section heading already says it; it stays in entries.json.
+    """
     parts = []
-    if "license" in entry:
-        parts.append(entry["license"])
-    if "status" in entry:
-        parts.append(f"status: {entry['status']}")
-    if "kind" in entry:
-        parts.append(entry["kind"])
-    if entry.get("compatibility"):
-        parts.append("compatibility: " + ", ".join(entry["compatibility"]))
+    if entry.get("official"):
+        parts.append("**official**")
     if "needs" in entry:
         parts.append(f"needs: {entry['needs']}")
     if "funds" in entry:
         parts.append(f"funds: {entry['funds']}")
+    if "license" in entry and entry["license"] != "n/a":
+        parts.append(entry["license"])
+    if "status" in entry:
+        parts.append(entry["status"])
+    if entry.get("compatibility") and entry["compatibility"] != ["n/a"]:
+        parts.append("fits: " + ", ".join(entry["compatibility"]))
     if entry.get("pay"):
-        parts.append("pay: " + ", ".join(entry["pay"]))
+        parts.append(", ".join(entry["pay"]))
     if entry.get("builder_fee_bps") is not None:
         parts.append(f"builder fee: {entry['builder_fee_bps']} bps")
-    if entry.get("official"):
-        parts.append("official")
-    if not parts and not entry.get("reviewed_commit"):
-        return ""
-    line = " · ".join(f"`{part}`" for part in parts)
     if entry.get("reviewed_commit") and entry.get("repo"):
         sha = entry["reviewed_commit"]
-        line += f" · code read at [{sha[:7]}](https://github.com/{entry['repo']}/tree/{sha})"
-    return "<br>\n  " + line if line else ""
+        parts.append(f"code read at [{sha[:7]}](https://github.com/{entry['repo']}/tree/{sha})")
+    if not parts:
+        return ""
+    return "<br>\n  <sub>" + " · ".join(parts) + "</sub>"
 
 
 def _safe_start(entry: dict) -> bool:
@@ -607,7 +609,10 @@ def render_readme(data: dict) -> str:
                 lines.append(
                     f"- <a id=\"{entry_id(entry)}\"></a>[{_md(entry['name'])}]({entry['url']}) - {_md(entry['description'])}{tags(entry)}"
                 )
-            body.append("\n".join(lines) + "\n")
+            listing = "\n".join(lines) + "\n"
+            if section.get("collapse"):
+                listing = f"<details>\n<summary>Show all {len(mine)} entries</summary>\n\n{listing}\n</details>\n"
+            body.append(listing)
         if elsewhere:
             titles = {item["id"]: item["title"] for item in data["section"]}
             body.append(
@@ -621,8 +626,8 @@ def render_readme(data: dict) -> str:
         legend.append(f"| `{key}` | {field['question']} | {words} |")
     kind_words = "; ".join(f"`{word}`" for word in KINDS)
     compat_words = "; ".join(f"`{word}`" for word in COMPATIBILITY)
-    legend.append(f"| `kind` | What sort of thing is it? | {kind_words} |")
-    legend.append(f"| `compatibility` | Which Hummingbot surface does it fit? | {compat_words} |")
+    legend.append(f"| `compatibility`, shown as `fits:` | Which Hummingbot surface does it fit? | {compat_words} |")
+    legend.append(f"| `kind`, in entries.json only | What sort of thing is it? | {kind_words} |")
     out = (ROOT / "readme.template.md").read_text(encoding="utf-8")
     for marker, value in (
         ("<!--count-->", str(len(entries))),
