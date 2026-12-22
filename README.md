@@ -57,7 +57,10 @@ Last reviewed: 2026-12-18. 166 entries. Links are checked weekly.
 
 ## How to read an entry
 
-An entry is one sentence, then the tags that file actually sets. Documentation, videos and community pages often set only a status. Code that can trade should say what it needs and who can move funds. The words are below. They repeat what the project says, or what a maintainer checked on the verified date. They are not an audit.
+An entry is one sentence, then a small line with the tags that file actually sets. `needs` and `funds` come first, since they matter before you connect a key. License, status and pay are shown as bare words, such as `Apache-2.0 · active · free`. `n/a` values are left off the line. Documentation, videos and community pages often set only a status. The words repeat what the project says, or what a maintainer checked on the verified date. They are not an audit.
+
+<details>
+<summary>What each tag means</summary>
 
 | Tag | Question | Words |
 | --- | --- | --- |
@@ -66,10 +69,12 @@ An entry is one sentence, then the tags that file actually sets. Documentation, 
 | `needs` | What do you need before it can trade or sign? | `none`: no key and no wallet; `api-key`: an exchange or service API key; `trade-only-wallet`: a separate wallet used for trading, not a master wallet; `master-wallet`: a master wallet key. This is rare and needs a recorded code read; `hummingbot-api`: a running Hummingbot API, which stores exchange credentials |
 | `funds` | Who can trade or move funds through it? | `you`: keys stay on a machine you control; `external`: another operator can hold or move funds; `n/a`: it does not touch a trading account |
 | `pay` | How is it paid for? | `free`: no price to use it; `trade-fee`: a fee on trades, such as a builder fee, on top of exchange fees; `subscription`: a recurring plan; `paid`: a one-time or usage price |
-| `kind` | What sort of thing is it? | `client`; `api`; `library`; `gateway`; `agent`; `mcp`; `connector`; `strategy`; `tool`; `infra`; `docs`; `video`; `podcast`; `article`; `community`; `course` |
-| `compatibility` | Which Hummingbot surface does it fit? | `v2-controllers`; `scripts`; `gateway`; `hummingbot-api`; `fork`; `standalone`; `client`; `n/a` |
+| `compatibility`, shown as `fits:` | Which Hummingbot surface does it fit? | `v2-controllers`; `scripts`; `gateway`; `hummingbot-api`; `fork`; `standalone`; `client`; `n/a` |
+| `kind`, in entries.json only | What sort of thing is it? | `client`; `api`; `library`; `gateway`; `agent`; `mcp`; `connector`; `strategy`; `tool`; `infra`; `docs`; `video`; `podcast`; `article`; `community`; `course` |
 
-`official` means a Hummingbot Foundation repository or page. For open code whose key path was read, "code read at" links to that commit. Later commits were not read. The weekly check flags them.
+</details>
+
+**official** means a Hummingbot Foundation repository or page. For open code whose key path was read, "code read at" links to that commit. Later commits were not read. The weekly check flags them.
 
 A generated **Start here** row, when a section has one, is a filter on the tags: official docs and channels that say they are free and ask for no key. It is not a ranking.
 
@@ -93,65 +98,65 @@ Software maintained by Hummingbot Foundation. Prefer these over a community fork
 The trading client and Gateway, the DEX middleware.
 
 - <a id="entry-gateway"></a>[Gateway](https://github.com/hummingbot/gateway) - Middleware that standardizes DEX endpoints and signs requests with a wallet configured on your machine.<br>
-  `Apache-2.0` · `status: active` · `gateway` · `compatibility: gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free` · `official`
+  <sub>**official** · needs: trade-only-wallet · funds: you · Apache-2.0 · active · fits: gateway · free</sub>
 - <a id="entry-hummingbot"></a>[Hummingbot](https://github.com/hummingbot/hummingbot) - Open source client for running crypto trading bots, including Strategy V2 controllers and scripts.<br>
-  `Apache-2.0` · `status: active` · `client` · `compatibility: client, v2-controllers, scripts` · `needs: api-key` · `funds: you` · `pay: free` · `official`
+  <sub>**official** · needs: api-key · funds: you · Apache-2.0 · active · fits: client, v2-controllers, scripts · free</sub>
 
 ### Interfaces
 
 The Hummingbot API and the Python client that calls it.
 
 - <a id="entry-hummingbot-api"></a>[Hummingbot API](https://github.com/hummingbot/hummingbot-api) - REST API that runs Hummingbot bots and stores exchange credentials on the machine where it is installed.<br>
-  `MIT` · `status: active` · `api` · `compatibility: hummingbot-api` · `needs: api-key` · `funds: you` · `pay: free` · `official`
+  <sub>**official** · needs: api-key · funds: you · MIT · active · fits: hummingbot-api · free</sub>
 - <a id="entry-hummingbot-api-client"></a>[Hummingbot API client](https://github.com/hummingbot/hummingbot-api-client) - Async Python client for the Hummingbot API.<br>
-  `Apache-2.0` · `status: active` · `library` · `compatibility: hummingbot-api` · `needs: hummingbot-api` · `funds: you` · `pay: free` · `official`
+  <sub>**official** · needs: hummingbot-api · funds: you · Apache-2.0 · active · fits: hummingbot-api · free</sub>
 
 ### Documentation
 
 Official documentation pages.
 
 - <a id="entry-condor-documentation"></a>[Condor documentation](https://hummingbot.org/condor/) - Official documentation for the Condor agent harness.<br>
-  `status: active` · `docs` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-exchange-connectors"></a>[Exchange Connectors](https://hummingbot.org/exchanges/) - Official documentation for exchange connectors shipped with the client.<br>
-  `status: active` · `docs` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-gateway-documentation"></a>[Gateway documentation](https://hummingbot.org/gateway/) - Official documentation for Gateway, the DEX middleware.<br>
-  `status: active` · `docs` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-hummingbot-api-documentation"></a>[Hummingbot API documentation](https://hummingbot.org/hummingbot-api/) - Official documentation for the Hummingbot API.<br>
-  `status: active` · `docs` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-hummingbot-website"></a>[Hummingbot website](https://hummingbot.org/) - Official Hummingbot Foundation website and documentation home.<br>
-  `status: active` · `docs` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-installation"></a>[Installation](https://hummingbot.org/installation/) - Official installation guide for the Hummingbot client.<br>
-  `status: active` · `docs` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-strategy-documentation"></a>[Strategy documentation](https://hummingbot.org/strategies/) - Official guide to Hummingbot strategies and controllers.<br>
-  `status: active` · `docs` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 
 ## AI agents and MCP
 
 The official agent harness, and the MCP server, which is archived. The skills repository is being deprecated and is not listed.
 
 - <a id="entry-condor"></a>[Condor](https://github.com/hummingbot/condor) - Open source agent harness and Telegram bot that monitors and trades through the Hummingbot API.<br>
-  `MIT` · `status: active` · `agent` · `compatibility: hummingbot-api, standalone` · `needs: hummingbot-api` · `funds: you` · `pay: free` · `official`
+  <sub>**official** · needs: hummingbot-api · funds: you · MIT · active · fits: hummingbot-api, standalone · free</sub>
 - <a id="entry-hummingbot-mcp"></a>[Hummingbot MCP](https://github.com/hummingbot/mcp) - Archived Model Context Protocol server that calls the Hummingbot API.<br>
-  `Apache-2.0` · `status: archived` · `mcp` · `compatibility: hummingbot-api` · `needs: hummingbot-api` · `funds: you` · `pay: free` · `official`
+  <sub>**official** · needs: hummingbot-api · funds: you · Apache-2.0 · archived · fits: hummingbot-api · free</sub>
 
 ## Strategies and controllers
 
 Community strategies from forks, plus the Botcamp strategy library. A fork listed here was not audited. Nothing here is trading advice.
 
 - <a id="entry-botcamp-strategies"></a>[Botcamp strategies](https://www.botcamp.xyz/strategies) - Strategies and trading agents published by Botcamp, with a video walkthrough for each.<br>
-  `status: active` · `course` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-delta-neutral-raydium-lp-hedging"></a>[Delta-neutral Raydium LP hedging](https://github.com/papapana/hummingbot/tree/feat/lp_cex_hedging) - Hedges a Raydium LP position with a short on a centralized exchange. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `strategy` · `compatibility: fork` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · maintenance · fits: fork · free</sub>
 - <a id="entry-funding-rate-monitor"></a>[Funding rate monitor](https://github.com/GunnlaugurCalvi/hummingbot/tree/zoid-ACNC) - Draft script that watches funding rates and acts on the best premium. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `strategy` · `compatibility: fork, scripts` · `needs: api-key` · `funds: you` · `pay: free`
+  <sub>needs: api-key · funds: you · Apache-2.0 · maintenance · fits: fork, scripts · free</sub>
 - <a id="entry-grid-strike-backtesting"></a>[Grid Strike backtesting](https://github.com/phyer/hummingbot/tree/fix/grid-strike-backtest) - A GridExecutor simulator for backtesting the Grid Strike strategy. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `strategy` · `compatibility: fork, v2-controllers` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · Apache-2.0 · active · fits: fork, v2-controllers · free</sub>
 - <a id="entry-palm-bootstrap"></a>[PALM bootstrap](https://github.com/Coiling-Dragon/hummingbot/tree/feat/palm-lp) - Strategy for bootstrapping liquidity on CLMM pools. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `strategy` · `compatibility: fork` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · maintenance · fits: fork · free</sub>
 - <a id="entry-spread-capture"></a>[Spread Capture](https://github.com/Haveli-Makers/hummingbot/tree/spread_capture) - Spread capture strategy. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `strategy` · `compatibility: fork` · `needs: api-key` · `funds: you` · `pay: free`
+  <sub>needs: api-key · funds: you · Apache-2.0 · maintenance · fits: fork · free</sub>
 - <a id="entry-wuxing-dynamic-spread"></a>[WuXing dynamic spread](https://github.com/sjhddh/hummingbot/tree/feat/wuxing-market-making-strategy) - Market making script with a five-phase dynamic spread. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `strategy` · `compatibility: fork, scripts` · `needs: api-key` · `funds: you` · `pay: free`
+  <sub>needs: api-key · funds: you · Apache-2.0 · active · fits: fork, scripts · free</sub>
 
 ## Community connectors and forks
 
@@ -162,87 +167,87 @@ Connectors and Gateway integrations that were proposed upstream and still live i
 Spot and perpetual connectors for centralized exchanges.
 
 - <a id="entry-2finance"></a>[2Finance](https://github.com/2Finance-Labs/hummingbot/tree/development) - Spot connector, from the 2Finance team. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `connector` · `compatibility: fork` · `needs: api-key` · `funds: you` · `pay: free`
+  <sub>needs: api-key · funds: you · Apache-2.0 · active · fits: fork · free</sub>
 - <a id="entry-bingx-perpetual"></a>[BingX Perpetual](https://github.com/Generic-Issuse/hummingbot/tree/feat/bing-x-perpetual-connector) - Perpetual connector for BingX. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `connector` · `compatibility: fork` · `needs: api-key` · `funds: you` · `pay: free`
+  <sub>needs: api-key · funds: you · Apache-2.0 · active · fits: fork · free</sub>
 - <a id="entry-bithumb"></a>[Bithumb](https://github.com/NolanKiwi/hummingbot/tree/feat/add-bithumb-exchange-connector) - Spot connector for the Korean exchange Bithumb. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `connector` · `compatibility: fork` · `needs: api-key` · `funds: you` · `pay: free`
+  <sub>needs: api-key · funds: you · Apache-2.0 · active · fits: fork · free</sub>
 - <a id="entry-coinbase-paper-trading"></a>[Coinbase paper trading](https://github.com/pkamanuru/hummingbot/tree/coinbase-paper-trading-connector) - A paper trading connector that follows Coinbase Advanced Trade market data. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `connector` · `compatibility: fork` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · Apache-2.0 · active · fits: fork · free</sub>
 - <a id="entry-coinmate"></a>[Coinmate](https://github.com/bidlako/hummingbot/tree/feat/add-coinmate-support) - Spot connector for the Czech exchange Coinmate. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork` · `needs: api-key` · `funds: you` · `pay: free`
+  <sub>needs: api-key · funds: you · Apache-2.0 · maintenance · fits: fork · free</sub>
 - <a id="entry-coins-xyz"></a>[Coins.xyz](https://github.com/sfalsin/hummingbot/tree/feat/coinsxyz) - Spot connector for Coins.xyz. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork` · `needs: api-key` · `funds: you` · `pay: free`
+  <sub>needs: api-key · funds: you · Apache-2.0 · maintenance · fits: fork · free</sub>
 - <a id="entry-crypto-com"></a>[Crypto.com](https://github.com/quantatrading/hummingbot/tree/codex/add-cryptocom-connector) - Spot connector for the Crypto.com Exchange. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `connector` · `compatibility: fork` · `needs: api-key` · `funds: you` · `pay: free`
+  <sub>needs: api-key · funds: you · Apache-2.0 · active · fits: fork · free</sub>
 - <a id="entry-deepcoin"></a>[Deepcoin](https://github.com/deepcoinapi/hummingbot/tree/feat/deepcoin_connector) - Spot and perpetual connectors, from the Deepcoin team. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `connector` · `compatibility: fork` · `needs: api-key` · `funds: you` · `pay: free`
+  <sub>needs: api-key · funds: you · Apache-2.0 · active · fits: fork · free</sub>
 - <a id="entry-lmex"></a>[LMEX](https://github.com/LMEXofficial/hummingbot/tree/feat/lmex-connector) - Spot and perpetual connectors, from the LMEX team. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `connector` · `compatibility: fork` · `needs: api-key` · `funds: you` · `pay: free`
+  <sub>needs: api-key · funds: you · Apache-2.0 · active · fits: fork · free</sub>
 - <a id="entry-nobitex"></a>[Nobitex](https://github.com/thevahidal/hummingbot/tree/add-nobitex-connector) - Draft spot connector for the Iranian exchange Nobitex. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork` · `needs: api-key` · `funds: you` · `pay: free`
+  <sub>needs: api-key · funds: you · Apache-2.0 · maintenance · fits: fork · free</sub>
 - <a id="entry-rubin-perpetual"></a>[Rubin Perpetual](https://github.com/rprudnikov-itrf/hummingbot/tree/add-rubin-perpetual-connector) - Perpetual connector for Rubin. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `connector` · `compatibility: fork` · `needs: api-key` · `funds: you` · `pay: free`
+  <sub>needs: api-key · funds: you · Apache-2.0 · active · fits: fork · free</sub>
 - <a id="entry-weex"></a>[WEEX](https://github.com/jkovacs6001/hummingbot/tree/feature/weex-connector) - Spot connector for WEEX. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `connector` · `compatibility: fork` · `needs: api-key` · `funds: you` · `pay: free`
+  <sub>needs: api-key · funds: you · Apache-2.0 · active · fits: fork · free</sub>
 - <a id="entry-ztdx-perpetual"></a>[ZTDX Perpetual](https://github.com/jetlee12/hummingbot/tree/feature/ztdx-perpetual-connector) - Perpetual connector for ZTDX. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `connector` · `compatibility: fork` · `needs: api-key` · `funds: you` · `pay: free`
+  <sub>needs: api-key · funds: you · Apache-2.0 · active · fits: fork · free</sub>
 
 ### Decentralized venues
 
 Connectors for decentralized venues.
 
 - <a id="entry-bloxroute-solana-trader-api"></a>[bloXroute Solana Trader API](https://github.com/bloXroute-Labs/hummingbot/tree/atsrivastava/update-bloxroute-fork) - Connector for the bloXroute Solana Trader API, from bloXroute Labs. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · maintenance · fits: fork · free</sub>
 - <a id="entry-deltadefi"></a>[DeltaDeFi](https://github.com/deltadefi-protocol/hummingbot/tree/master) - Connector for the Cardano order book DEX DeltaDeFi, from the DeltaDeFi team. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `connector` · `compatibility: fork` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · active · fits: fork · free</sub>
 - <a id="entry-deluthium"></a>[Deluthium](https://github.com/de1-intern/hummingbot/tree/feat/deluthium-dex-connector) - Connector for the Deluthium DEX. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `connector` · `compatibility: fork` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · active · fits: fork · free</sub>
 - <a id="entry-flint-connector"></a>[Flint Connector](https://github.com/Bharath-K-Shetty/flint-hummingbot-connector) - Community spot connector for the Flint exchange on Solana. An existing strategy points at it by changing the exchange and market settings. Live trading needs a maker account.<br>
-  `Apache-2.0` · `status: active` · `connector` · `compatibility: standalone` · `needs: api-key` · `funds: you` · `pay: free`
+  <sub>needs: api-key · funds: you · Apache-2.0 · active · fits: standalone · free</sub>
 - <a id="entry-graphene-bitshares-and-peerplays"></a>[Graphene (BitShares and Peerplays)](https://github.com/litepresence/hummingbot/tree/feat/graphene-connector) - Connector for Graphene chains. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · maintenance · fits: fork · free</sub>
 - <a id="entry-kalqix"></a>[KalqiX](https://github.com/kalqix/hummingbot/tree/feat/kalqix_connector) - Spot connector, from the KalqiX team. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `connector` · `compatibility: fork` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · active · fits: fork · free</sub>
 - <a id="entry-oraidex"></a>[OraiDEX](https://github.com/oraidex/hummingbot/tree/feat/add_oraidex_to_hummingbot) - Client side of the OraiDEX order book connector, from the Oraichain team. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · maintenance · fits: fork · free</sub>
 
 ### Gateway chains and DEXes
 
 Chain and DEX connectors for Gateway.
 
 - <a id="entry-cardano-minswap-sundaeswap"></a>[Cardano (Minswap, SundaeSwap)](https://github.com/AIQUANT-Tech/gateway/tree/feat/cardano) - Cardano chain and DEX connectors for Gateway, with a matching client branch. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork, gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · maintenance · fits: fork, gateway · free</sub>
 - <a id="entry-chewyswap"></a>[ChewySwap](https://github.com/enfluxtech/hummingbot-gateway/tree/feat/chewyswap-integration) - ChewySwap on Shibarium. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: archived` · `connector` · `compatibility: fork, gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · archived · fits: fork, gateway · free</sub>
 - <a id="entry-goosefx-gamma"></a>[GooseFX Gamma](https://github.com/GooseFX1/gateway/tree/development) - Oracle-based swaps on GooseFX Gamma (Solana). The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork, gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · maintenance · fits: fork, gateway · free</sub>
 - <a id="entry-hydration-and-polkadot"></a>[Hydration and Polkadot](https://github.com/robotter-ai/gateway/tree/fix/pr/feat/hydration-2.6) - Hydration AMM connector and Polkadot chain, with a matching client branch. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork, gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · maintenance · fits: fork, gateway · free</sub>
 - <a id="entry-kodiak-on-berachain"></a>[Kodiak on Berachain](https://github.com/bhanusanghi/gateway/tree/feature/kodiak-amm) - Berachain config and the Kodiak smart order router. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork, gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · maintenance · fits: fork, gateway · free</sub>
 - <a id="entry-nftperp"></a>[NFTPerp](https://github.com/cuddle-dev/gateway/tree/nftperp) - Perpetual connector for NFTPerp. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork, gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · maintenance · fits: fork, gateway · free</sub>
 - <a id="entry-oraidex-and-oraichain"></a>[OraiDEX and Oraichain](https://github.com/oraidex/hummingbot-gateway/tree/feat/add_oraidex_to_gateway) - Oraichain mainnet and the OraiDEX order book. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork, gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · maintenance · fits: fork, gateway · free</sub>
 - <a id="entry-osmosis-and-cosmos"></a>[Osmosis and Cosmos](https://github.com/pecuniafinance/gateway/tree/development) - Osmosis connector refactor with Cosmos chain support, from Pecunia Finance. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork, gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · maintenance · fits: fork, gateway · free</sub>
 - <a id="entry-pancakeswap-v3-clmm-on-bsc"></a>[PancakeSwap V3 CLMM on BSC](https://github.com/High-Falootin/hummingbot-gateway/tree/feat-pancakeswap-lp-bsc) - LP management, MasterChef staking and CLMM fixes. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `connector` · `compatibility: fork, gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · active · fits: fork, gateway · free</sub>
 - <a id="entry-pumpswap-amm"></a>[PumpSwap AMM](https://github.com/kyoshoku/gateway/tree/feat/pumpamm) - Connector for the Pump.fun AMM on Solana. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: active` · `connector` · `compatibility: fork, gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · active · fits: fork, gateway · free</sub>
 - <a id="entry-rubicon"></a>[Rubicon](https://github.com/RubiconDeFi/gateway/tree/feat/rubicon) - Connector for the Rubicon order book, from the Rubicon team. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork, gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · maintenance · fits: fork, gateway · free</sub>
 - <a id="entry-shibarium-and-shibaswap"></a>[Shibarium and ShibaSwap](https://github.com/enfluxtech/hummingbot-gateway/tree/feat/shibarium-shibaswap-integration) - Shibarium chain and ShibaSwap connector. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: archived` · `connector` · `compatibility: fork, gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · archived · fits: fork, gateway · free</sub>
 - <a id="entry-spectrum-and-ergo"></a>[Spectrum and Ergo](https://github.com/pattern-tech/gateway/tree/feat/add-spectrum-and-ergo) - Ergo chain and Spectrum DEX. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork, gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · maintenance · fits: fork, gateway · free</sub>
 - <a id="entry-ston-fi-and-ton"></a>[STON.fi and TON](https://github.com/robotter-ai/gateway/tree/feat/pr/stonfi) - STON.fi connector and TON chain. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork, gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · maintenance · fits: fork, gateway · free</sub>
 - <a id="entry-synfutures"></a>[SynFutures](https://github.com/SynFutures/gateway/tree/main) - Perpetual connector, from the SynFutures team. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: archived` · `connector` · `compatibility: fork, gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · archived · fits: fork, gateway · free</sub>
 - <a id="entry-uniswap-on-celo"></a>[Uniswap on Celo](https://github.com/elijahsnoz/gateway/tree/feat/celo_chain/network) - Adds the Celo network to the Uniswap connector. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `connector` · `compatibility: fork, gateway` · `needs: trade-only-wallet` · `funds: you` · `pay: free`
+  <sub>needs: trade-only-wallet · funds: you · Apache-2.0 · maintenance · fits: fork, gateway · free</sub>
 
 ## Dashboards and infrastructure
 
@@ -251,37 +256,37 @@ Dashboards, deployment examples and community tools. Older community repositorie
 ### Dashboards
 
 - <a id="entry-dashboard"></a>[Dashboard](https://github.com/hummingbot/dashboard) - Web application for creating, backtesting and deploying Hummingbot strategies.<br>
-  `Apache-2.0` · `status: maintenance` · `tool` · `compatibility: hummingbot-api` · `needs: hummingbot-api` · `funds: you` · `pay: free` · `official`
+  <sub>**official** · needs: hummingbot-api · funds: you · Apache-2.0 · maintenance · fits: hummingbot-api · free</sub>
 - <a id="entry-reporting"></a>[Reporting](https://reporting.hummingbot.org/) - Public dashboard of trade volume reported by Hummingbot instances.<br>
-  `status: active` · `tool` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 
 ### Deployment and infrastructure
 
 Installers, research projects and deployment notes.
 
 - <a id="entry-deploy"></a>[Deploy](https://github.com/hummingbot/deploy) - Install scripts and Docker Compose examples for Condor and the Hummingbot API.<br>
-  `Apache-2.0` · `status: active` · `infra` · `compatibility: hummingbot-api, standalone` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · Apache-2.0 · active · fits: hummingbot-api, standalone · free</sub>
 - <a id="entry-docker-s6-overlay"></a>[Docker s6-overlay](https://github.com/lgrawet/hummingbot/tree/s6-overlay) - Runs the Hummingbot container under s6-overlay. The upstream proposal was closed without a merge.<br>
-  `Apache-2.0` · `status: maintenance` · `infra` · `compatibility: fork` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · Apache-2.0 · maintenance · fits: fork · free</sub>
 - <a id="entry-hummingbot-kubernetes"></a>[Hummingbot Kubernetes](https://github.com/stalkopat/hummingbot-kubernetes) - Notes on running Hummingbot on Kubernetes.<br>
-  `none` · `status: maintenance` · `infra` · `compatibility: standalone` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · none · maintenance · fits: standalone · free</sub>
 - <a id="entry-quants-lab"></a>[Quants Lab](https://github.com/hummingbot/quants-lab) - Python research project for historical data, metrics, backtests and trading configurations.<br>
-  `Apache-2.0` · `status: maintenance` · `tool` · `compatibility: standalone` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · Apache-2.0 · maintenance · fits: standalone · free</sub>
 
 ### Community tools
 
 Utilities that sit beside the client.
 
 - <a id="entry-hummingbot-postprocess"></a>[Hummingbot Postprocess](https://github.com/hummingbot/community-tools/tree/main/Hummingbot-Postprocess) - Script to visualise and analyse performance of high-frequency crypto trading bots using Hummingbot.<br>
-  `Apache-2.0` · `status: maintenance` · `tool` · `compatibility: standalone` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · Apache-2.0 · maintenance · fits: standalone · free</sub>
 - <a id="entry-manage-bot-cycles"></a>[Manage Bot Cycles](https://github.com/mlguys/manage-bot-cycles) - This repository contains the sample folder structure to organize bot configurations and scripts to run all your bots at once.<br>
-  `GPL-3.0` · `status: maintenance` · `tool` · `compatibility: standalone` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · GPL-3.0 · maintenance · fits: standalone · free</sub>
 - <a id="entry-record-and-play-test-framework"></a>[Record and Play test framework](https://github.com/WuonParticle/gateway/tree/feat/record_and_play) - Snapshot-based "record and play" testing for Gateway: record real API responses once, then replay them as deterministic unit tests. The upstream proposal is open.<br>
-  `Apache-2.0` · `status: maintenance` · `tool` · `compatibility: fork, gateway` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · Apache-2.0 · maintenance · fits: fork, gateway · free</sub>
 - <a id="entry-rogerthat"></a>[RogerThat](https://github.com/TheHolyRoger/RogerThat) - RogerThat is a standalone webserver designed for use with tradingview webhooks and forwarding them to hummingbot.<br>
-  `MIT` · `status: maintenance` · `tool` · `compatibility: standalone` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · MIT · maintenance · fits: standalone · free</sub>
 - <a id="entry-rogerthat-example-volume-weighted-moving-average"></a>[RogerThat Example - Volume Weighted Moving Average](https://www.tradingview.com/script/t2I0Yz5z-RogerThat-VWMA/) - Example TradingView script that sends alerts through RogerThat.<br>
-  `status: active` · `tool` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 
 ## Education and media
 
@@ -290,224 +295,234 @@ Courses, videos, the Bot Pod, talks and articles. A video listing is not a revie
 ### Courses
 
 - <a id="entry-botcamp"></a>[Botcamp](https://www.botcamp.xyz/) - Courses and cohorts for Hummingbot and trading agents.<br>
-  `status: active` · `course` · `needs: none` · `funds: n/a` · `pay: paid` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · paid</sub>
 
 ### Videos
 
+<details>
+<summary>Show all 59 entries</summary>
+
 - <a id="entry-apr-2021-3-hummingbot-bots-exchanges-a-perfect-storm"></a>[APR 2021 | 3-Hummingbot: Bots + Exchanges: A Perfect Storm](https://www.youtube.com/watch?v=KSaudj_6PlQ) - Community video from April 2021.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-apr-2022-bots-exchanges-a-perfect-storm-with-michael-feng-hummingbot-avalanche-summit-2022"></a>[APR 2022 | Bots + Exchanges: A Perfect Storm with Michael Feng (Hummingbot) | Avalanche Summit 2022](https://www.youtube.com/watch?v=x0DaRvc3QlM) - Community video from April 2022.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-apr-2022-create-a-profitable-cryptocurrency-trading-bot-market-making-part-1"></a>[APR 2022 | Create a profitable cryptocurrency trading bot - market making part 1](https://www.youtube.com/watch?v=U9uXBXZXkJY) - Community video from April 2022.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-apr-2022-create-a-profitable-cryptocurrency-trading-bot-market-making-part-2"></a>[APR 2022 | Create a profitable cryptocurrency trading bot - market making part 2](https://www.youtube.com/watch?v=_CGq4yJXipw) - Community video from April 2022.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-aug-2020-hummingbot-website-hypersprint-research-part-1"></a>[AUG 2020 | Hummingbot Website Hypersprint - Research Part 1](https://www.youtube.com/watch?v=FwH_7fVPKNU) - Community video from August 2020.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-aug-2020-hummingbot-website-hypersprint-research-part-2"></a>[AUG 2020 | Hummingbot Website Hypersprint - Research Part 2](https://www.youtube.com/watch?v=TMBZR_JWxxM) - Community video from August 2020.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-aug-2022-community-videos-advanced-hummingbot-docker-image-by-peter"></a>[AUG 2022 | Community Videos Advanced Hummingbot Docker Image by Peter](https://www.youtube.com/watch?v=f9hXgi_2P0c&t=2s) - Community video from August 2022.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-aug-2022-liquidity-the-lifeblood-of-digital-assets-at-paris-blockchain-summit-iii"></a>[AUG 2022 | Liquidity - The Lifeblood of Digital Assets at Paris Blockchain Summit III](https://www.youtube.com/watch?v=EqUInFqZUgA) - Community video from August 2022.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-aug-2026-agent-builders-cup-how-condor-bitget-hermes-agent-run-my-trades-on-autopilot"></a>[AUG 2026 | Agent Builders Cup: How Condor, Bitget, & Hermes Agent Run My Trades on Autopilot](https://www.youtube.com/watch?v=z4_glUxQlWg) - Community video from August 2026.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-dec-2019-kcn-zilliqa-and-hummingbot-a-liquidity-mining-partnership"></a>[DEC 2019 | #KCN #Zilliqa and #Hummingbot a liquidity mining partnership](https://www.youtube.com/watch?v=gbPWx5zLWX8) - Community video from December 2019.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-dec-2020-1-hummingbot-review-dec-20-by-crypto-g"></a>[DEC 2020 | #1 HummingBOT Review DEC 20 by 'Crypto G'](https://www.youtube.com/watch?v=rZU5Pg_ea6I) - Community video from December 2020.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-dec-2021-software-c-digo-abierto-para-tareas-de-arbitraje-hummingbot-io"></a>[DEC 2021 | Software código abierto para tareas de arbitraje - hummingbot.io](https://www.youtube.com/watch?v=gSndWte1Fnw) - Community video in Spanish from December 2021.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-dec-2025-installing-hummingbot-from-scratch-and-running-an-arbitrage-strategy-frank-liu"></a>[DEC 2025 | Installing Hummingbot from scratch and running an arbitrage strategy (frank liu)](https://www.youtube.com/watch?v=zW1zU0a8eRs) - Community video in Chinese from December 2025.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-feb-2019-daxia-podcast-episode-4-with-guest-michael-feng"></a>[FEB 2019 | Daxia Podcast Episode 4 with guest Michael Feng](https://www.youtube.com/watch?v=3a4w5H1IZVA) - Community video from February 2019.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-feb-2021-blocktane-s-connector-launch-on-hummingbot"></a>[FEB 2021 | Blocktane's connector launch on Hummingbot](https://www.youtube.com/watch?v=8Q9PaSM51wo) - Community video from February 2021.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-feb-2021-hummingbot-liquidity-mining-p-l-update-for-feb-21"></a>[FEB 2021 | HUMMINGBOT Liquidity Mining P&L Update for FEB 21](https://www.youtube.com/watch?v=Wq8RfSCWauo) - Community video from February 2021.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-feb-2022-firefly-to-partner-with-hummingbot-to-enable-automated-trading-strategies-on-dex"></a>[FEB 2022 | Firefly to Partner with Hummingbot to Enable Automated Trading Strategies on DEX](https://www.youtube.com/watch?v=8mO13y6YqEM) - Community video from February 2022.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-feb-2022-hummingbot-blockchain-service-by-promote-advertise-videos"></a>[FEB 2022 | Hummingbot (Blockchain Service) - By Promote & Advertise Videos](https://www.youtube.com/watch?v=VLbLWZut1xY) - Community video from February 2022.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-feb-2022-hummingbot-te-obliga-a-pagar-impuestos-en-e-u-aun-si-no-vives-alla-el-colmo-no-sigo"></a>[FEB 2022 | HUMMINGBOT TE OBLIGA A PAGAR IMPUESTOS EN E.U AUN SI NO VIVES ALLA. EL COLMO, NO SIGO!!!](https://www.youtube.com/watch?v=DbQY-UsaXjU) - Community video in Spanish from February 2022.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-feb-2022-hummingbot-update-liquidity-mining-errores-tips-conclusiones-de-3-meses-de-funcionamiento"></a>[FEB 2022 | HUMMINGBOT UPDATE LIQUIDITY MINING, ERRORES, TIPS, CONCLUSIONES DE 3 MESES DE FUNCIONAMIENTO](https://www.youtube.com/watch?v=LUxvZ1gKymI) - Community video in Spanish from February 2022.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-feb-2026-defi-on-autopilot-hummingbot-skills-for-meteora-orca-and-solana-hummingbot-ru"></a>[FEB 2026 | DeFi on autopilot: Hummingbot Skills for Meteora, Orca and Solana (Hummingbot_ru)](https://www.youtube.com/watch?v=a7gadVke3qY) - Community video in Russian from February 2026.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-feb-2026-how-to-automate-crypto-trading-with-hummingbot-open-source-framework-eddy-says-hi"></a>[FEB 2026 | How to Automate Crypto Trading with Hummingbot Open Source Framework (Eddy Says Hi)](https://www.youtube.com/watch?v=nOHv8B0ruyI) - Community video from February 2026.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jan-2021-harmony-hummingbot-ama"></a>[JAN 2021 | Harmony & Hummingbot AMA](https://www.youtube.com/watch?v=2KCwji4h8JU) - Community video from January 2021.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jan-2026-how-to-earn-with-hummingbot-calculation-strategy-result-hummingbot-ru"></a>[JAN 2026 | How to earn with Hummingbot: calculation, strategy, result (Hummingbot_ru)](https://www.youtube.com/watch?v=i7Xxux6Ju9E) - Community video in Russian from January 2026.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jan-2026-hummingbot-api-in-practice-controlling-your-bot-with-python-and-codex-shousake"></a>[JAN 2026 | Hummingbot API in practice: controlling your bot with Python and Codex (shousake)](https://www.youtube.com/watch?v=yS57Zgdddlg) - Community video in Chinese from January 2026.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jul-2022-algotrading-frameworks-overview"></a>[JUL 2022 | Algotrading Frameworks: Overview](https://www.youtube.com/watch?v=Jb8l989IzTE) - Community video from July 2022.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jul-2022-michael-feng-bots-exchanges-a-perfect-storm"></a>[JUL 2022 | Michael Feng : Bots + Exchanges: A Perfect Storm](https://www.youtube.com/watch?v=FgJ1D43yZkg) - Community video from July 2022.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jul-2022-open-sourcing-the-maker-and-the-taker-michael-feng-founder-of-hummingbot"></a>[JUL 2022 | Open Sourcing the Maker and the Taker - Michael Feng, Founder of Hummingbot](https://www.youtube.com/watch?v=bxEKDloCMi0) - Community video from July 2022.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jul-2025-hummingbot-arbitrage-strategy"></a>[JUL 2025 | Hummingbot arbitrage strategy (随机漫步的傻瓜)](https://www.youtube.com/watch?v=bAkpBzmRJws) - Community video in Chinese from July 2025.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jun-2022-how-to-setup-a-bot-on-hummingbot"></a>[JUN 2022 | How to setup a bot on HummingBot](https://www.youtube.com/watch?v=RnM4QBimvsA) - Community video from June 2022.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jun-2022-hummingbot-aws-graviton2-from-source"></a>[JUN 2022 | Hummingbot AWS Graviton2 from Source](https://www.youtube.com/watch?v=Lakh8jRAys4) - Community video from June 2022.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jun-2022-review-hummingbot"></a>[JUN 2022 | Review Hummingbot](https://www.youtube.com/watch?v=c1hkp8Z7Bjw) - Community video in Indonesian from June 2022.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-mar-2021-crypto-exchange-deployment-tutorial-8-hummingbot-trading-bot-set-up-peatio-opendax-mobidax"></a>[MAR 2021 | Crypto Exchange Deployment Tutorial #8 - Hummingbot Trading Bot Set-up | Peatio | OpenDAX | MobiDAX](https://www.youtube.com/watch?v=RYfgOYII3vI) - Community video from March 2021.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-mar-2026-grid-strike-an-artillery-strategy-for-hummingbot-hummingbot-ru"></a>[MAR 2026 | Grid Strike: an "artillery" strategy for Hummingbot (Hummingbot_ru)](https://www.youtube.com/watch?v=BRA5XmNhZWM) - Community video in Russian from March 2026.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-mar-2026-hummingbot-condor-setup-and-automation-manual-hummingbot-ru"></a>[MAR 2026 | Hummingbot Condor: setup and automation manual (Hummingbot_ru)](https://www.youtube.com/watch?v=xn1CVkv-C6Q) - Community video in Russian from March 2026.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-mar-2026-hummingbot-adding-dashboard-to-the-latest-version-with-docker-compose-shousake"></a>[MAR 2026 | Hummingbot: adding Dashboard to the latest version with Docker Compose (shousake)](https://www.youtube.com/watch?v=xOuIMm7QU7w) - Community video in Chinese from March 2026.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-mar-2026-stellar-hummingbot-guide-rahim-klaber"></a>[MAR 2026 | Stellar Hummingbot guide (Rahim Klaber)](https://www.youtube.com/watch?v=bkYXOJ8H6YU) - Community video from March 2026.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-may-2021-hummingbot-co-founder-discusses-how-blockchain-speed-defines-success-in-high-frequency-trading"></a>[MAY 2021 | Hummingbot Co-Founder Discusses How Blockchain Speed Defines Success In High Frequency Trading](https://www.youtube.com/watch?v=L4To2WL-Lgg) - Community video from May 2021.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-nov-2019-decentralized-approach-to-market-making"></a>[NOV 2019 | Decentralized Approach to Market Making](https://www.youtube.com/watch?v=YlXplLe72Qs) - Community video from November 2019.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-nov-2019-hummingbot-sprint-session-1-research"></a>[NOV 2019 | Hummingbot Sprint - Session 1 - Research](https://www.youtube.com/watch?v=N46nOYcdKEw) - Community video from November 2019.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-nov-2019-hummingbot-sprint-session-2-user-story-map"></a>[NOV 2019 | Hummingbot Sprint - Session 2 - User Story Map](https://www.youtube.com/watch?v=d64aQHvmPYY) - Community video from November 2019.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-nov-2019-hummingbot-sprint-session-3-user-testing"></a>[NOV 2019 | Hummingbot Sprint - Session 3 - User Testing](https://www.youtube.com/watch?v=OmS8BkKSQMo) - Community video from November 2019.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-nov-2020-become-a-successful-liquidity-miner-with-hummingbot"></a>[NOV 2020 | Become a successful liquidity miner with Hummingbot](https://www.youtube.com/watch?v=7Hc1IciDM7w) - Community video from November 2020.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-nov-2020-the-nem-show-hummingbot-and-nem-make-it-possible-for-anyone-participate-in-algorithmic-trading"></a>[NOV 2020 | The NEM Show | Hummingbot and NEM make it possible for anyone participate in algorithmic trading](https://www.youtube.com/watch?v=CVKy0KPLHUI) - Community video from November 2020.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-nov-2025-hummingbot-api-full-setup-docker-web-panel-and-exchange-api-keys-shousake"></a>[NOV 2025 | Hummingbot API full setup: Docker, web panel and exchange API keys (shousake)](https://www.youtube.com/watch?v=eXzVGubZw8Q) - Community video in Chinese from November 2025.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-nov-2026-claude-code-audits-the-hummingbot-codebase-coding-claude-code"></a>[NOV 2026 | Claude Code audits the Hummingbot codebase (Coding CLAUDE Code)](https://www.youtube.com/watch?v=Ye-ePTOhb7M) - Community video from November 2026.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-nov-2026-hummingbot-what-it-offers-what-it-lacks-and-what-its-ai-agents-can-do-rcb-team"></a>[NOV 2026 | Hummingbot: What It Offers, What It Lacks, and What Its AI Agents Can Do (RCB Team)](https://www.youtube.com/watch?v=4tHNp0b0NIw) - Community video from November 2026.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-oct-2020-create-dash-trading-and-liquidity-mining-bots-with-hummingbot-to-earn-rewards"></a>[OCT 2020 | Create Dash Trading and Liquidity Mining Bots with Hummingbot to Earn Rewards](https://www.youtube.com/watch?v=DXVU58eobds) - Community video from October 2020.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-oct-2020-nem-presents-hummingbot-and-liquidity-mining-tutorial-for-the-nem-community"></a>[OCT 2020 | NEM presents Hummingbot and Liquidity Mining Tutorial for the NEM Community](https://www.youtube.com/watch?v=dYH69sn3QGU) - Community video from October 2020.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-oct-2021-hummingbot-workshop-how-a-quant-trading-firm-uses-hummingbot"></a>[OCT 2021 | Hummingbot Workshop: How A Quant Trading Firm Uses Hummingbot](https://www.youtube.com/watch?v=owaZnrf8HMg) - Community video from October 2021.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-oct-2021-hummingbot-workshop-how-to-earn-liquidity-mining-rewards-with-hummingbot"></a>[OCT 2021 | Hummingbot: \[Workshop\] How To Earn Liquidity Mining Rewards With Hummingbot](https://www.youtube.com/watch?v=wGaZARFKCik) - Community video from October 2021.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-oct-2021-michael-feng-ceo-of-hummingbotworkshop-how-to-build-a-trading-bot-for-your-mining-operation"></a>[OCT 2021 | Michael Feng, CEO of HummingBotWorkshop: How To Build A Trading Bot For Your Mining Operation](https://www.youtube.com/watch?v=YNllUby8qb0) - Community video from October 2021.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-oct-2021-quants-quant-panel"></a>[OCT 2021 | Quants: Quant Panel](https://www.youtube.com/watch?v=R3A6EpKZ08Y) - Community video from October 2021.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-sep-2021-how-to-become-a-crypto-market-maker-in-less-than-30-minutes-on-dydx-using-hummingbot"></a>[SEP 2021 | HOW TO BECOME A CRYPTO MARKET MAKER IN LESS THAN 30 MINUTES - on dYdX using hummingbot](https://www.youtube.com/watch?v=T1rsNcFD5Cw) - Community video from September 2021.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-sep-2021-hummingbot-workshop-how-to-measure-and-incentivize-liquidity"></a>[SEP 2021 | Hummingbot: Workshop: How To Measure And Incentivize Liquidity](https://www.youtube.com/watch?v=2sP5UpfcXUU) - Community video from September 2021.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-sep-2021-what-is-market-making-hummingbot-crypto-trading-basics"></a>[SEP 2021 | What is Market Making - Hummingbot Crypto Trading Basics](https://www.youtube.com/watch?v=WDmTd8iqyg8) - Community video from September 2021.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-sep-2022-hummingbot-demystified-part-1"></a>[SEP 2022 | Hummingbot Demystified Part 1](https://www.youtube.com/watch?v=Xau4MeN6foM) - Community video from September 2022.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-sep-2026-condor-a-free-ai-trading-workspace-on-your-own-computer-hummingbot-ru"></a>[SEP 2026 | Condor: a free AI trading workspace on your own computer (Hummingbot_ru)](https://www.youtube.com/watch?v=mQrGTjRe6lA) - Community video in Russian from September 2026.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-sep-2026-the-hummingbot-strategy-v2-deployment-guide-alex-hitt"></a>[SEP 2026 | The Hummingbot Strategy V2 Deployment Guide (Alex Hitt)](https://www.youtube.com/watch?v=l4q3YE_OXOk) - Community video from September 2026.<br>
-  `status: active` · `video` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
+
+</details>
 
 ### The Bot Pod
 
 The Hummingbot podcast on trading bots, AI trading agents and market making.
 
+<details>
+<summary>Show all 17 entries</summary>
+
 - <a id="entry-apr-2026-episode-1-trading-agents-in-condor"></a>[APR 2026 | Episode 1: Trading Agents in Condor](https://www.youtube.com/watch?v=O93R_ddB-8o) - The Bot Pod episode 1 from April 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-apr-2026-episode-2-building-a-grid-scalping-agent"></a>[APR 2026 | Episode 2: Building a Grid Scalping Agent](https://www.youtube.com/watch?v=IolYm0zomJM) - The Bot Pod episode 2 from April 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-apr-2026-episode-3-creating-routines-with-condor"></a>[APR 2026 | Episode 3: Creating Routines with Condor](https://www.youtube.com/watch?v=OGaQJmrjWqA) - The Bot Pod episode 3 from April 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-apr-2026-episode-4-backtesting-in-condor"></a>[APR 2026 | Episode 4: Backtesting in Condor](https://www.youtube.com/watch?v=xWJ8-s6njXY) - The Bot Pod episode 4 from April 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-dec-2026-episode-17-is-crypto-market-making-still-viable"></a>[DEC 2026 | Episode 17: Is Crypto Market Making Still Viable?](https://www.youtube.com/watch?v=BTVf6tE2US8) - The Bot Pod episode 17 from December 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-dec-2026-episode-18-ai-trading-agents-what-works-cohort-14-announcement"></a>[DEC 2026 | Episode 18: AI Trading Agents: What Works + Cohort 14 Announcement](https://www.youtube.com/watch?v=AlW5XdsKd2Q) - The Bot Pod episode 18 from December 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jul-2026-episode-12-condor-sub-agents-memory-automated-reports"></a>[JUL 2026 | Episode 12: Condor Sub-Agents, Memory & Automated Reports](https://www.youtube.com/watch?v=bCnCUUWjjiM) - The Bot Pod episode 12 from July 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jul-2026-episode-13-hackathon-kickoff"></a>[JUL 2026 | Episode 13: Hackathon Kickoff!](https://www.youtube.com/watch?v=zzDOBUToICA) - The Bot Pod episode 13 from July 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jun-2026-episode-10-sending-regular-reports-with-condor"></a>[JUN 2026 | Episode 10: Sending Regular Reports with Condor](https://www.youtube.com/watch?v=ZdoHxwxVuMM) - The Bot Pod episode 10 from June 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jun-2026-episode-9-tracking-bot-performance-in-condor"></a>[JUN 2026 | Episode 9: Tracking Bot Performance in Condor](https://www.youtube.com/watch?v=HUVPhGsrJrA) - The Bot Pod episode 9 from June 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-may-2026-episode-5-creating-reports-and-using-voice-commands"></a>[MAY 2026 | Episode 5: Creating Reports and Using Voice Commands](https://www.youtube.com/watch?v=5OCAAGz9XWg) - The Bot Pod episode 5 from May 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-may-2026-episode-6-the-new-condor-ui"></a>[MAY 2026 | Episode 6: The New Condor UI](https://www.youtube.com/watch?v=mXhxMeWOFWM) - The Bot Pod episode 6 from May 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-may-2026-episode-7-deep-dive-into-routines"></a>[MAY 2026 | Episode 7: Deep Dive into Routines](https://www.youtube.com/watch?v=BIksOezjPvw) - The Bot Pod episode 7 from May 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-may-2026-episode-8-demo-day-highlights-and-new-condor-features"></a>[MAY 2026 | Episode 8: Demo Day Highlights and New Condor Features](https://www.youtube.com/watch?v=fdlt23C5yJ4) - The Bot Pod episode 8 from May 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-oct-2026-episode-14-start-your-agents"></a>[OCT 2026 | Episode 14: Start Your Agents](https://www.youtube.com/watch?v=tVrod3FKwRE) - The Bot Pod episode 14 from October 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-oct-2026-episode-15-competition-update-respawn"></a>[OCT 2026 | Episode 15: Competition Update + Respawn](https://www.youtube.com/watch?v=QOTg3qfD7UI) - The Bot Pod episode 15 from October 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-oct-2026-episode-16-hackathon-recap-and-strategy-cloning"></a>[OCT 2026 | Episode 16: Hackathon Recap and Strategy Cloning](https://www.youtube.com/watch?v=slXFHa25gQU) - The Bot Pod episode 16 from October 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
+
+</details>
 
 ### Podcasts and talks
 
 - <a id="entry-aug-2026-flashbots-agentic-mev-day-the-trading-agent-loop-how-to-build-claude-code-for-trading-michael-feng"></a>[AUG 2026 | Flashbots Agentic MEV Day - The Trading Agent Loop: How to build Claude Code for trading (Michael Feng)](https://www.youtube.com/watch?v=N228EOYE6kQ) - Podcast or talk from August 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-aug-2026-liquidcast-podcast-2-w-michael-feng-hummingbot"></a>[AUG 2026 | LiquidCast Podcast #2 (w/ Michael Feng, Hummingbot)](https://www.youtube.com/watch?v=4pobsv6S-vY) - Podcast or talk from August 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jul-2022-open-sourcing-the-maker-and-the-taker-michael-feng-founder-of-hummingbot-e86"></a>[JUL 2022 | Open Sourcing the Maker and the Taker. Michael Feng, Founder of Hummingbot - E86](https://podcasts.apple.com/us/podcast/open-sourcing-the-maker-and-the-taker-michael/id1541074732?i=1000570417722) - Podcast or talk from July 2022.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jun-2019-ep-40-hummingbot-community-driven-market-making-with-michael-feng-co-founder-and-ceo"></a>[JUN 2019 | Ep 40, Hummingbot - Community Driven Market Making with Michael Feng, Co-Founder, and CEO](https://wyre-talks.simplecast.com/episodes/ep-40-hummingbot-community-driven-market-making-RFB_JJ_H) - Podcast or talk from June 2019.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-jun-2022-crypto-breakfast-eve-guest-jason-tomlinson-from-hummingbot"></a>[JUN 2022 | Crypto Breakfast - EVE & Guest Jason Tomlinson from Hummingbot](https://anchor.fm/eveexchange/episodes/Crypto-Breakfast---EVE--Guest-Jason-Tomlinson-from-Hummingbot-June--21--2022-e1k838k) - Podcast or talk from June 2022.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-oct-2022-dexalot-in-the-clob-ep-27-w-michael-feng"></a>[OCT 2022 | Dexalot - In The CLOB Ep. 27 (w/ Michael Feng)](https://www.twitch.tv/videos/1609276258) - Podcast or talk from October 2022.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-sep-2026-freeport-markets-why-build-a-trading-bot-and-give-away-the-code-w-michael-feng"></a>[SEP 2026 | Freeport Markets - Why Build a Trading Bot and Give Away the Code? (w/ Michael Feng)](https://www.youtube.com/watch?v=b2Flx6ZbXzQ) - Podcast or talk from September 2026.<br>
-  `status: active` · `podcast` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 
 ### Articles and reviews
 
 Third-party articles. They are not Foundation reviews.
 
 - <a id="entry-hummingbot-crypto-trading-bot-platform-review-build-your-own-automated"></a>[HummingBot Crypto Trading Bot Platform Review: Build your own automated](https://coinworldstory.com/hummingbot-crypto-trading-bot/) - Third-party article about Hummingbot.<br>
-  `status: active` · `article` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-hummingbot-review"></a>[Hummingbot Review](https://tradingbot.info/hummingbot-review/) - Third-party article about Hummingbot.<br>
-  `status: active` · `article` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-hummingbot-review-and-best-alternatives"></a>[Hummingbot Review And Best Alternatives](https://cryptolisty.com/automated-trading/hummingbot-review-and-best-alternatives/) - Third-party article about Hummingbot.<br>
-  `status: active` · `article` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-hummingbot-review-an-open-source-approach-to-trading-bots"></a>[Hummingbot Review – An Open Source Approach to Trading Bots](https://bitcourier.co.uk/blog/hummingbot) - Third-party article about Hummingbot.<br>
-  `status: active` · `article` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-hummingbot-review-is-hummingbot-legit-safe-to-use"></a>[Hummingbot Review – Is Hummingbot legit & safe to use?](https://captainaltcoin.com/hummingbot-review/) - Third-party article about Hummingbot.<br>
-  `status: active` · `article` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-hummingbot-review-is-this-crypto-bot-safe-and-legit"></a>[Hummingbot Review: Is This Crypto Bot Safe and Legit?](https://fxtechlab.com/hummingbot-review/) - Third-party article about Hummingbot.<br>
-  `status: active` · `article` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · active · free</sub>
 - <a id="entry-research-sprint-hummingbot"></a>[Research Sprint: Hummingbot](https://gdafund.medium.com/research-sprint-hummingbot-a155df82cf75) - Third-party article about Hummingbot.<br>
-  `status: unverified` · `article` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · unverified · free</sub>
 - <a id="entry-what-is-hummingbot-a-comprehensive-review"></a>[What is HummingBot? A Comprehensive Review](https://medium.com/xord/what-is-hummingbot-a-comprehensive-review-9693d3139b28) - Third-party article about Hummingbot.<br>
-  `status: unverified` · `article` · `needs: none` · `funds: n/a` · `pay: free`
+  <sub>needs: none · funds: n/a · unverified · free</sub>
 
 ## Community
 
 Channels and programs run with Hummingbot Foundation.
 
 - <a id="entry-bounties"></a>[Bounties](https://hummingbot.org/bounties/) - Official bounty board for Hummingbot contributors.<br>
-  `status: active` · `community` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-discord"></a>[Discord](https://discord.gg/hummingbot) - Discord server for the Hummingbot community.<br>
-  `status: active` · `community` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-github"></a>[GitHub](https://github.com/hummingbot) - GitHub organization for Hummingbot Foundation source repositories.<br>
-  `status: active` · `community` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-newsletter"></a>[Newsletter](https://hummingbot.substack.com/) - Official Hummingbot newsletter.<br>
-  `status: active` · `community` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-snapshot"></a>[Snapshot](https://snapshot.org/#/hbot.eth) - Public proposals for Hummingbot governance.<br>
-  `status: active` · `community` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-x"></a>[X](https://x.com/_hummingbot) - Official Hummingbot account on X.<br>
-  `status: active` · `community` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 - <a id="entry-youtube"></a>[YouTube](https://www.youtube.com/@Hummingbot) - Official Hummingbot YouTube channel.<br>
-  `status: active` · `community` · `needs: none` · `funds: n/a` · `pay: free` · `official`
+  <sub>**official** · needs: none · funds: n/a · active · free</sub>
 
 ## Contributing
 
