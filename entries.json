@@ -1348,6 +1348,18 @@
       "official": true
     },
     {
+      "name": "blockmachine",
+      "url": "https://blockmachine.io/",
+      "section": "infra",
+      "description": "RPC endpoints for seven Gateway networks: Ethereum mainnet, Arbitrum, Base, BSC, Optimism, Polygon and Robinhood Chain. The public endpoints work without a key, and a network's nodeURL can point at the matching blockmachine endpoint.",
+      "kind": "infra",
+      "status": "active",
+      "compatibility": [
+        "gateway"
+      ],
+      "verified": "2026-12-22"
+    },
+    {
       "name": "Deploy",
       "url": "https://github.com/hummingbot/deploy",
       "section": "infra",
@@ -1427,6 +1439,25 @@
       "repo": "hummingbot/quants-lab",
       "verified": "2026-12-18",
       "official": true
+    },
+    {
+      "name": "0xArchive",
+      "url": "https://0xarchive.io/",
+      "section": "tools",
+      "description": "Crypto trading data for Hyperliquid and Lighter over REST and WebSocket: historical order books, trades, funding and liquidations.",
+      "kind": "api",
+      "license": "closed",
+      "status": "active",
+      "compatibility": [
+        "standalone"
+      ],
+      "pay": [
+        "subscription"
+      ],
+      "verified": "2026-12-22",
+      "related": [
+        "https://docs.0xarchive.io/guides/point-in-time-backtesting"
+      ]
     },
     {
       "name": "Hummingbot Postprocess",

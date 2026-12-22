@@ -86,11 +86,13 @@ group_intro = "Courses, videos, the Bot Pod, talks and articles. A video listing
 [[section]]
 id = "videos"
 title = "Videos"
+collapse = true
 group = "Education and media"
 
 [[section]]
 id = "botpod"
 title = "The Bot Pod"
+collapse = true
 group = "Education and media"
 intro = "The Hummingbot podcast on trading bots, AI trading agents and market making."
 
