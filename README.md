@@ -277,7 +277,8 @@ Installers, research projects and deployment notes.
 
 Utilities that sit beside the client.
 
-- <a id="entry-0xarchive"></a>[0xArchive](https://0xarchive.io/) - Crypto trading data for Hyperliquid and Lighter over REST and WebSocket: historical order books, trades, funding and liquidations.
+- <a id="entry-0xarchive"></a>[0xArchive](https://0xarchive.io/) - Crypto trading data for Hyperliquid and Lighter over REST and WebSocket: historical order books, trades, funding and liquidations.<br>
+  <sub>closed · active · fits: standalone · subscription</sub>
 - <a id="entry-hummingbot-postprocess"></a>[Hummingbot Postprocess](https://github.com/hummingbot/community-tools/tree/main/Hummingbot-Postprocess) - Script to visualise and analyse performance of high-frequency crypto trading bots using Hummingbot.<br>
   <sub>**official** · needs: none · funds: n/a · Apache-2.0 · maintenance · fits: standalone · free</sub>
 - <a id="entry-manage-bot-cycles"></a>[Manage Bot Cycles](https://github.com/mlguys/manage-bot-cycles) - This repository contains the sample folder structure to organize bot configurations and scripts to run all your bots at once.<br>
