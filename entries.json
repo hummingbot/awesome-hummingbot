@@ -1429,6 +1429,15 @@
       "official": true
     },
     {
+      "name": "0xArchive",
+      "url": "https://0xarchive.io/",
+      "section": "tools",
+      "description": "Crypto trading data for Hyperliquid and Lighter over REST and WebSocket: historical order books, trades, funding and liquidations.",
+      "related": [
+        "https://docs.0xarchive.io/guides/point-in-time-backtesting"
+      ]
+    },
+    {
       "name": "Hummingbot Postprocess",
       "url": "https://github.com/hummingbot/community-tools/tree/main/Hummingbot-Postprocess",
       "section": "tools",
