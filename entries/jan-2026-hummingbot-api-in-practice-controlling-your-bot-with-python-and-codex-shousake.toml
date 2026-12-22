@@ -1,0 +1,10 @@
+name = "JAN 2026 | Hummingbot API in practice: controlling your bot with Python and Codex (shousake)"
+url = "https://www.youtube.com/watch?v=yS57Zgdddlg"
+section = "videos"
+description = "Community video in Chinese from January 2026."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

@@ -1,0 +1,10 @@
+name = "NOV 2026 | Claude Code audits the Hummingbot codebase (Coding CLAUDE Code)"
+url = "https://www.youtube.com/watch?v=Ye-ePTOhb7M"
+section = "videos"
+description = "Community video from November 2026."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

@@ -1,0 +1,10 @@
+name = "OCT 2022 | Dexalot - In The CLOB Ep. 27 (w/ Michael Feng)"
+url = "https://www.twitch.tv/videos/1609276258"
+section = "talks"
+description = "Podcast or talk from October 2022."
+kind = "podcast"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

@@ -1,0 +1,15 @@
+name = "bloXroute Solana Trader API"
+url = "https://github.com/bloXroute-Labs/hummingbot/tree/atsrivastava/update-bloxroute-fork"
+section = "connectors-dex"
+description = "Connector for the bloXroute Solana Trader API, from bloXroute Labs. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "maintenance"
+compatibility = ["fork"]
+needs = "trade-only-wallet"
+funds = "you"
+pay = ["free"]
+repo = "bloXroute-Labs/hummingbot"
+ref = "atsrivastava/update-bloxroute-fork"
+proposal = "https://github.com/hummingbot/hummingbot/pull/6152"
+verified = 2026-12-18

@@ -1,0 +1,10 @@
+name = "SEP 2022 | Hummingbot Demystified Part 1"
+url = "https://www.youtube.com/watch?v=Xau4MeN6foM"
+section = "videos"
+description = "Community video from September 2022."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

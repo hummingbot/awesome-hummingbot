@@ -1,0 +1,15 @@
+name = "Deepcoin"
+url = "https://github.com/deepcoinapi/hummingbot/tree/feat/deepcoin_connector"
+section = "connectors-cex"
+description = "Spot and perpetual connectors, from the Deepcoin team. The upstream proposal was closed without a merge."
+kind = "connector"
+license = "Apache-2.0"
+status = "active"
+compatibility = ["fork"]
+needs = "api-key"
+funds = "you"
+pay = ["free"]
+repo = "deepcoinapi/hummingbot"
+ref = "feat/deepcoin_connector"
+proposal = "https://github.com/hummingbot/hummingbot/pull/7868"
+verified = 2026-12-18

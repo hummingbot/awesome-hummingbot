@@ -1,0 +1,11 @@
+name = "APR 2026 | Episode 3: Creating Routines with Condor"
+url = "https://www.youtube.com/watch?v=OGaQJmrjWqA"
+section = "botpod"
+description = "The Bot Pod episode 3 from April 2026."
+kind = "podcast"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+official = true
+verified = 2026-12-18

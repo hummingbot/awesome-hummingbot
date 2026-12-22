@@ -1,0 +1,10 @@
+name = "OCT 2021 | Hummingbot Workshop: How A Quant Trading Firm Uses Hummingbot"
+url = "https://www.youtube.com/watch?v=owaZnrf8HMg"
+section = "videos"
+description = "Community video from October 2021."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

@@ -1,0 +1,34 @@
+name: Weekly review
+
+on:
+  schedule:
+    - cron: "0 8 * * 1" # Mondays 08:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Check every link and every repository
+        id: links
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 build.py --links > report.md || echo "broken=1" >> "$GITHUB_OUTPUT"
+          cat report.md
+      - name: Open an issue with what was found, or add to the open one
+        if: steps.links.outputs.broken == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "Weekly review in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --repo "$GITHUB_REPOSITORY" --body-file report.md
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Weekly review $(date -u +%F): entries that need a look" --body-file report.md
+          fi

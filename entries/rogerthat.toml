@@ -1,0 +1,13 @@
+name = "RogerThat"
+url = "https://github.com/TheHolyRoger/RogerThat"
+section = "tools"
+description = "RogerThat is a standalone webserver designed for use with tradingview webhooks and forwarding them to hummingbot."
+kind = "tool"
+license = "MIT"
+status = "maintenance"
+compatibility = ["standalone"]
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+repo = "TheHolyRoger/RogerThat"
+verified = 2026-12-18

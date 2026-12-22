@@ -1,0 +1,14 @@
+name = "Hummingbot"
+url = "https://github.com/hummingbot/hummingbot"
+section = "core"
+description = "Open source client for running crypto trading bots, including Strategy V2 controllers and scripts."
+kind = "client"
+license = "Apache-2.0"
+status = "active"
+compatibility = ["client", "v2-controllers", "scripts"]
+needs = "api-key"
+funds = "you"
+pay = ["free"]
+repo = "hummingbot/hummingbot"
+official = true
+verified = 2026-12-18

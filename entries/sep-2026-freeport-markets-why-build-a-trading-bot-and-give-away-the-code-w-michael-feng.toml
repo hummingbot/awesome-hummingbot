@@ -1,0 +1,10 @@
+name = "SEP 2026 | Freeport Markets - Why Build a Trading Bot and Give Away the Code? (w/ Michael Feng)"
+url = "https://www.youtube.com/watch?v=b2Flx6ZbXzQ"
+section = "talks"
+description = "Podcast or talk from September 2026."
+kind = "podcast"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

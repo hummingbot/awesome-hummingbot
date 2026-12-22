@@ -1,0 +1,10 @@
+name = "JUN 2022 | Hummingbot AWS Graviton2 from Source"
+url = "https://www.youtube.com/watch?v=Lakh8jRAys4"
+section = "videos"
+description = "Community video from June 2022."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

@@ -1,0 +1,10 @@
+name = "JUN 2022 | How to setup a bot on HummingBot"
+url = "https://www.youtube.com/watch?v=RnM4QBimvsA"
+section = "videos"
+description = "Community video from June 2022."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18

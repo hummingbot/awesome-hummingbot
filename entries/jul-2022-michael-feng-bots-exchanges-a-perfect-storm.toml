@@ -1,0 +1,10 @@
+name = "JUL 2022 | Michael Feng : Bots + Exchanges: A Perfect Storm"
+url = "https://www.youtube.com/watch?v=FgJ1D43yZkg"
+section = "videos"
+description = "Community video from July 2022."
+kind = "video"
+status = "active"
+needs = "none"
+funds = "n/a"
+pay = ["free"]
+verified = 2026-12-18
