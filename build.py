@@ -4,7 +4,6 @@
     python3 build.py              write the generated files
     python3 build.py --check      validate only (what a pull request runs first)
     python3 build.py --links      check links and new GitHub repositories
-    python3 build.py --selftest   run this script's built-in checks
 
 Standard library only. Needs Python 3.11 or newer.
 """

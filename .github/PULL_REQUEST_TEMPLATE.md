@@ -18,4 +18,4 @@ Leave this blank when the entry does not set `needs`.
 ## Checks
 
 - [ ] `python3 build.py --check`
-- [ ] `python3 build.py` and the generated files match
+- [ ] Only the entry file is committed (the generated files are rebuilt after merge)

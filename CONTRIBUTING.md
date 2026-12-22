@@ -12,7 +12,7 @@ The skills repository is being deprecated and is not accepted.
 
 ## Add an entry
 
-Each entry is one file in `entries/`, named after the entry: "Example talk" is `entries/example-talk.toml`. Sections live in `list.toml`. `README.md`, `entries.json` and `entries.schema.json` are generated. Run `python3 build.py` and commit them with your entry. Do not hand-edit the generated files.
+Each entry is one file in `entries/`, named after the entry: "Example talk" is `entries/example-talk.toml`. Sections live in `list.toml`. `README.md`, `entries.json` and `entries.schema.json` are generated, and GitHub Actions rebuilds them after each merge. Commit only your entry file; do not edit the generated files.
 
 1. Add one file under `entries/`. Order in the file does not matter. The build sorts each section alphabetically.
 
@@ -44,7 +44,7 @@ Each entry is one file in `entries/`, named after the entry: "Example talk" is `
    verified = 2026-12-18
    ```
 
-2. Run `python3 build.py --check`. It needs Python 3.11 or newer and nothing else. Then run `python3 build.py` so the generated files match.
+2. Run `python3 build.py --check`. It needs Python 3.11 or newer and nothing else. To preview the README, run `python3 build.py`, but do not commit the generated files.
 3. Open one pull request per new entry. Fixes to existing entries can be grouped.
 4. In the pull request, say how you are connected to the project (author, team member, user or none). A person answers this, even when an agent wrote the entry.
 
@@ -52,7 +52,7 @@ No time for that? Open a "Suggest an entry" issue and a maintainer will add it.
 
 ### Hand it to your agent
 
-> Add `<link>` to awesome-hummingbot. Read CONTRIBUTING.md and follow it: check the inclusion rules, add one file in `entries/` named after the project, fill only the fields the project's own docs support, run `python3 build.py --check`, regenerate the catalog, and open a pull request that says how I am connected to the project. Do not guess a safety tag. If the docs do not say, leave the tag out and tell me.
+> Add `<link>` to awesome-hummingbot. Read CONTRIBUTING.md and follow it: check the inclusion rules, add one file in `entries/` named after the project, fill only the fields the project's own docs support, run `python3 build.py --check`, commit only the entry file, and open a pull request that says how I am connected to the project. Do not guess a safety tag. If the docs do not say, leave the tag out and tell me.
 
 ## The fields
 
@@ -85,15 +85,14 @@ Descriptions are read by agents as well as people. The build rejects hidden Unic
 
 ## Automated checks
 
-`python3 build.py --check` is offline. It checks the TOML, the schema, duplicates, and the rules above. `python3 build.py --selftest` checks the script itself. `python3 -m unittest tests/test_build.py` runs the unit tests.
+`python3 build.py --check` is offline. It checks the TOML, the schema, duplicates, and the rules above. `python3 -m unittest discover -s tests` runs the unit tests, which include the build script's self-test.
 
 On a pull request, GitHub Actions:
 
 - runs the unit tests and `python3 build.py --check`;
-- rebuilds the catalog and fails if `README.md`, `entries.json` or `entries.schema.json` do not match the generator (hand-edits to those files are rejected);
 - runs `python3 build.py --links` on entries this pull request adds. A link that answers 404, or a GitHub repository that is missing, empty, or less than 14 days old, fails the check. An `active` repository with no update in 12 months fails until its status is corrected.
 
-The weekly workflow repeats the link and staleness check and opens an issue when something needs a look. HTTP 401, 403 or 429 is reported as unchecked rather than broken, because many sites block scripts.
+After a merge, the build workflow rebuilds `README.md`, `entries.json` and `entries.schema.json` and commits them. The weekly workflow repeats the link and staleness check and opens an issue when something needs a look. HTTP 401, 403 or 429 is reported as unchecked rather than broken, because many sites block scripts.
 
 ## Inclusion rules
 
