@@ -1,0 +1,11 @@
+name = "0xArchive"
+url = "https://0xarchive.io/"
+section = "tools"
+description = "Crypto trading data for Hyperliquid and Lighter over REST and WebSocket: historical order books, trades, funding and liquidations."
+related = ["https://docs.0xarchive.io/guides/point-in-time-backtesting"]
+kind = "api"
+license = "closed"
+status = "active"
+compatibility = "standalone"
+pay = "subscription"
+verified = 2026-12-22

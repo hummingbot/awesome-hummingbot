@@ -36,11 +36,16 @@ Last reviewed: <!--reviewed-->. <!--count--> entries. Links are checked weekly.
 
 ## How to read an entry
 
-An entry is one sentence, then the tags that file actually sets. Documentation, videos and community pages often set only a status. Code that can trade should say what it needs and who can move funds. The words are below. They repeat what the project says, or what a maintainer checked on the verified date. They are not an audit.
+An entry is one sentence, then a small line with the tags that file actually sets. `needs` and `funds` come first, since they matter before you connect a key. License, status and pay are shown as bare words, such as `Apache-2.0 · active · free`. `n/a` values are left off the line. Documentation, videos and community pages often set only a status. The words repeat what the project says, or what a maintainer checked on the verified date. They are not an audit.
+
+<details>
+<summary>What each tag means</summary>
 
 <!--legend-->
 
-`official` means a Hummingbot Foundation repository or page. For open code whose key path was read, "code read at" links to that commit. Later commits were not read. The weekly check flags them.
+</details>
+
+**official** means a Hummingbot Foundation repository or page. For open code whose key path was read, "code read at" links to that commit. Later commits were not read. The weekly check flags them.
 
 A generated **Start here** row, when a section has one, is a filter on the tags: official docs and channels that say they are free and ask for no key. It is not a ranking.
 
