@@ -1348,6 +1348,18 @@
       "official": true
     },
     {
+      "name": "blockmachine",
+      "url": "https://blockmachine.io/",
+      "section": "infra",
+      "description": "RPC endpoints for seven Gateway networks: Ethereum mainnet, Arbitrum, Base, BSC, Optimism, Polygon and Robinhood Chain. The public endpoints work without a key, and a network's nodeURL can point at the matching blockmachine endpoint.",
+      "kind": "infra",
+      "status": "active",
+      "compatibility": [
+        "gateway"
+      ],
+      "verified": "2026-12-22"
+    },
+    {
       "name": "Deploy",
       "url": "https://github.com/hummingbot/deploy",
       "section": "infra",
@@ -1429,10 +1441,53 @@
       "official": true
     },
     {
-      "name": "Dinero en la Mesa: perp DEX cost data for agents",
+      "name": "0xArchive",
+      "url": "https://0xarchive.io/",
+      "section": "tools",
+      "description": "Crypto trading data for Hyperliquid and Lighter over REST and WebSocket: historical order books, trades, funding and liquidations.",
+      "kind": "api",
+      "license": "closed",
+      "status": "active",
+      "compatibility": [
+        "standalone"
+      ],
+      "pay": [
+        "subscription"
+      ],
+      "verified": "2026-12-22",
+      "related": [
+        "https://docs.0xarchive.io/guides/point-in-time-backtesting"
+      ]
+    },
+    {
+      "name": "BTB Finance API",
+      "url": "https://mcp.btb.finance/developers",
+      "section": "tools",
+      "description": "DEX data API and MCP server for EVM chains and Solana: pools with TVL, volume and a risk grade, on-chain pool prices, CLMM range simulation and the top LPs per pool. Free tier without a key; it never holds keys or signs.",
+      "kind": "api",
+      "status": "active",
+      "compatibility": [
+        "standalone"
+      ],
+      "needs": "none",
+      "funds": "n/a",
+      "verified": "2026-12-21"
+    },
+    {
+      "name": "Dinero en la Mesa",
       "url": "https://dineroenlamesa.com/agents/",
       "section": "tools",
-      "description": "Free, read-only MCP server and API with the all-in cost (taker fee on both legs plus slippage read from each live order book) of opening and closing a position on 24 perp DEXs, plus funding per 8 hours. A Hummingbot or Condor agent can check it before choosing where to route a perp order. Some extra tools are paid per call in USDC."
+      "description": "Free, read-only MCP server and API with the all-in cost (taker fee on both legs plus slippage read from each live order book) of opening and closing a position on 24 perp DEXs, plus funding per 8 hours. A Hummingbot or Condor agent can check it before choosing where to route a perp order. Some extra tools are paid per call in USDC.",
+      "kind": "mcp",
+      "license": "closed",
+      "status": "active",
+      "compatibility": [
+        "standalone"
+      ],
+      "pay": [
+        "paid"
+      ],
+      "verified": "2026-12-22"
     },
     {
       "name": "Hummingbot Postprocess",
