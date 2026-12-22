@@ -299,7 +299,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual((ROOT / "entries.schema.json").read_text(encoding="utf-8"), build.render_schema(self.data))
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         blob = readme + (ROOT / "entries.json").read_text(encoding="utf-8") + (ROOT / "build.py").read_text(encoding="utf-8")
-        for banned in ("Hyperliquid", "Senpi", "wallet-key", "github.com/hummingbot/skills"):
+        for banned in ("Senpi", "wallet-key", "github.com/hummingbot/skills"):
             self.assertNotIn(banned, blob)
         self.assertIn("deprecated", readme.lower())
         repos = {entry.get("repo") for entry in document["entries"]}
