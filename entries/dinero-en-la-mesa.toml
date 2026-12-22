@@ -1,0 +1,10 @@
+name = "Dinero en la Mesa"
+url = "https://dineroenlamesa.com/agents/"
+section = "tools"
+description = "Free, read-only MCP server and API with the all-in cost (taker fee on both legs plus slippage read from each live order book) of opening and closing a position on 24 perp DEXs, plus funding per 8 hours. A Hummingbot or Condor agent can check it before choosing where to route a perp order. Some extra tools are paid per call in USDC."
+kind = "mcp"
+license = "closed"
+status = "active"
+compatibility = "standalone"
+pay = "paid"
+verified = 2026-12-22
