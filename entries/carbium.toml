@@ -1,0 +1,11 @@
+name = "Carbium"
+url = "https://carbium.sh/docs/rpc"
+section = "infra"
+description = "Solana RPC for Gateway: set the network's nodeURL to the Carbium endpoint with a free key in it. The same endpoint has a swap API for scripts and agents: one call quotes a trade across 31 kinds of on-chain pools, a second returns the unsigned transaction for the wallet the bot already uses. Quotes also answer without a key, 30 calls a minute."
+related = ["https://carbium.sh/docs/quote"]
+kind = "infra"
+license = "closed"
+status = "active"
+compatibility = ["gateway", "standalone"]
+pay = ["trade-fee"]
+verified = 2026-12-27
