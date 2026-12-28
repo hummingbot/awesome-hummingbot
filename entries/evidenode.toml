@@ -1,0 +1,7 @@
+name = "Evidenode"
+url = "https://www.evidenode.com/agents"
+section = "tools"
+description = "Read Base ERC-20 metadata, owner and proxy observations at one block and save signed JSON alongside a bot decision. Historical samples are free. Fresh reports cost 0.02 USDC via x402."
+compatibility = "standalone"
+pay = "paid"
+related = ["https://www.evidenode.com/cases", "https://www.evidenode.com/verify"]
