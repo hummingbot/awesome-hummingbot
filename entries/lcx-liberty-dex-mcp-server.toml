@@ -1,0 +1,10 @@
+name = "LCX Liberty DEX MCP server"
+url = "https://dex.lcx.com/docs/mcp-server"
+section = "tools"
+description = "Hosted, read-only MCP server that gives a trading agent swap quotes, token search, prices and chain data on 22 EVM chains. Needs a free API key. It cannot sign or send transactions."
+kind = "mcp"
+license = "closed"
+status = "active"
+compatibility = "standalone"
+related = ["https://github.com/hummingbot/gateway/pull/786"]
+verified = 2026-12-28
