@@ -1,0 +1,11 @@
+name = "PriorSeal"
+url = "https://priorseal.xyz/"
+section = "tools"
+description = "Pre-trade authorization and post-trade execution receipts that bind an agent action to a signed bounded authorization, record what was observed, and let anyone verify the receipt offline."
+kind = "api"
+license = "MIT"
+status = "active"
+compatibility = "standalone"
+pay = "paid"
+repo = "imokokok/PriorSeal"
+verified = 2027-01-01
