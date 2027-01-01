@@ -1,0 +1,11 @@
+name = "Insight"
+url = "https://www.oracleinsight.xyz/"
+section = "tools"
+description = "Oracle transparency and risk API that cross-checks oracle price integrity across providers and returns a pre-trade PASS, CAUTION, DANGER or BLOCK verdict for a swap, borrow or liquidation."
+kind = "api"
+license = "MIT"
+status = "active"
+compatibility = "standalone"
+pay = "paid"
+repo = "imokokok/Insight"
+verified = 2027-01-01
