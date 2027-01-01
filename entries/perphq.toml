@@ -1,0 +1,8 @@
+name = "PerpHQ"
+url = "https://perphq.com/en/calculator"
+section = "tools"
+description = "Normalizes 1h, 4h and 8h perpetual funding rates to an eight-hour interval and compares funding cash flows with round-trip maker or taker fees."
+kind = "tool"
+compatibility = "standalone"
+pay = "free"
+verified = 2027-01-01
