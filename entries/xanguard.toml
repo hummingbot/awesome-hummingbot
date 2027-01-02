@@ -1,0 +1,11 @@
+name = "Xanguard"
+url = "https://xanguard.tech/"
+section = "tools"
+description = "Real-time Twitter/X WebSocket event stream and REST API delivering tweet alerts, image OCR, deleted posts, and profile changes for automated trading bots and AI agents."
+related = ["https://docs.xanguard.tech/", "https://xanguard.tech/speed.json"]
+kind = "api"
+license = "closed"
+status = "active"
+compatibility = "standalone"
+pay = "subscription"
+verified = 2027-01-02
